@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.3']
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          tools: composer
+
+      - name: Check composer.json and composer.lock
+        run: composer validate --strict
+
+      - name: Install libraries
+        run: composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader
+
+      - name: Check libraries for known vulnerabilities
+        run: composer audit --no-dev --locked
+
+      - name: Lint and tests
+        run: |
+          bash scripts/php-lint.sh
+          php tests/smoke-structure.php
+          php tests/updater-url.php
+
+      - name: Build the release package (not published)
+        run: |
+          VERSION="$(sed -n 's/^ \* Version: *//p' wp-edits-by-tuonetti.php | head -1)"
+          php scripts/build-release.php "v${VERSION}"

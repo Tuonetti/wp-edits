@@ -1,0 +1,70 @@
+name: Release
+
+# Run by hand from the Actions tab: "Release" → "Run workflow", with the
+# version number (like 1.2.3). It checks that the plugin and the changelog say
+# the same version, builds the plugin zip and the update metadata that sites
+# read, and publishes them as release v<version> of the current main.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version to release, like 1.2.3 (must match wp-edits-by-tuonetti.php and CHANGELOG.md)'
+        required: true
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        with:
+          php-version: '8.3'
+          coverage: none
+          tools: composer
+
+      - name: Install libraries
+        run: composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader
+
+      - name: Check libraries for known vulnerabilities
+        run: composer audit --no-dev --locked
+
+      - name: Lint and tests
+        run: |
+          bash scripts/php-lint.sh
+          php tests/smoke-structure.php
+          php tests/updater-url.php
+
+      - name: Build
+        env:
+          VERSION: ${{ inputs.version }}
+        run: php scripts/build-release.php "v${VERSION}"
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          gh release create "v${VERSION}" \
+            build/wp-edits-by-tuonetti.zip \
+            build/wp-edits-by-tuonetti.json \
+            build/SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" \
+            --title "v${VERSION}" \
+            --notes-file build/release-notes.md
