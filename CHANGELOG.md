@@ -2,6 +2,15 @@
 
 All notable changes to WP-Edits by Tuonetti.
 
+## [2.0.1] - 2026-12-12
+
+### Fixed
+
+- Admin cleanup: "Just the name in the admin bar" also removes the greeting
+  from the account menu, where WordPress 7.2 moved it.
+- The tests follow WordPress 7.2 and run in the published copy, so the
+  release workflow passes there.
+
 ## [2.0.0] - 2026-12-07
 
 A new core and 32 modules in five groups (speed, security, content, admin,

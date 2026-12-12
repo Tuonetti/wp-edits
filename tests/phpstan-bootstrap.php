@@ -13,7 +13,7 @@ define( 'WP_UNINSTALL_PLUGIN', 'wp-edits-by-tuonetti/wp-edits-by-tuonetti.php' )
 define( 'COOKIEPATH', '/' );
 define( 'COOKIE_DOMAIN', '' );
 define( 'WP_CLI', false );
-define( 'WPE_TUO_VERSION', '2.0.0' );
+define( 'WPE_TUO_VERSION', '2.0.1' );
 define( 'WPE_TUO_FILE', WP_PLUGIN_DIR . '/wp-edits-by-tuonetti/wp-edits-by-tuonetti.php' );
 // The repository itself, so files that require_once resolves (lib/ is built by scripts/phpstan.sh).
 define( 'WPE_TUO_DIR', dirname( __DIR__ ) . '/' );

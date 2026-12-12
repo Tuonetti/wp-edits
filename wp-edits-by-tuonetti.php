@@ -3,7 +3,7 @@
  * Plugin Name:       WP-Edits by Tuonetti
  * Plugin URI:        https://github.com/Tuonetti/wp-edits
  * Description:       Tuonetti's site toolkit: speed, cleanup, security and agency modules that load nothing until switched on. Settings are under the Tuonetti menu.
- * Version:           2.0.0
+ * Version:           2.0.1
  * Requires at least: 6.6
  * Requires PHP:      8.2
  * Author:            Tuonetti
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WPE_TUO_VERSION', '2.0.0' );
+define( 'WPE_TUO_VERSION', '2.0.1' );
 define( 'WPE_TUO_FILE', __FILE__ );
 define( 'WPE_TUO_DIR', plugin_dir_path( __FILE__ ) );
 define( 'WPE_TUO_URL', plugin_dir_url( __FILE__ ) );

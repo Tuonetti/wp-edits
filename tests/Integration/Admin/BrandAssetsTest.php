@@ -23,8 +23,18 @@ final class BrandAssetsTest extends TestCase {
 				$this->assertStringNotContainsString( $bad, $svg, "{$name} contains {$bad}" );
 			}
 			$this->assertDoesNotMatchRegularExpression( '/\son[a-z]+\s*=/i', $svg, $name );
-			$this->assertSame( $this->view_box( (string) file_get_contents( WPE_TUO_DIR . "dev/brand-src/{$name}.svg" ) ), $this->view_box( $svg ), $name );
 			$this->assertSame( $svg, Brand::svg( $name ) );
+		}
+	}
+
+	public function test_logos_keep_the_source_view_box(): void {
+		// The sources live in the private repository only; the published tree has no dev/ folder.
+		if ( ! is_dir( WPE_TUO_DIR . 'dev/brand-src' ) ) {
+			$this->markTestSkipped( 'No brand sources in this tree.' );
+		}
+		foreach ( self::NAMES as $name ) {
+			$source = (string) file_get_contents( WPE_TUO_DIR . "dev/brand-src/{$name}.svg" );
+			$this->assertSame( $this->view_box( $source ), $this->view_box( Brand::svg( $name ) ), $name );
 		}
 	}
 
@@ -53,12 +63,29 @@ final class BrandAssetsTest extends TestCase {
 		$this->assertSame( '#181818', Brand::INK );
 	}
 
+	/**
+	 * The SVG as canonical XML: attribute names lower-cased and sorted, empty elements written out.
+	 * kses may lower-case and reorder attributes and respace self-closing tags (WordPress 7.2 does);
+	 * HTML parsers restore the case inside <svg>, so only a dropped element or attribute matters.
+	 */
+	private function canonical( string $svg ): string {
+		$doc = new \DOMDocument();
+		$this->assertTrue( $doc->loadXML( strtolower( $svg ) ), 'Parses as XML' );
+		return (string) $doc->C14N();
+	}
+
 	public function test_inline_logo_passes_kses_unchanged(): void {
-		// kses lower-cases attribute names (viewBox → viewbox); HTML parsers restore the case inside <svg>.
 		foreach ( Brand::LOGOS as $name ) {
 			$svg = Brand::svg( $name );
-			$this->assertSame( strtolower( $svg ), strtolower( wp_kses( $svg, Brand::svg_kses() ) ), $name );
+			$this->assertSame( $this->canonical( $svg ), $this->canonical( wp_kses( $svg, Brand::svg_kses() ) ), $name );
 		}
+	}
+
+	public function test_kses_comparison_notices_a_dropped_attribute(): void {
+		$rules = Brand::svg_kses();
+		unset( $rules['path']['fill'] );
+		$svg = Brand::svg( 'mark' );
+		$this->assertNotSame( $this->canonical( $svg ), $this->canonical( wp_kses( $svg, $rules ) ) );
 	}
 
 	public function test_clean_svg_refuses_scripts(): void {

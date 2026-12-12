@@ -57,7 +57,8 @@ final class AdminCleanupTest extends TestCase {
 		$this->assertFalse( has_action( 'welcome_panel', 'wp_welcome_panel' ) );
 	}
 
-	public function test_howdy_removed(): void {
+	/** The account items as core builds them, after the module has run. */
+	private function account_bar(): \WP_Admin_Bar {
 		require_once ABSPATH . WPINC . '/class-wp-admin-bar.php';
 		wp_update_user(
 			array(
@@ -67,16 +68,38 @@ final class AdminCleanupTest extends TestCase {
 		);
 		wp_set_current_user( $this->admin );
 		$this->on( array( 'no_howdy' => true ) );
-		$this->assertGreaterThan( 9991, has_action( 'admin_bar_menu', array( Cleanup::class, 'howdy' ) ), 'Runs after core adds the item' );
-
 		$bar = new \WP_Admin_Bar();
 		wp_admin_bar_my_account_item( $bar );
+		wp_admin_bar_my_account_menu( $bar );
 		Cleanup::howdy( $bar );
+		return $bar;
+	}
+
+	public function test_howdy_removed(): void {
+		$bar = $this->account_bar();
+		$this->assertGreaterThan( 9991, has_action( 'admin_bar_menu', array( Cleanup::class, 'howdy' ) ), 'Runs after core adds the item' );
 		$node = $bar->get_node( 'my-account' );
 		$this->assertNotNull( $node );
 		$this->assertStringNotContainsString( 'Howdy', (string) $node->title );
-		$this->assertStringContainsString( '<span class="display-name">Ella &amp; Admin</span>', (string) $node->title );
-		$this->assertSame( 'Ella &amp; Admin', $node->meta['menu_title'] ?? null );
+		// WordPress up to 7.1 writes class="display-name", 7.2 class="display-name user-display-name".
+		$this->assertMatchesRegularExpression( '#<span class="display-name[^"]*">Ella &amp; Admin</span>#', (string) $node->title );
+		$this->assertStringNotContainsString( 'Howdy', (string) ( $node->meta['menu_title'] ?? '' ) );
+		$this->assertStringContainsString( 'Ella', (string) ( $node->meta['menu_title'] ?? '' ) );
+	}
+
+	public function test_howdy_removed_from_account_menu(): void {
+		// WordPress 7.2 moved the greeting from the bar into the account menu.
+		$node = $this->account_bar()->get_node( 'user-info' );
+		$this->assertNotNull( $node );
+		$this->assertStringNotContainsString( 'Howdy', (string) $node->title );
+		$this->assertStringContainsString( 'Ella &amp; Admin', (string) $node->title );
+	}
+
+	public function test_howdy_left_alone_when_off(): void {
+		require_once ABSPATH . WPINC . '/class-wp-admin-bar.php';
+		wp_set_current_user( $this->admin );
+		$this->on( array( 'no_howdy' => false ) );
+		$this->assertFalse( has_action( 'admin_bar_menu', array( Cleanup::class, 'howdy' ) ) );
 	}
 
 	public function test_front_admin_bar_admins_only(): void {

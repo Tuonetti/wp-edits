@@ -38,8 +38,9 @@ final class Cleanup {
 	}
 
 	/**
-	 * The account item shows the name alone. Built from the same translated string core uses,
-	 * so it works in every language; left alone if core's item ever looks different.
+	 * The account items show the name alone. WordPress up to 7.1 greets in the bar item
+	 * (my-account), 7.2 in the account menu (user-info). Built from the same translated string
+	 * core uses, so it works in every language; an item is left alone if it looks different.
 	 *
 	 * @param mixed $bar The admin bar.
 	 */
@@ -47,25 +48,36 @@ final class Cleanup {
 		if ( ! $bar instanceof \WP_Admin_Bar ) {
 			return;
 		}
-		$node = $bar->get_node( 'my-account' );
-		if ( null === $node || ! is_string( $node->title ) ) {
-			return;
+		$escaped = preg_quote( esc_html( wp_get_current_user()->display_name ), '#' );
+		foreach ( array( 'my-account', 'user-info' ) as $id ) {
+			$node = $bar->get_node( $id );
+			if ( null === $node || ! is_string( $node->title ) ) {
+				continue;
+			}
+			$title = $node->title;
+			$plain = '';
+			preg_match_all( '#<span class=(["\'])[^"\']*display-name[^"\']*\1>' . $escaped . '</span>#', $title, $spans );
+			foreach ( array_unique( $spans[0] ) as $name ) {
+				/* translators: %s: user's display name. */
+				$howdy = sprintf( __( 'Howdy, %s' ), $name ); // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- core's own string, so it matches core's translation.
+				if ( str_contains( $title, $howdy ) ) {
+					$title = str_replace( $howdy, $name, $title );
+					$plain = wp_strip_all_tags( $name );
+				}
+			}
+			if ( '' === $plain ) {
+				continue;
+			}
+			$args = array(
+				'id'    => $id,
+				'title' => $title,
+			);
+			if ( 'my-account' === $id ) {
+				$args['meta']               = is_array( $node->meta ) ? $node->meta : array();
+				$args['meta']['menu_title'] = $plain;
+			}
+			$bar->add_node( $args );
 		}
-		$name = '<span class="display-name">' . esc_html( wp_get_current_user()->display_name ) . '</span>';
-		/* translators: %s: user's display name. */
-		$howdy = sprintf( __( 'Howdy, %s' ), $name ); // phpcs:ignore WordPress.WP.I18n.MissingArgDomain -- core's own string, so it matches core's translation.
-		if ( ! str_contains( $node->title, $howdy ) ) {
-			return;
-		}
-		$meta               = is_array( $node->meta ) ? $node->meta : array();
-		$meta['menu_title'] = wp_strip_all_tags( $name );
-		$bar->add_node(
-			array(
-				'id'    => 'my-account',
-				'title' => str_replace( $howdy, $name, $node->title ),
-				'meta'  => $meta,
-			)
-		);
 	}
 
 	/**

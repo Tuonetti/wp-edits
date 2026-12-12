@@ -69,10 +69,14 @@ final class ClientModeHttpTest extends HttpTestCase {
 		$this->assertSame( 200, $control->status, 'The client admin still manages other users: ' . $control->body );
 	}
 
-	/** WordPress refused the screen: its "not allowed" page, with 403 or wp_die's 500. */
+	/**
+	 * WordPress refused the screen, with 403 or wp_die's 500. Its message is "not allowed";
+	 * WordPress 7.2 says "does not exist" for a menu page the user cannot see.
+	 */
 	private function assert_refused( Response $response, string $path ): void {
 		$this->assertGreaterThanOrEqual( 403, $response->status, $path );
-		$this->assertStringContainsString( 'not allowed', $response->body, $path );
+		$this->assertMatchesRegularExpression( '/not allowed|does not exist/', $response->body, $path );
+		$this->assertStringNotContainsString( 'class="wpe-tuo-form"', $response->body, $path );
 	}
 
 	public function test_plugin_screens_and_wp_edits_closed_to_non_listed_admin(): void {
