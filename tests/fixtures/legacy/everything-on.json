@@ -1,0 +1,14 @@
+{
+	"features": {
+		"coming_soon": 1, "restrict_rest_api": 1, "disable_xmlrpc": 1, "security_hardening": 1, "duplicate_post": 1, "excerpt_length": 1,
+		"year_shortcode": 1, "force_lowercase_uploads": 1, "performance": 1, "remove_bloat": 1, "remove_comments": 1, "svg_support": 1
+	},
+	"feature_settings": {
+		"coming_soon": { "access_key": "everythingonkey12345", "cookie_days": 365, "bypass_logged_in": 1, "show_login_link": 0, "logo_url": "", "message": "" },
+		"restrict_rest_api": { "mode": "admins" },
+		"security_hardening": { "disable_file_editor": 1, "disable_user_enum": 1, "remove_version_feeds": 1, "disable_application_passwords": 1 },
+		"excerpt_length": { "length": 40 },
+		"performance": { "heartbeat": "disabled", "heartbeat_interval": 90, "query_strings": 1, "self_pingbacks": 1, "block_css": 1, "global_styles": 1, "post_revisions": "0" },
+		"remove_bloat": { "emojis": 1, "embeds": 1, "wlw": 1, "rsd": 1, "shortlink": 1, "generator": 1, "rest_output_link": 1, "feed_links": 1, "adjacent_posts": 1, "dashboard_quick_press": 1, "dashboard_activity": 1, "dashboard_incoming_links": 1, "dashboard_primary": 1, "dashboard_secondary": 1, "dashboard_right_now": 1, "dashboard_recent_drafts": 1 }
+	}
+}

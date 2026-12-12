@@ -1,0 +1,3365 @@
+# Copyright (C) 2026 Tuonetti
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-07T14:15:07+00:00\n"
+"Project-Id-Version: WP-Edits by Tuonetti 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-edits-by-tuonetti\n"
+"X-Domain: wpe-tuo\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: wp-edits-by-tuonetti.php:3
+msgid "WP-Edits by Tuonetti"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wp-edits-by-tuonetti.php:4
+msgid "https://github.com/Tuonetti/wp-edits"
+msgstr ""
+
+#. Description of the plugin
+#: wp-edits-by-tuonetti.php:5
+msgid "Tuonetti's site toolkit: speed, cleanup, security and agency modules that load nothing until switched on. Settings are under the Tuonetti menu."
+msgstr ""
+
+#. Author of the plugin
+#: wp-edits-by-tuonetti.php:9
+#: modules/admin_branding/Branding.php:36
+#: modules/admin_branding/Branding.php:39
+#: modules/admin_branding/Dashboard.php:28
+#: src/Admin/Menu.php:49
+#: src/Admin/Menu.php:50
+#: src/Admin/Page.php:39
+msgid "Tuonetti"
+msgstr ""
+
+#. Author URI of the plugin
+#: wp-edits-by-tuonetti.php:10
+msgid "https://tuonetti.fi"
+msgstr ""
+
+#: modules/admin_alerts/module.php:13
+msgid "Admin alerts"
+msgstr ""
+
+#: modules/admin_alerts/module.php:14
+msgid "Sends an email, and optionally a webhook message such as Slack, when an administrator account is created, a user becomes administrator, a plugin is installed or activated, the theme is switched or WP-Edits settings change. At most 20 alerts an hour, so an attack can't flood the inbox. Sent from a background event, so a slow mail server never slows the action."
+msgstr ""
+
+#: modules/admin_alerts/module.php:21
+msgid "Send alerts to"
+msgstr ""
+
+#: modules/admin_alerts/module.php:22
+msgid "One address per line. Empty: the site's administration email address."
+msgstr ""
+
+#: modules/admin_alerts/module.php:28
+msgid "Webhook (optional)"
+msgstr ""
+
+#: modules/admin_alerts/module.php:29
+msgid "An https:// address, such as a Slack incoming webhook. Each alert is posted as {\"text\": \"...\"}. Never exported."
+msgstr ""
+
+#: modules/admin_alerts/module.php:36
+msgid "An administrator account is created"
+msgstr ""
+
+#: modules/admin_alerts/module.php:37
+msgid "A user becomes administrator"
+msgstr ""
+
+#: modules/admin_alerts/module.php:38
+msgid "A plugin is installed"
+msgstr ""
+
+#: modules/admin_alerts/module.php:39
+msgid "A plugin is activated"
+msgstr ""
+
+#: modules/admin_alerts/module.php:40
+msgid "The theme is switched"
+msgstr ""
+
+#: modules/admin_alerts/module.php:41
+msgid "WP-Edits settings change"
+msgstr ""
+
+#: modules/admin_alerts/module.php:42
+msgid "A hosting check turns critical (Site health)"
+msgstr ""
+
+#: modules/admin_alerts/module.php:43
+msgid "An agent changes something through WP-Edits abilities"
+msgstr ""
+
+#: modules/admin_alerts/module.php:45
+msgid "Alert when"
+msgstr ""
+
+#. translators: %s: email addresses.
+#: modules/admin_alerts/Sender.php:106
+#, php-format
+msgid "Alerts go to: %s"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:106
+msgid "nobody (no valid address)"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:107
+msgid "Webhook: set"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:107
+msgid "Webhook: not set"
+msgstr ""
+
+#. translators: 1: alerts sent, 2: the hourly limit.
+#: modules/admin_alerts/Sender.php:109
+#, php-format
+msgid "Sent in the last hour: %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: number of alerts.
+#: modules/admin_alerts/Sender.php:113
+#, php-format
+msgid "%d alert held back; a summary follows when the hour ends."
+msgid_plural "%d alerts held back; a summary follows when the hour ends."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/admin_alerts/Sender.php:128
+msgid "nobody signed in (a visitor or a background task)"
+msgstr ""
+
+#. translators: 1: site name, 2: site address.
+#: modules/admin_alerts/Sender.php:135
+#: modules/admin_alerts/Sender.php:243
+#, php-format
+msgid "Site: %1$s (%2$s)"
+msgstr ""
+
+#. translators: %s: what happened.
+#: modules/admin_alerts/Sender.php:137
+#, php-format
+msgid "What: %s"
+msgstr ""
+
+#. translators: %s: user login.
+#: modules/admin_alerts/Sender.php:139
+#, php-format
+msgid "Who: %s"
+msgstr ""
+
+#. translators: 1: date and time, 2: time zone.
+#: modules/admin_alerts/Sender.php:141
+#, php-format
+msgid "When: %1$s (%2$s)"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:154
+msgid "Administrator account created"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:155
+msgid "User made administrator"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:156
+msgid "Plugin installed"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:157
+msgid "Plugin activated"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:158
+msgid "Theme switched"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:159
+msgid "WP-Edits settings changed"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:160
+msgid "Hosting check turned critical"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:161
+msgid "Change made through an agent ability"
+msgstr ""
+
+#. translators: 1: user login, 2: user ID.
+#: modules/admin_alerts/Sender.php:176
+#, php-format
+msgid "new administrator %1$s (user ID %2$s)"
+msgstr ""
+
+#. translators: 1: user login, 2: user ID.
+#: modules/admin_alerts/Sender.php:179
+#, php-format
+msgid "%1$s (user ID %2$s) is now a network super admin"
+msgstr ""
+
+#. translators: 1: user login, 2: user ID.
+#: modules/admin_alerts/Sender.php:180
+#, php-format
+msgid "%1$s (user ID %2$s) is now an administrator"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: modules/admin_alerts/Sender.php:185
+#, php-format
+msgid "%s, network wide"
+msgstr ""
+
+#. translators: 1: old theme, 2: new theme.
+#: modules/admin_alerts/Sender.php:190
+#, php-format
+msgid "from %1$s to %2$s"
+msgstr ""
+
+#. translators: %s: module title.
+#: modules/admin_alerts/Sender.php:217
+#, php-format
+msgid "\"%s\" turned on"
+msgstr ""
+
+#. translators: %s: module title.
+#: modules/admin_alerts/Sender.php:220
+#, php-format
+msgid "\"%s\" turned off"
+msgstr ""
+
+#. translators: %s: module title.
+#: modules/admin_alerts/Sender.php:224
+#, php-format
+msgid "\"%s\" saved with no visible change (a secret such as a key or webhook may have changed)"
+msgstr ""
+
+#. translators: 1: module title, 2: setting names.
+#: modules/admin_alerts/Sender.php:227
+#, php-format
+msgid "\"%1$s\" settings changed: %2$s"
+msgstr ""
+
+#. translators: %d: number of alerts.
+#: modules/admin_alerts/Sender.php:238
+#, php-format
+msgid "%d more alert held back"
+msgid_plural "%d more alerts held back"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: the hourly limit.
+#: modules/admin_alerts/Sender.php:245
+#, php-format
+msgid "At most %d alerts are sent an hour. These were not sent one by one:"
+msgstr ""
+
+#: modules/admin_alerts/Sender.php:251
+msgid "Check the site's users, plugins and WP-Edits settings."
+msgstr ""
+
+#: modules/admin_alerts/Watch.php:103
+msgid "unknown plugin"
+msgstr ""
+
+#. translators: %s: Tuonetti's support email address.
+#: modules/admin_branding/Branding.php:47
+#, php-format
+msgid "Support: %s"
+msgstr ""
+
+#: modules/admin_branding/Branding.php:55
+msgid "Client portal"
+msgstr ""
+
+#: modules/admin_branding/Branding.php:68
+msgid "Site status"
+msgstr ""
+
+#. translators: %s: Tuonetti's support email address as a link.
+#: modules/admin_branding/Branding.php:91
+#: modules/login_branding/Login.php:54
+#, php-format
+msgid "Site maintained by Tuonetti. Support: %s"
+msgstr ""
+
+#: modules/admin_branding/Dashboard.php:39
+msgid "This site is maintained by Tuonetti."
+msgstr ""
+
+#. translators: 1: support email address as a link, 2: client portal address as a link.
+#: modules/admin_branding/Dashboard.php:41
+#, php-format
+msgid "Need help? Email %1$s or sign in to the client portal at %2$s."
+msgstr ""
+
+#: modules/admin_branding/module.php:11
+msgid "Admin branding"
+msgstr ""
+
+#: modules/admin_branding/module.php:12
+msgid "The Tuonetti logo replaces the WordPress logo in the admin bar and opens a menu with support and the client portal. The admin footer says the site is maintained by Tuonetti, and a Tuonetti box on the dashboard tells everyone how to get help."
+msgstr ""
+
+#: modules/admin_cleanup/module.php:11
+msgid "Admin cleanup"
+msgstr ""
+
+#: modules/admin_cleanup/module.php:12
+msgid "A calmer admin for clients: hide dashboard widgets nobody uses, drop \"Howdy\" from the admin bar, show the admin bar on the site to administrators only, and keep admin notices for administrators."
+msgstr ""
+
+#: modules/admin_cleanup/module.php:21
+msgid "At a Glance"
+msgstr ""
+
+#: modules/admin_cleanup/module.php:22
+msgid "Activity"
+msgstr ""
+
+#: modules/admin_cleanup/module.php:23
+msgid "Quick Draft"
+msgstr ""
+
+#: modules/admin_cleanup/module.php:24
+msgid "WordPress Events and News"
+msgstr ""
+
+#: modules/admin_cleanup/module.php:25
+msgid "Site Health Status"
+msgstr ""
+
+#: modules/admin_cleanup/module.php:26
+msgid "Welcome panel"
+msgstr ""
+
+#: modules/admin_cleanup/module.php:27
+msgid "Recent Drafts (older WordPress)"
+msgstr ""
+
+#: modules/admin_cleanup/module.php:29
+msgid "Dashboard widgets to hide"
+msgstr ""
+
+#: modules/admin_cleanup/module.php:34
+msgid "Just the name in the admin bar, without \"Howdy\""
+msgstr ""
+
+#: modules/admin_cleanup/module.php:39
+msgid "Admin bar on the site for administrators only"
+msgstr ""
+
+#: modules/admin_cleanup/module.php:44
+msgid "Admin notices for administrators only"
+msgstr ""
+
+#: modules/admin_cleanup/module.php:45
+msgid "Editors and other users no longer see plugin and update notices."
+msgstr ""
+
+#: modules/agent_abilities/module.php:11
+msgid "Agent abilities"
+msgstr ""
+
+#: modules/agent_abilities/module.php:12
+msgid "Registers WP-Edits actions with the WordPress Abilities API, so AI agents and tools such as Agent Connector can list modules, read and change settings, run the hosting checks and preview a database cleanup. Only those who may change WP-Edits can use them. Agents can never read or set a secret, change Client mode, Admin alerts or this module, or run a cleanup, and every change sends an Admin alert."
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:46
+msgid "WP-Edits by Tuonetti: modules, settings, hosting checks and database cleanup previews."
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:143
+msgid "Agents cannot set a secret. Set it on the WP-Edits settings page."
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:220
+msgid "List WP-Edits modules"
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:220
+msgid "Every module with its group, whether it is on, the WordPress version it needs and plugins that already do part of its job."
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:221
+msgid "Get WP-Edits module settings"
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:221
+msgid "One module's settings. Secrets are never returned; secrets_set names those that have a value."
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:222
+msgid "Turn a WP-Edits module on or off"
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:222
+msgid "Turns one module on or off. Client mode, Agent abilities and modules that need a confirmation are refused. Sends an Admin alert."
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:223
+msgid "Change WP-Edits module settings"
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:223
+msgid "Changes one module's settings, checked like the settings page. Settings left out keep their values. Sends an Admin alert."
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:224
+msgid "Run the WP-Edits hosting checks"
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:224
+msgid "Returns the last hosting check results and starts a fresh check in the background."
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:225
+msgid "Get the detected hosting environment"
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:225
+msgid "What WP-Edits detected about the host: CDN, web server, panel, caches, HTTPS."
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:226
+msgid "Preview a WP-Edits database cleanup"
+msgstr ""
+
+#: modules/agent_abilities/Registry.php:226
+msgid "How many rows Database cleanup would remove with its current settings. Nothing is removed."
+msgstr ""
+
+#. translators: %s: module id.
+#: modules/agent_abilities/Registry.php:254
+#, php-format
+msgid "Agents cannot change %s. Change it on the WP-Edits settings page."
+msgstr ""
+
+#: modules/agent_abilities/Schemas.php:32
+msgid "Module id, as wp-edits/list-modules lists them."
+msgstr ""
+
+#: modules/agent_abilities/Schemas.php:52
+msgid "True to turn the module on, false to turn it off."
+msgstr ""
+
+#: modules/block_control/module.php:11
+msgid "Block control"
+msgstr ""
+
+#: modules/block_control/module.php:12
+msgid "Hides chosen blocks from the block inserter for everyone, so clients pick from the blocks the site is built with. Blocks already in content keep working. Can also bring back the classic editor for chosen post types, and the classic widgets screen."
+msgstr ""
+
+#: modules/block_control/module.php:20
+msgid "Blocks to hide"
+msgstr ""
+
+#: modules/block_control/module.php:21
+msgid "One block name per line, such as core/verse or core/freeform."
+msgstr ""
+
+#: modules/block_control/module.php:27
+msgid "Classic editor for these post types"
+msgstr ""
+
+#: modules/block_control/module.php:28
+msgid "One post type per line, such as post or page. Empty: the block editor everywhere."
+msgstr ""
+
+#: modules/block_control/module.php:33
+msgid "Classic widgets screen"
+msgstr ""
+
+#. translators: %s: plugin names.
+#: modules/block_control/module.php:39
+#, php-format
+msgid "%s also switches editors. Keep one of them, so it is clear which setting decides."
+msgstr ""
+
+#: modules/client_mode/Allowlist.php:28
+msgid "Only users on the Tuonetti allow-list can change Client mode."
+msgstr ""
+
+#: modules/client_mode/Allowlist.php:43
+msgid "Client mode needs at least one user on the Tuonetti allow-list."
+msgstr ""
+
+#. translators: %s: comma-separated user names.
+#: modules/client_mode/Allowlist.php:65
+#, php-format
+msgid "On the allow-list: %s"
+msgstr ""
+
+#. translators: %s: user name.
+#: modules/client_mode/Allowlist.php:72
+#, php-format
+msgid "MainWP is connected as %s."
+msgstr ""
+
+#: modules/client_mode/module.php:11
+msgid "Client mode"
+msgstr ""
+
+#: modules/client_mode/module.php:12
+msgid "Only users on the Tuonetti allow-list may install, activate, update, delete or edit plugins and themes, update WordPress, and see or change WP-Edits; MainWP does the updates. Nobody outside the list can edit, demote, delete or reset the password of a listed user. The person who turns it on and MainWP's connected admin join the list automatically. It guards against mistakes and account takeovers; client admins keep unfiltered HTML for their page builders. WP-CLI and scheduled tasks are never restricted."
+msgstr ""
+
+#: modules/client_mode/module.php:20
+msgid "Tuonetti allow-list"
+msgstr ""
+
+#: modules/client_mode/module.php:21
+msgid "Administrators who keep every right. The list is never empty while Client mode is on."
+msgstr ""
+
+#: modules/client_mode/module.php:28
+#: src/Admin/Page.php:169
+msgid "Tools"
+msgstr ""
+
+#: modules/client_mode/module.php:29
+msgid "Settings"
+msgstr ""
+
+#: modules/client_mode/module.php:30
+msgid "Comments"
+msgstr ""
+
+#: modules/client_mode/module.php:31
+msgid "Users"
+msgstr ""
+
+#: modules/client_mode/module.php:32
+msgid "Appearance"
+msgstr ""
+
+#: modules/client_mode/module.php:34
+msgid "Menus to hide from users not on the list"
+msgstr ""
+
+#: modules/client_mode/module.php:35
+msgid "Hiding a menu only tidies the admin; the pages still open for users who have the rights."
+msgstr ""
+
+#: modules/comments_off/Comments.php:29
+#: modules/comments_off/Comments.php:91
+msgid "Comments are turned off on this site."
+msgstr ""
+
+#: modules/comments_off/module.php:11
+msgid "Comments off"
+msgstr ""
+
+#: modules/comments_off/module.php:12
+msgid "Closes comments and pings on every post type and hides the comment screens, menus and widgets. WordPress's own comment REST routes, comment feeds and the reply script go too, and comments posted straight to the server are refused. Existing comments are hidden, never deleted, and come back when this is turned off."
+msgstr ""
+
+#: modules/content_tweaks/module.php:11
+msgid "Content tweaks"
+msgstr ""
+
+#: modules/content_tweaks/module.php:12
+msgid "Small things most sites set by hand: excerpt length and the \"read more\" link, the shortcodes [year], [site_name] and [copyright], no separate pages for uploaded files, and no Openverse images, remote patterns or block directory in the editor."
+msgstr ""
+
+#: modules/content_tweaks/module.php:21
+msgid "Excerpt length (words)"
+msgstr ""
+
+#: modules/content_tweaks/module.php:22
+msgid "0 keeps the WordPress default (55)."
+msgstr ""
+
+#: modules/content_tweaks/module.php:28
+msgid "\"Read more\" link text after an excerpt"
+msgstr ""
+
+#: modules/content_tweaks/module.php:29
+msgid "Empty keeps the WordPress default […] without a link."
+msgstr ""
+
+#: modules/content_tweaks/module.php:34
+msgid "Shortcodes [year], [site_name] and [copyright]"
+msgstr ""
+
+#: modules/content_tweaks/module.php:35
+msgid "For footers: [copyright] shows \"© 2019–2026 Site name\". A shortcode another plugin already has is left to it."
+msgstr ""
+
+#: modules/content_tweaks/module.php:42
+msgid "First year in [copyright]"
+msgstr ""
+
+#: modules/content_tweaks/module.php:43
+msgid "0 shows the current year only."
+msgstr ""
+
+#: modules/content_tweaks/module.php:48
+msgid "No separate pages for uploaded files"
+msgstr ""
+
+#: modules/content_tweaks/module.php:49
+msgid "Links to an upload go to the file itself. Left to SEOPress when it already redirects them."
+msgstr ""
+
+#: modules/content_tweaks/module.php:54
+msgid "No Openverse, remote patterns or block directory in the editor"
+msgstr ""
+
+#: modules/content_tweaks/module.php:55
+msgid "The editor then offers only what is on this site, and loads faster."
+msgstr ""
+
+#: modules/content_tweaks/Tweaks.php:111
+msgid "SEOPress already sends attachment pages elsewhere, so they are left to it."
+msgstr ""
+
+#. translators: %s: shortcode names.
+#: modules/content_tweaks/Tweaks.php:115
+#, php-format
+msgid "Left to another plugin that has them already: %s."
+msgstr ""
+
+#: modules/db_cleanup/module.php:11
+msgid "Database cleanup"
+msgstr ""
+
+#: modules/db_cleanup/module.php:12
+msgid "Once a week, removes the leftovers ticked below in small batches. The first cleanup runs a day after this is turned on, so check the counts on this card first. Deleted items cannot be brought back."
+msgstr ""
+
+#: modules/db_cleanup/module.php:19
+msgid "Old revisions"
+msgstr ""
+
+#: modules/db_cleanup/module.php:20
+msgid "Keeps the newest revisions of each post, as many as set below. Autosaves are left alone."
+msgstr ""
+
+#: modules/db_cleanup/module.php:27
+msgid "Revisions to keep per post"
+msgstr ""
+
+#: modules/db_cleanup/module.php:28
+msgid "0 removes every revision."
+msgstr ""
+
+#: modules/db_cleanup/module.php:33
+msgid "Auto-drafts older than 7 days"
+msgstr ""
+
+#: modules/db_cleanup/module.php:34
+msgid "Empty drafts the editor creates when it opens. WordPress removes them too, but only when someone writes a new post."
+msgstr ""
+
+#: modules/db_cleanup/module.php:39
+msgid "Trashed posts"
+msgstr ""
+
+#: modules/db_cleanup/module.php:40
+msgid "Posts, pages and other content in the trash for longer than the days below."
+msgstr ""
+
+#: modules/db_cleanup/module.php:47
+msgid "Days in the trash"
+msgstr ""
+
+#: modules/db_cleanup/module.php:52
+msgid "Expired transients"
+msgstr ""
+
+#: modules/db_cleanup/module.php:53
+msgid "Cached values whose time ran out. Plugins create them again when needed."
+msgstr ""
+
+#: modules/db_cleanup/module.php:58
+msgid "Orphaned post meta"
+msgstr ""
+
+#: modules/db_cleanup/module.php:59
+msgid "Post meta whose post no longer exists. Can be slow on very large sites."
+msgstr ""
+
+#. translators: %d: number of revisions.
+#: modules/db_cleanup/Report.php:85
+#, php-format
+msgid "Revisions over the limit: %d"
+msgstr ""
+
+#. translators: %d: number of drafts.
+#: modules/db_cleanup/Report.php:87
+#, php-format
+msgid "Auto-drafts older than 7 days: %d"
+msgstr ""
+
+#. translators: %d: number of posts. The number of days is set on this card.
+#: modules/db_cleanup/Report.php:89
+#, php-format
+msgid "Posts in the trash for longer than the set days: %d"
+msgstr ""
+
+#. translators: %d: number of transients.
+#: modules/db_cleanup/Report.php:91
+#, php-format
+msgid "Expired transients: %d"
+msgstr ""
+
+#. translators: %d: number of database rows.
+#: modules/db_cleanup/Report.php:93
+#, php-format
+msgid "Orphaned post meta rows: %d"
+msgstr ""
+
+#. translators: 1: date and time, 2: number of rows.
+#: modules/db_cleanup/Report.php:104
+#, php-format
+msgid "Last cleanup %1$s removed %2$d rows."
+msgstr ""
+
+#. translators: %s: date and time.
+#: modules/db_cleanup/Report.php:112
+#, php-format
+msgid "Next cleanup: %s."
+msgstr ""
+
+#: modules/db_cleanup/Report.php:115
+msgid "Largest autoloaded options (WordPress reads these on every page):"
+msgstr ""
+
+#. translators: 1: a name, 2: a detail about it (a module and what went wrong, or an option and its size).
+#: modules/db_cleanup/Report.php:119
+#: src/Admin/Page.php:97
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#. translators: 1: option name, 2: size such as "12 KB", 3: plugin folder.
+#: modules/db_cleanup/Report.php:123
+#, php-format
+msgid "%1$s: %2$s, likely from %3$s"
+msgstr ""
+
+#: modules/duplicate_posts/Duplicator.php:67
+msgid "You are not allowed to copy this."
+msgstr ""
+
+#: modules/duplicate_posts/Duplicator.php:71
+msgid "The original was not found."
+msgstr ""
+
+#. translators: %s: title of the original.
+#: modules/duplicate_posts/Duplicator.php:77
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#. translators: %s: post title.
+#: modules/duplicate_posts/Duplicator.php:136
+#, php-format
+msgid "Duplicate \"%s\""
+msgstr ""
+
+#: modules/duplicate_posts/Duplicator.php:137
+#: modules/duplicate_posts/Duplicator.php:157
+#: modules/duplicate_posts/Duplicator.php:193
+msgid "Duplicate"
+msgstr ""
+
+#. translators: %d: number of copies.
+#: modules/duplicate_posts/Duplicator.php:232
+#, php-format
+msgid "%d copy created as a draft."
+msgid_plural "%d copies created as drafts."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/duplicate_posts/module.php:11
+msgid "Duplicate posts"
+msgstr ""
+
+#: modules/duplicate_posts/module.php:12
+msgid "Adds Duplicate to the post lists (as a link and a bulk action) and to the admin bar on the edit screen. The copy is a draft owned by you, with the content, excerpt, categories and tags, custom fields, featured image, template, parent and order. Users can copy only what they may edit."
+msgstr ""
+
+#: modules/duplicate_posts/module.php:20
+msgid "Post types"
+msgstr ""
+
+#: modules/duplicate_posts/module.php:21
+msgid "One post type per line, such as post, page or product. Empty: every type with an admin screen."
+msgstr ""
+
+#: modules/environment_badge/Badge.php:48
+msgid "Environment type of this site"
+msgstr ""
+
+#: modules/environment_badge/Badge.php:61
+msgid "Staging"
+msgstr ""
+
+#: modules/environment_badge/Badge.php:63
+msgid "Development"
+msgstr ""
+
+#: modules/environment_badge/Badge.php:65
+msgid "Local"
+msgstr ""
+
+#: modules/environment_badge/Badge.php:67
+msgid "Production"
+msgstr ""
+
+#: modules/environment_badge/module.php:11
+msgid "Environment badge and staging safety"
+msgstr ""
+
+#: modules/environment_badge/module.php:12
+msgid "A coloured badge in the admin bar shows whether this is the production, staging, development or local site, from WordPress's environment type. Off production, search engines are kept out and outgoing email is held or sent to one address. A warning appears when the site's address differs from the production address it was first set up on, which usually means a copy."
+msgstr ""
+
+#: modules/environment_badge/module.php:21
+msgid "Production address"
+msgstr ""
+
+#: modules/environment_badge/module.php:22
+msgid "Filled in with this site's address when the module is first turned on in production. It is never exported, so a copy of the site does not take it. Change it if the site moved for good."
+msgstr ""
+
+#: modules/environment_badge/module.php:29
+msgid "Hold: send nothing, keep a list of the last 20"
+msgstr ""
+
+#: modules/environment_badge/module.php:30
+msgid "Send everything to one address"
+msgstr ""
+
+#: modules/environment_badge/module.php:31
+msgid "Send as usual"
+msgstr ""
+
+#: modules/environment_badge/module.php:33
+msgid "Email off production"
+msgstr ""
+
+#: modules/environment_badge/module.php:38
+msgid "Address for email off production"
+msgstr ""
+
+#: modules/environment_badge/module.php:39
+msgid "Needed for \"Send everything to one address\". With \"Hold\", used when the site's mail plugin can't hold email."
+msgstr ""
+
+#: modules/environment_badge/module.php:44
+msgid "Keep search engines out off production"
+msgstr ""
+
+#: modules/environment_badge/Safety.php:88
+msgid "unknown"
+msgstr ""
+
+#. translators: 1: plugin folder name, 2: email address.
+#: modules/environment_badge/Safety.php:91
+#, php-format
+msgid "The mail plugin (%1$s) can't hold email, so email off production goes to %2$s instead."
+msgstr ""
+
+#. translators: %s: plugin folder name.
+#: modules/environment_badge/Safety.php:98
+#, php-format
+msgid "The mail plugin (%s) can't hold email. Set an address for email off production, or email goes out as usual."
+msgstr ""
+
+#. translators: %s: plugin folder name.
+#: modules/environment_badge/Safety.php:101
+#, php-format
+msgid "The mail plugin (%s) replaces WordPress's mail function in a way that can't be held or redirected. Email off production goes out as usual."
+msgstr ""
+
+#. translators: 1: this site's address, 2: production address, 3: the constant name, 4: the value.
+#: modules/environment_badge/Safety.php:199
+#, php-format
+msgid "This site's address (%1$s) is not the production address it was set up on (%2$s). If this is a copy, set %3$s to %4$s in wp-config.php, so email is held and search engines stay out. If the site moved for good, update the production address in WP-Edits."
+msgstr ""
+
+#: modules/environment_badge/Safety.php:227
+msgid "Sending all email to one address needs that address."
+msgstr ""
+
+#. translators: %s: environment label such as Staging.
+#: modules/environment_badge/Safety.php:241
+#, php-format
+msgid "WordPress says this site is: %s."
+msgstr ""
+
+#. translators: %s: production address.
+#: modules/environment_badge/Safety.php:244
+#, php-format
+msgid "This site's address differs from the production address (%s)."
+msgstr ""
+
+#. translators: %d: number of messages.
+#: modules/environment_badge/Safety.php:255
+#, php-format
+msgid "%d email held."
+msgid_plural "%d emails held (the last 20 are kept)."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: date and time, 2: subject, 3: recipients.
+#: modules/environment_badge/Safety.php:259
+#, php-format
+msgid "%1$s: \"%2$s\" to %3$s"
+msgstr ""
+
+#: modules/feeds_off/Feeds.php:32
+msgid "This site has no feeds."
+msgstr ""
+
+#: modules/feeds_off/Feeds.php:33
+msgid "Not found"
+msgstr ""
+
+#: modules/feeds_off/module.php:11
+msgid "Feeds off"
+msgstr ""
+
+#: modules/feeds_off/module.php:12
+msgid "Closes the RSS and Atom feeds of posts and comments, for sites that do not publish news. The feed links leave the page head too."
+msgstr ""
+
+#: modules/feeds_off/module.php:21
+msgid "Answer \"not found\""
+msgstr ""
+
+#: modules/feeds_off/module.php:22
+msgid "Send to the front page"
+msgstr ""
+
+#: modules/feeds_off/module.php:24
+msgid "Feed addresses"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:12
+msgid "Front-end cleanup"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:13
+msgid "Removes tags, scripts and styles that WordPress adds to every page and most sites never use. Tick only what you need gone."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:20
+msgid "Emoji script and styles"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:21
+msgid "Browsers show emoji on their own. Removes the detection script, its styles and the emoji images in feeds and emails."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:26
+msgid "Embed discovery and script"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:27
+msgid "Other sites can no longer embed your posts as cards. YouTube and other embeds in your own posts keep working."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:32
+msgid "RSD link"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:33
+msgid "Only old desktop blogging apps use it."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:38
+msgid "Windows Live Writer link"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:39
+msgid "WordPress no longer prints it; this removes it when a theme still adds it."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:44
+msgid "Shortlink tag and header"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:49
+msgid "REST API link tag and header"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:50
+msgid "The REST API itself keeps working."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:55
+msgid "Feed links"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:56
+msgid "Removes the RSS links from the page head. The feeds themselves stay; use Feeds off to close them."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:61
+msgid "Previous and next post links"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:62
+msgid "The hidden links in the page head, not the links your theme shows."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:67
+msgid "Generator tags"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:68
+msgid "Removes the tags that name WordPress and known plugins, with their versions."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:73
+msgid "jQuery Migrate on the front end"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:74
+msgid "Very old themes and plugins may need it. Check the site after ticking this."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:79
+msgid "Dashicons for visitors"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:80
+msgid "Logged-in users keep them for the admin bar. A theme or plugin that needs them still loads them."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:85
+msgid "Global styles and duotone filters"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:86
+msgid "For classic themes and page builders. Leave this off on a block theme: its colours, fonts and spacing come from global styles."
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:91
+msgid "Pingbacks to your own posts"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:98
+msgid "Keep"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:99
+msgid "Per block"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:100
+msgid "Remove"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:102
+msgid "Block styles"
+msgstr ""
+
+#: modules/frontend_cleanup/module.php:103
+msgid "Keep: as WordPress does. Per block: load only the styles of blocks on the page. Remove: no block library styles at all, for sites built with a page builder."
+msgstr ""
+
+#: modules/google_fonts/GoogleFonts.php:76
+msgid "No Google Fonts seen yet. The list fills in after visitors open the site."
+msgstr ""
+
+#. translators: 1: stylesheet handle, 2: plugin or theme name.
+#: modules/google_fonts/GoogleFonts.php:81
+#, php-format
+msgid "%1$s, added by %2$s"
+msgstr ""
+
+#. translators: %s: plugin folder name.
+#: modules/google_fonts/GoogleFonts.php:138
+#, php-format
+msgid "the plugin in %s"
+msgstr ""
+
+#. translators: %s: theme name.
+#: modules/google_fonts/GoogleFonts.php:143
+#, php-format
+msgid "the theme %s"
+msgstr ""
+
+#: modules/google_fonts/GoogleFonts.php:145
+msgid "an unknown plugin or theme"
+msgstr ""
+
+#: modules/google_fonts/module.php:11
+msgid "Google Fonts"
+msgstr ""
+
+#: modules/google_fonts/module.php:12
+msgid "Removes stylesheets loaded from Google Fonts and the connections opened for them. Visitors' browsers no longer contact Google for fonts, which also helps with privacy rules. Fonts then fall back to what the theme lists next, so check how the site looks."
+msgstr ""
+
+#. translators: %s: names of page builders or themes.
+#: modules/google_fonts/module.php:19
+#, php-format
+msgid "%s can load Google Fonts from this site's own server. Turn that on in its settings first; this module then removes whatever Google Fonts are left."
+msgstr ""
+
+#: modules/hardening/module.php:11
+msgid "Hardening"
+msgstr ""
+
+#: modules/hardening/module.php:12
+msgid "Turns off the file editor, XML-RPC and application passwords where they are not needed, hides the WordPress version and shortens \"Remember me\"."
+msgstr ""
+
+#: modules/hardening/module.php:19
+msgid "File editor off"
+msgstr ""
+
+#: modules/hardening/module.php:20
+msgid "Nobody can edit plugin or theme code from wp-admin, the same as DISALLOW_FILE_EDIT in wp-config.php. Installing and updating still work."
+msgstr ""
+
+#: modules/hardening/module.php:27
+#: modules/hardening/module.php:39
+msgid "On"
+msgstr ""
+
+#: modules/hardening/module.php:28
+msgid "Pingbacks off"
+msgstr ""
+
+#: modules/hardening/module.php:29
+#: modules/hardening/module.php:41
+#: modules/heartbeat_autosave/module.php:16
+#: modules/security_headers/module.php:61
+#: modules/security_headers/module.php:80
+#: modules/speculative_loading/module.php:22
+msgid "Off"
+msgstr ""
+
+#: modules/hardening/module.php:31
+#: modules/site_health/Checks/ExposureXmlrpc.php:24
+msgid "XML-RPC"
+msgstr ""
+
+#: modules/hardening/module.php:32
+msgid "An old remote interface, often used for password guessing. \"Off\" answers every request with 403 before WordPress does anything. \"Pingbacks off\" keeps it for apps that still need it."
+msgstr ""
+
+#: modules/hardening/module.php:40
+#: modules/rest_access/module.php:23
+msgid "Administrators only"
+msgstr ""
+
+#: modules/hardening/module.php:43
+msgid "Application passwords"
+msgstr ""
+
+#: modules/hardening/module.php:44
+msgid "Passwords that let apps and services use the REST API as a user. Turn off only if nothing connects to the site that way."
+msgstr ""
+
+#: modules/hardening/module.php:49
+msgid "Hide the WordPress version"
+msgstr ""
+
+#: modules/hardening/module.php:50
+msgid "Removes the version from the page head and feeds. Version strings, in Speed, also hides it in the addresses of scripts and styles."
+msgstr ""
+
+#: modules/hardening/module.php:57
+msgid "\"Remember me\" lasts (days)"
+msgstr ""
+
+#: modules/hardening/module.php:58
+msgid "0 keeps WordPress's 14 days."
+msgstr ""
+
+#. translators: %s: plugin names.
+#: modules/hardening/module.php:64
+#, php-format
+msgid "%s uses XML-RPC. Set XML-RPC to \"Pingbacks off\" instead of \"Off\"."
+msgstr ""
+
+#: modules/header_footer_code/Code.php:62
+msgid "Only users who may post unfiltered HTML can change the header and footer code."
+msgstr ""
+
+#: modules/header_footer_code/module.php:11
+msgid "Header and footer code"
+msgstr ""
+
+#: modules/header_footer_code/module.php:12
+msgid "Adds HTML and JavaScript, such as an analytics or verification tag, to every page: in the head, at the start of the body or in the footer. The code is printed as it is and never run as PHP. Only users who may post unfiltered HTML can change it."
+msgstr ""
+
+#: modules/header_footer_code/module.php:20
+msgid "In the head"
+msgstr ""
+
+#: modules/header_footer_code/module.php:21
+msgid "Before </head>. For meta tags, styles and most tracking scripts."
+msgstr ""
+
+#: modules/header_footer_code/module.php:27
+msgid "At the start of the body"
+msgstr ""
+
+#: modules/header_footer_code/module.php:28
+msgid "Right after <body>, for tags that ask for it, such as a tag manager's noscript part. The theme must support it (most do)."
+msgstr ""
+
+#: modules/header_footer_code/module.php:34
+msgid "In the footer"
+msgstr ""
+
+#: modules/header_footer_code/module.php:35
+msgid "Before </body>. For scripts that can wait until the page has loaded."
+msgstr ""
+
+#: modules/header_footer_code/module.php:40
+msgid "Leave the code out for administrators"
+msgstr ""
+
+#: modules/header_footer_code/module.php:41
+msgid "So your own visits are not counted."
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:14
+msgid "Normal"
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:15
+msgid "Custom interval"
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:23
+msgid "Heartbeat and autosave"
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:24
+msgid "Fewer background requests from open browser tabs, a chosen autosave interval and a limit on stored revisions."
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:27
+msgid "If the heartbeat is off in the editor, post locking stops: two people can edit the same post and overwrite each other. The classic editor also stops autosaving, and expired logins are not noticed until saving."
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:30
+msgid "Heartbeat on admin screens"
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:31
+msgid "Every admin screen except the editor."
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:34
+msgid "Heartbeat in the editor"
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:35
+msgid "Keep it on unless the server struggles: it locks posts while someone edits them."
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:38
+msgid "Heartbeat on the site"
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:39
+msgid "Only plugins that need it load it for visitors."
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:46
+msgid "Custom interval (seconds)"
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:47
+msgid "Used where the heartbeat is set to a custom interval. WordPress uses 60."
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:54
+msgid "Autosave interval (seconds)"
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:55
+msgid "0 keeps WordPress's own interval (60 seconds)."
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:62
+msgid "Revisions to keep"
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:63
+msgid "-1 keeps WordPress's own limit (unlimited unless wp-config.php sets one). 0 keeps none."
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:70
+msgid "Revisions per post type"
+msgstr ""
+
+#: modules/heartbeat_autosave/module.php:71
+msgid "One per line, like page=10. Overrides the number above for that post type; -1 is unlimited."
+msgstr ""
+
+#. translators: %s: image format, WebP or AVIF.
+#: modules/image_settings/Images.php:128
+#, php-format
+msgid "This server's image library cannot write %s. Keep the uploaded format, or ask the host to add support."
+msgstr ""
+
+#: modules/image_settings/Images.php:143
+msgid "This server can save WebP images."
+msgstr ""
+
+#: modules/image_settings/Images.php:143
+msgid "This server cannot save WebP images."
+msgstr ""
+
+#: modules/image_settings/Images.php:144
+msgid "This server can save AVIF images."
+msgstr ""
+
+#: modules/image_settings/Images.php:144
+msgid "This server cannot save AVIF images."
+msgstr ""
+
+#. translators: %s: image size name and dimensions.
+#: modules/image_settings/Images.php:150
+#, php-format
+msgid "%s, not made"
+msgstr ""
+
+#. translators: %s: list of image sizes.
+#: modules/image_settings/Images.php:154
+#, php-format
+msgid "Image sizes on this site: %s."
+msgstr ""
+
+#. translators: %s: list of image size names.
+#: modules/image_settings/Images.php:159
+#, php-format
+msgid "Not registered on this site now, so nothing to skip: %s."
+msgstr ""
+
+#: modules/image_settings/module.php:11
+msgid "Image settings"
+msgstr ""
+
+#: modules/image_settings/module.php:12
+msgid "Sets how WordPress handles uploaded images: the size above which it scales an image down, JPEG and WebP quality, saving as WebP or AVIF (offered only when the server can write them), and which image sizes are made at all. Applies to new uploads."
+msgstr ""
+
+#: modules/image_settings/module.php:21
+msgid "As WordPress does (2560 pixels)"
+msgstr ""
+
+#: modules/image_settings/module.php:22
+msgid "Never scale down"
+msgstr ""
+
+#: modules/image_settings/module.php:23
+msgid "1920 pixels"
+msgstr ""
+
+#: modules/image_settings/module.php:24
+msgid "2560 pixels"
+msgstr ""
+
+#: modules/image_settings/module.php:25
+msgid "Custom, below"
+msgstr ""
+
+#: modules/image_settings/module.php:27
+msgid "Scale down images larger than"
+msgstr ""
+
+#: modules/image_settings/module.php:28
+msgid "The longer side, in pixels. The original stays in the uploads folder."
+msgstr ""
+
+#: modules/image_settings/module.php:35
+msgid "Custom limit (pixels)"
+msgstr ""
+
+#: modules/image_settings/module.php:42
+msgid "JPEG quality"
+msgstr ""
+
+#: modules/image_settings/module.php:43
+msgid "1 to 100. 0 keeps the WordPress default (82)."
+msgstr ""
+
+#: modules/image_settings/module.php:50
+msgid "WebP quality"
+msgstr ""
+
+#: modules/image_settings/module.php:51
+msgid "1 to 100. 0 keeps the WordPress default (86)."
+msgstr ""
+
+#: modules/image_settings/module.php:58
+msgid "Keep the uploaded format"
+msgstr ""
+
+#: modules/image_settings/module.php:59
+msgid "WebP"
+msgstr ""
+
+#: modules/image_settings/module.php:60
+msgid "AVIF"
+msgstr ""
+
+#: modules/image_settings/module.php:62
+msgid "Save JPEG and PNG images as"
+msgstr ""
+
+#: modules/image_settings/module.php:63
+msgid "The sizes WordPress makes are saved in this format; the uploaded file is kept as it is. GIF images are left alone, as they may move."
+msgstr ""
+
+#: modules/image_settings/module.php:69
+msgid "Image sizes not to make"
+msgstr ""
+
+#: modules/image_settings/module.php:70
+msgid "One size name per line, from the list on this card. Fewer sizes save disk space; a theme that needs a missing size uses the next larger one."
+msgstr ""
+
+#. translators: %s: plugin names.
+#: modules/image_settings/module.php:76
+#, php-format
+msgid "%s may already convert images to WebP or AVIF. If it does, keep \"Save JPEG and PNG images as\" on the uploaded format, so images are not converted twice."
+msgstr ""
+
+#: modules/login_branding/module.php:11
+msgid "Branded login page"
+msgstr ""
+
+#: modules/login_branding/module.php:12
+msgid "The Tuonetti logo and colours on the login page. The logo links to the site's home page, and a small line under the form says the site is maintained by Tuonetti, with the support address."
+msgstr ""
+
+#. translators: 1: detected proxy or CDN, 2: proxy setting.
+#: modules/login_protection/Limiter.php:215
+#, php-format
+msgid "In front of the site: %1$s. Proxy setting: %2$s."
+msgstr ""
+
+#: modules/login_protection/Limiter.php:215
+msgid "no proxy detected"
+msgstr ""
+
+#. translators: %s: IP address.
+#: modules/login_protection/Limiter.php:217
+#, php-format
+msgid "Your address as login protection sees it: %s. If this is not your own address, change the proxy setting."
+msgstr ""
+
+#. translators: %d: number of addresses.
+#: modules/login_protection/Limiter.php:219
+#, php-format
+msgid "Addresses locked now: %d."
+msgstr ""
+
+#. translators: 1: number of failed logins, 2: IP address.
+#: modules/login_protection/Limiter.php:225
+#, php-format
+msgid "Warning: %1$d failed logins this week came from a shared address (%2$s), which is never locked. The real visitor address is probably hidden by a proxy: check the proxy setting and trusted proxies."
+msgstr ""
+
+#. translators: %d: minutes.
+#: modules/login_protection/Limiter.php:362
+#, php-format
+msgid "Too many failed login attempts. Try again in %d minute."
+msgid_plural "Too many failed login attempts. Try again in %d minutes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/login_protection/Messages.php:40
+msgid "Error:"
+msgstr ""
+
+#: modules/login_protection/Messages.php:41
+msgid "The username, email address or password is incorrect."
+msgstr ""
+
+#: modules/login_protection/Messages.php:43
+msgid "Lost your password?"
+msgstr ""
+
+#: modules/login_protection/module.php:17
+msgid "Login protection"
+msgstr ""
+
+#: modules/login_protection/module.php:18
+msgid "Five failed logins in 15 minutes lock that address for 15 minutes, doubling up to a day. Failures on one account slow it down instead of locking it, never for an address that signed in to it recently. Covers the login form, XML-RPC and application passwords, gives the same message for a wrong user name and a wrong password, and logs each failure for fail2ban."
+msgstr ""
+
+#: modules/login_protection/module.php:23
+msgid "Never lock these addresses"
+msgstr ""
+
+#: modules/login_protection/module.php:24
+msgid "One address or range per line, such as 203.0.113.7 or 203.0.113.0/24. Use for an office with a fixed address."
+msgstr ""
+
+#: modules/login_protection/module.php:31
+msgid "Detect automatically (recommended)"
+msgstr ""
+
+#: modules/login_protection/module.php:32
+msgid "No proxy: use the connecting address"
+msgstr ""
+
+#: modules/login_protection/module.php:33
+msgid "Cloudflare"
+msgstr ""
+
+#: modules/login_protection/module.php:34
+msgid "Another proxy (X-Forwarded-For)"
+msgstr ""
+
+#: modules/login_protection/module.php:36
+msgid "Visitor address"
+msgstr ""
+
+#: modules/login_protection/module.php:37
+msgid "A forwarded address is believed only when the request comes from a trusted proxy."
+msgstr ""
+
+#: modules/login_protection/module.php:40
+msgid "Trusted proxies"
+msgstr ""
+
+#: modules/login_protection/module.php:41
+msgid "Addresses of proxies in front of this server, besides Cloudflare and private addresses, which are always trusted."
+msgstr ""
+
+#: modules/login_protection/module.php:46
+msgid "Log failed logins"
+msgstr ""
+
+#: modules/login_protection/module.php:47
+msgid "One line per failure to the server's auth log (\"Authentication failure for <user> from <ip>\"), or to the PHP error log where that is not available."
+msgstr ""
+
+#. translators: %s: plugin names.
+#: modules/login_protection/module.php:53
+#, php-format
+msgid "%s also limits logins. Keep one of them, or failed logins are counted twice and lock-outs get confusing."
+msgstr ""
+
+#: modules/maintenance/Gate.php:120
+msgid "This site is closed for maintenance. Please try again soon."
+msgstr ""
+
+#: modules/maintenance/Gate.php:141
+msgid "Opening soon"
+msgstr ""
+
+#: modules/maintenance/Gate.php:141
+msgid "We'll be back soon"
+msgstr ""
+
+#: modules/maintenance/Gate.php:142
+msgid "This site is being built and opens soon."
+msgstr ""
+
+#: modules/maintenance/Gate.php:142
+msgid "This site is being updated and will be back shortly."
+msgstr ""
+
+#: modules/maintenance/Gate.php:144
+msgid "This site is built by Tuonetti"
+msgstr ""
+
+#: modules/maintenance/Gate.php:178
+msgid "No access key yet: save the settings to make one."
+msgstr ""
+
+#: modules/maintenance/Gate.php:183
+msgid "Access link for people without an account:"
+msgstr ""
+
+#: modules/maintenance/module.php:11
+msgid "Maintenance and coming soon"
+msgstr ""
+
+#: modules/maintenance/module.php:12
+msgid "Shows visitors a Tuonetti page instead of the site, with status 503 so search engines come back later. The chosen roles see the site as usual, and an access link lets people without an account see it too. The REST API is closed to visitors as well."
+msgstr ""
+
+#: modules/maintenance/module.php:21
+msgid "Maintenance: \"We'll be back soon\""
+msgstr ""
+
+#: modules/maintenance/module.php:22
+msgid "Coming soon: \"Opening soon\""
+msgstr ""
+
+#: modules/maintenance/module.php:24
+msgid "Page"
+msgstr ""
+
+#: modules/maintenance/module.php:29
+msgid "Who sees the site when signed in"
+msgstr ""
+
+#: modules/maintenance/module.php:36
+msgid "Access key"
+msgstr ""
+
+#: modules/maintenance/module.php:37
+msgid "Part of the access link. Left empty, a new key is made when the module is turned on. Changing it ends access for everyone who used the old link."
+msgstr ""
+
+#: modules/maintenance/module.php:44
+msgid "Access lasts (days)"
+msgstr ""
+
+#: modules/maintenance/module.php:45
+msgid "How long the access link keeps working in the browser it was opened in."
+msgstr ""
+
+#: modules/maintenance/module.php:48
+msgid "Visitors see the Tuonetti page instead of the site until this module is turned off."
+msgstr ""
+
+#: modules/media_filenames/module.php:11
+msgid "Media file names"
+msgstr ""
+
+#: modules/media_filenames/module.php:12
+msgid "Tidies the name of every uploaded file, so links never break on a server that tells capitals apart. \"Äiti Ö_kuva.JPG\" becomes \"aiti-o-kuva.jpg\". Files already uploaded keep their names."
+msgstr ""
+
+#: modules/media_filenames/module.php:19
+msgid "Lower case, the extension too"
+msgstr ""
+
+#: modules/media_filenames/module.php:24
+msgid "ä, ö and å to a, o and a; other accents removed"
+msgstr ""
+
+#: modules/media_filenames/module.php:29
+msgid "Dashes for spaces and underscores, never two in a row"
+msgstr ""
+
+#: modules/public_previews/Links.php:53
+#: modules/public_previews/Links.php:228
+msgid "You may not share this post."
+msgstr ""
+
+#: modules/public_previews/Links.php:56
+msgid "Preview links are only for saved drafts, pending and scheduled posts."
+msgstr ""
+
+#: modules/public_previews/Links.php:59
+msgid "A link can last from 1 to 720 hours."
+msgstr ""
+
+#: modules/public_previews/Links.php:223
+msgid "This page has expired. Reload it and try again."
+msgstr ""
+
+#: modules/public_previews/Links.php:234
+msgid "The link no longer works."
+msgstr ""
+
+#: modules/public_previews/Links.php:239
+msgid "Unknown action."
+msgstr ""
+
+#: modules/public_previews/Links.php:280
+#: modules/public_previews/Links.php:366
+msgid "Public preview"
+msgstr ""
+
+#: modules/public_previews/Links.php:301
+#: modules/public_previews/Links.php:367
+msgid "A link that shows this draft to anyone who has it, without an account."
+msgstr ""
+
+#: modules/public_previews/Links.php:302
+#: modules/public_previews/Links.php:370
+msgid "Preview link"
+msgstr ""
+
+#: modules/public_previews/Links.php:304
+#: modules/public_previews/Links.php:369
+msgid "Works for (hours)"
+msgstr ""
+
+#: modules/public_previews/Links.php:308
+#: modules/public_previews/Links.php:371
+msgid "Make a new link"
+msgstr ""
+
+#: modules/public_previews/Links.php:309
+#: modules/public_previews/Links.php:372
+msgid "Revoke"
+msgstr ""
+
+#: modules/public_previews/Links.php:368
+msgid "Save the draft first, then make a link."
+msgstr ""
+
+#: modules/public_previews/Links.php:373
+msgid "Copy"
+msgstr ""
+
+#: modules/public_previews/Links.php:374
+msgid "Copied."
+msgstr ""
+
+#: modules/public_previews/Links.php:375
+msgid "That did not work. Reload the page and try again."
+msgstr ""
+
+#: modules/public_previews/Links.php:376
+msgid "Making a new link ends the old one."
+msgstr ""
+
+#. translators: %s: date and time.
+#: modules/public_previews/Links.php:468
+#, php-format
+msgid "Works until %s."
+msgstr ""
+
+#: modules/public_previews/module.php:11
+msgid "Public preview links"
+msgstr ""
+
+#: modules/public_previews/module.php:12
+msgid "Adds a Public preview box to unpublished posts and pages. It makes a link that shows the draft to anyone who has it, without an account. The link expires, can be revoked at any time, tells search engines and caches not to keep the page, and stops working once the post is published."
+msgstr ""
+
+#: modules/public_previews/module.php:21
+msgid "Link lifetime (hours)"
+msgstr ""
+
+#: modules/public_previews/module.php:22
+msgid "How long a new link works, from 1 hour to 720 hours (30 days). Each link can also be given its own lifetime in the box."
+msgstr ""
+
+#. translators: %s: plugin names.
+#: modules/public_previews/module.php:29
+#, php-format
+msgid "%s also makes public preview links. Keep one of them, so editors see one preview box."
+msgstr ""
+
+#. translators: 1: plugin or theme name, 2: REST namespace.
+#: modules/rest_access/Discovery.php:150
+#, php-format
+msgid "WP-Edits: %1$s added REST API routes (%2$s). Visitors cannot use them until they are allowed."
+msgstr ""
+
+#: modules/rest_access/Discovery.php:151
+msgid "An unknown plugin"
+msgstr ""
+
+#: modules/rest_access/Discovery.php:155
+msgid "Allow"
+msgstr ""
+
+#: modules/rest_access/Discovery.php:156
+msgid "Keep blocked"
+msgstr ""
+
+#: modules/rest_access/Discovery.php:171
+#: src/Admin/ImportExport.php:118
+#: src/Admin/Page.php:32
+#: src/Admin/Page.php:71
+#: src/Settings.php:418
+msgid "You are not allowed to change WP-Edits."
+msgstr ""
+
+#: modules/rest_access/Discovery.php:174
+msgid "That is not a REST namespace."
+msgstr ""
+
+#. translators: %s: REST namespace.
+#: modules/rest_access/Discovery.php:189
+#, php-format
+msgid "Visitors can now use %s."
+msgstr ""
+
+#. translators: %s: REST namespace.
+#: modules/rest_access/Discovery.php:190
+#, php-format
+msgid "%s stays blocked for visitors."
+msgstr ""
+
+#. translators: 1: REST namespace and its owner, 2: calls today, 3: calls in seven days.
+#: modules/rest_access/Discovery.php:206
+#, php-format
+msgid "%1$s: %2$d blocked visitor calls today, %3$d this week."
+msgstr ""
+
+#: modules/rest_access/Discovery.php:213
+msgid "No visitor calls blocked in the last seven days."
+msgstr ""
+
+#. translators: %s: REST namespaces.
+#: modules/rest_access/Discovery.php:218
+#, php-format
+msgid "Waiting for a decision (see the notice at the top): %s"
+msgstr ""
+
+#: modules/rest_access/Discovery.php:306
+msgid "A must-use plugin"
+msgstr ""
+
+#: modules/rest_access/Gate.php:106
+msgid "Visitors cannot use this part of the REST API on this site."
+msgstr ""
+
+#: modules/rest_access/Gate.php:122
+msgid "REST API restricted to administrators."
+msgstr ""
+
+#: modules/rest_access/Gate.php:125
+msgid "REST API restricted to logged-in users."
+msgstr ""
+
+#: modules/rest_access/module.php:11
+msgid "REST API access"
+msgstr ""
+
+#: modules/rest_access/module.php:12
+msgid "Limits what visitors can ask the REST API. In allow-list mode they can read posts and pages, use embeds and the routes known plugins need (forms, shop checkout, consent banner), and nothing else; the users list stays closed. Logged-in users are never limited, except in \"Administrators only\". New plugin routes raise a notice with Allow and Keep blocked buttons."
+msgstr ""
+
+#: modules/rest_access/module.php:21
+msgid "Allow-list for visitors (recommended)"
+msgstr ""
+
+#: modules/rest_access/module.php:22
+msgid "Logged-in users only"
+msgstr ""
+
+#: modules/rest_access/module.php:25
+#: modules/speculative_loading/module.php:25
+msgid "Mode"
+msgstr ""
+
+#: modules/rest_access/module.php:26
+msgid "\"Logged-in users only\" stops forms and shops that use the REST API for visitors. \"Administrators only\" also stops the block editor for editors and authors."
+msgstr ""
+
+#: modules/rest_access/module.php:32
+msgid "Also allow for visitors"
+msgstr ""
+
+#: modules/rest_access/module.php:33
+msgid "One REST namespace or route per line, such as myplugin/v1."
+msgstr ""
+
+#: modules/rest_access/module.php:39
+msgid "Always block for visitors"
+msgstr ""
+
+#: modules/rest_access/module.php:40
+msgid "Wins over everything above, including the built-in list."
+msgstr ""
+
+#: modules/security_headers/Headers.php:162
+msgid "The host has not been checked yet, or the check was blocked, so no header is added."
+msgstr ""
+
+#: modules/security_headers/Headers.php:164
+msgid "Check the host now"
+msgstr ""
+
+#: modules/security_headers/Headers.php:166
+msgid "The host could not be checked; the headers are added anyway, as set below."
+msgstr ""
+
+#: modules/security_headers/Headers.php:171
+msgid "The server and CDN send none of these headers themselves."
+msgstr ""
+
+#. translators: %s: header names.
+#: modules/security_headers/Headers.php:172
+#, php-format
+msgid "Already sent by the server or CDN, so not added: %s"
+msgstr ""
+
+#: modules/security_headers/Headers.php:175
+msgid "WP-Edits adds no header now."
+msgstr ""
+
+#. translators: %s: header names.
+#: modules/security_headers/Headers.php:175
+#, php-format
+msgid "WP-Edits adds: %s"
+msgstr ""
+
+#: modules/security_headers/Headers.php:177
+msgid "HSTS waits until the site address is https://."
+msgstr ""
+
+#: modules/security_headers/Headers.php:217
+msgid "REST API access is limited to signed-in users, so browsers cannot deliver CSP reports. Use its allow-list mode to collect them."
+msgstr ""
+
+#: modules/security_headers/Headers.php:221
+msgid "No CSP reports yet."
+msgstr ""
+
+#: modules/security_headers/Headers.php:224
+msgid "Most reported (directive, blocked source, count):"
+msgstr ""
+
+#: modules/security_headers/module.php:16
+msgid "Security headers"
+msgstr ""
+
+#: modules/security_headers/module.php:17
+msgid "Adds X-Content-Type-Options, Referrer-Policy, frame protection, Permissions-Policy, HSTS (optional) and a Content Security Policy (optional, report-only first). Host-aware: only the headers that the server or Cloudflare do not already send, and nothing until the host has been checked."
+msgstr ""
+
+#: modules/security_headers/module.php:24
+msgid "X-Content-Type-Options: nosniff"
+msgstr ""
+
+#: modules/security_headers/module.php:31
+msgid "strict-origin-when-cross-origin (recommended)"
+msgstr ""
+
+#: modules/security_headers/module.php:32
+#: modules/security_headers/module.php:43
+msgid "Do not send"
+msgstr ""
+
+#: modules/security_headers/module.php:34
+msgid "Referrer-Policy"
+msgstr ""
+
+#: modules/security_headers/module.php:41
+msgid "Only this site may show its pages in a frame (recommended)"
+msgstr ""
+
+#: modules/security_headers/module.php:42
+msgid "No site may show its pages in a frame"
+msgstr ""
+
+#: modules/security_headers/module.php:45
+msgid "Frame protection"
+msgstr ""
+
+#: modules/security_headers/module.php:46
+msgid "X-Frame-Options, and frame-ancestors in the Content Security Policy when that is on."
+msgstr ""
+
+#: modules/security_headers/module.php:53
+msgid "Permissions-Policy"
+msgstr ""
+
+#: modules/security_headers/module.php:54
+msgid "Features no page may use, such as camera=(). Empty: not sent. A shop with Apple Pay or Google Pay buttons needs payment=() removed."
+msgstr ""
+
+#: modules/security_headers/module.php:62
+msgid "5 minutes (start here)"
+msgstr ""
+
+#: modules/security_headers/module.php:63
+msgid "1 day"
+msgstr ""
+
+#: modules/security_headers/module.php:64
+msgid "1 year"
+msgstr ""
+
+#: modules/security_headers/module.php:66
+msgid "HSTS (Strict-Transport-Security)"
+msgstr ""
+
+#: modules/security_headers/module.php:67
+msgid "Browsers then refuse plain http for this long. Sent only over https and once the site address is https. Start short; raise it when everything works over https."
+msgstr ""
+
+#: modules/security_headers/module.php:72
+msgid "HSTS covers subdomains too"
+msgstr ""
+
+#: modules/security_headers/module.php:73
+msgid "Only when every subdomain works over https."
+msgstr ""
+
+#: modules/security_headers/module.php:81
+msgid "Report only: nothing is blocked, browsers report what would be"
+msgstr ""
+
+#: modules/security_headers/module.php:82
+msgid "Enforce: browsers block what the policy does not allow"
+msgstr ""
+
+#: modules/security_headers/module.php:84
+msgid "Content Security Policy"
+msgstr ""
+
+#: modules/security_headers/module.php:85
+msgid "Start with Report only and read the reports on this card. Enforce once they stay empty through normal use."
+msgstr ""
+
+#: modules/security_headers/module.php:92
+msgid "Policy"
+msgstr ""
+
+#: modules/security_headers/module.php:93
+msgid "Directives separated by semicolons, on one line. frame-ancestors and the report address are added for you. Changing the policy clears the reports."
+msgstr ""
+
+#: modules/security_headers/module.php:98
+msgid "Add the headers even when the host could not be checked"
+msgstr ""
+
+#: modules/security_headers/module.php:99
+msgid "When the site cannot ask itself for its home page (a firewall challenge, for example), nothing is added, so no header is sent twice. Tick to add them anyway."
+msgstr ""
+
+#. translators: %s: plugin names.
+#: modules/security_headers/module.php:105
+#, php-format
+msgid "%s may send security headers too. WP-Edits adds only the ones missing when the host was last checked, so check the host again after changing that plugin's settings."
+msgstr ""
+
+#. translators: %s: what to do.
+#: modules/site_health/Advice.php:51
+#, php-format
+msgid "Tuonetti: %s."
+msgstr ""
+
+#. translators: 1: what to do, 2: where, e.g. "in Plesk, Websites & Domains > PHP Settings".
+#: modules/site_health/Advice.php:54
+#, php-format
+msgid "Tuonetti: %1$s %2$s."
+msgstr ""
+
+#. translators: 1: what to do, 2: where, e.g. "in Plesk, Websites & Domains > PHP Settings".
+#: modules/site_health/Advice.php:58
+#, php-format
+msgid "%1$s %2$s."
+msgstr ""
+
+#. translators: 1: host name, e.g. Kinsta, 2: what to do.
+#: modules/site_health/Advice.php:62
+#, php-format
+msgid "Ask %1$s support to %2$s."
+msgstr ""
+
+#. translators: %s: what to do.
+#: modules/site_health/Advice.php:65
+#, php-format
+msgid "Ask your hosting provider to %s."
+msgstr ""
+
+#: modules/site_health/Advice.php:76
+msgid "switch the site to PHP 8.4 or newer"
+msgstr ""
+
+#: modules/site_health/Advice.php:78
+msgid "raise memory_limit to at least 256M"
+msgstr ""
+
+#: modules/site_health/Advice.php:80
+msgid "raise max_execution_time to at least 30 seconds"
+msgstr ""
+
+#: modules/site_health/Advice.php:82
+msgid "raise upload_max_filesize and post_max_size to at least 64M"
+msgstr ""
+
+#: modules/site_health/Advice.php:84
+msgid "turn display_errors off"
+msgstr ""
+
+#: modules/site_health/Advice.php:86
+msgid "turn on PHP OPcache"
+msgstr ""
+
+#: modules/site_health/Advice.php:88
+msgid "install ImageMagick or GD with WebP and AVIF support"
+msgstr ""
+
+#: modules/site_health/Advice.php:90
+msgid "install the missing PHP extensions"
+msgstr ""
+
+#: modules/site_health/Advice.php:92
+msgid "upgrade the database server to MariaDB 11.4 or MySQL 8.4 or newer"
+msgstr ""
+
+#: modules/site_health/Advice.php:94
+msgid "add a page cache and a persistent object cache, or move the site to a faster server"
+msgstr ""
+
+#: modules/site_health/Advice.php:96
+msgid "turn on HTTP/2, gzip or Brotli compression and a long browser cache for CSS and JavaScript (Cloudflare in front does all three)"
+msgstr ""
+
+#: modules/site_health/Advice.php:98
+msgid "free disk space (old backups and logs) or move to a bigger plan, and let the web server write to wp-content/uploads"
+msgstr ""
+
+#: modules/site_health/Advice.php:100
+msgid "renew the HTTPS certificate and check that its automatic renewal works"
+msgstr ""
+
+#: modules/site_health/Advice.php:102
+msgid "run wp-cron.php from a server cron job every 5 minutes and add define( 'DISABLE_WP_CRON', true ); to wp-config.php"
+msgstr ""
+
+#: modules/site_health/Advice.php:104
+msgid "Back up the database, then convert the listed tables to utf8mb4 (utf8mb4_unicode_ci) with a database tool, or ask your hosting provider."
+msgstr ""
+
+#: modules/site_health/Advice.php:106
+msgid "Install an SMTP plugin such as FluentSMTP and send through a real mail service."
+msgstr ""
+
+#: modules/site_health/Advice.php:108
+msgid "Delete wp-content/debug.log now, then set WP_DEBUG_LOG to a file outside the public folder, or turn logging off."
+msgstr ""
+
+#: modules/site_health/Advice.php:110
+msgid "Turn directory listing off: \"Options -Indexes\" in .htaccess on Apache, \"autoindex off;\" on nginx."
+msgstr ""
+
+#: modules/site_health/Advice.php:112
+msgid "Turn XML-RPC off in WP-Edits Hardening, unless an app such as the WordPress mobile app or Jetpack needs it."
+msgstr ""
+
+#: modules/site_health/Advice.php:114
+msgid "Create an administrator with another name, give the posts of \"admin\" to it, then delete \"admin\"."
+msgstr ""
+
+#: modules/site_health/Advice.php:116
+msgid "Turn on \"File editor off\" in WP-Edits Hardening, or add define( 'DISALLOW_FILE_EDIT', true ); to wp-config.php."
+msgstr ""
+
+#: modules/site_health/Advice.php:118
+msgid "Stop PHP from running in wp-content/uploads: on Apache, a .htaccess file there that denies .php files; on nginx, a location rule that does the same."
+msgstr ""
+
+#: modules/site_health/Advice.php:120
+msgid "Check the details above."
+msgstr ""
+
+#: modules/site_health/Advice.php:132
+msgid "in RunCloud, under the web application's Settings (PHP settings)"
+msgstr ""
+
+#: modules/site_health/Advice.php:133
+msgid "in RunCloud, under the web application's Settings (PHP version)"
+msgstr ""
+
+#: modules/site_health/Advice.php:134
+msgid "on the RunCloud server (PHP packages)"
+msgstr ""
+
+#: modules/site_health/Advice.php:135
+msgid "on the RunCloud server"
+msgstr ""
+
+#: modules/site_health/Advice.php:136
+msgid "in RunCloud, on the web application's SSL/TLS page"
+msgstr ""
+
+#: modules/site_health/Advice.php:137
+msgid "in RunCloud, on the server's Cron Job page"
+msgstr ""
+
+#: modules/site_health/Advice.php:140
+msgid "in Plesk, under Websites & Domains > PHP Settings"
+msgstr ""
+
+#: modules/site_health/Advice.php:141
+msgid "in Plesk, under Websites & Domains > PHP Settings (PHP version)"
+msgstr ""
+
+#: modules/site_health/Advice.php:142
+msgid "in Plesk, under Tools & Settings > PHP Settings"
+msgstr ""
+
+#: modules/site_health/Advice.php:143
+msgid "on the Plesk server"
+msgstr ""
+
+#: modules/site_health/Advice.php:144
+msgid "in Plesk, under SSL/TLS Certificates"
+msgstr ""
+
+#: modules/site_health/Advice.php:145
+msgid "in Plesk, under Scheduled Tasks"
+msgstr ""
+
+#: modules/site_health/Advice.php:148
+msgid "in cPanel, in the MultiPHP INI Editor"
+msgstr ""
+
+#: modules/site_health/Advice.php:149
+msgid "in cPanel, in the MultiPHP Manager"
+msgstr ""
+
+#: modules/site_health/Advice.php:150
+msgid "in cPanel, under SSL/TLS Status (AutoSSL)"
+msgstr ""
+
+#: modules/site_health/Advice.php:151
+msgid "in cPanel, under Cron Jobs"
+msgstr ""
+
+#: modules/site_health/Advice.php:154
+msgid "in the container's php.ini"
+msgstr ""
+
+#: modules/site_health/Advice.php:155
+#: modules/site_health/Advice.php:156
+msgid "in the container image"
+msgstr ""
+
+#. translators: %s: what is checked, e.g. "PHP memory limit".
+#: modules/site_health/Checks/Base.php:45
+#: modules/site_health/Presenter.php:204
+#, php-format
+msgid "Not checked: %s"
+msgstr ""
+
+#: modules/site_health/Checks/Base.php:46
+msgid "The facts this check needs were not available."
+msgstr ""
+
+#. translators: %s: size in megabytes.
+#: modules/site_health/Checks/Base.php:93
+#, php-format
+msgid "%s MB"
+msgstr ""
+
+#: modules/site_health/Checks/Certificate.php:24
+msgid "HTTPS certificate"
+msgstr ""
+
+#: modules/site_health/Checks/Certificate.php:29
+msgid "The site address does not use HTTPS. WordPress's own HTTPS check covers that."
+msgstr ""
+
+#: modules/site_health/Checks/Certificate.php:33
+msgid "The certificate could not be read."
+msgstr ""
+
+#. translators: %s: date.
+#: modules/site_health/Checks/Certificate.php:40
+#, php-format
+msgid "The HTTPS certificate expired on %s"
+msgstr ""
+
+#: modules/site_health/Checks/Certificate.php:40
+msgid "Browsers warn visitors away from the site."
+msgstr ""
+
+#. translators: %s: date.
+#: modules/site_health/Checks/Certificate.php:43
+#, php-format
+msgid "The HTTPS certificate is valid until %s"
+msgstr ""
+
+#: modules/site_health/Checks/Cron.php:24
+msgid "Scheduled tasks"
+msgstr ""
+
+#. translators: %s: time, e.g. "3 hours".
+#: modules/site_health/Checks/Cron.php:36
+#, php-format
+msgid "Scheduled tasks are %s late"
+msgstr ""
+
+#: modules/site_health/Checks/Cron.php:37
+msgid "They run only when someone visits the site."
+msgstr ""
+
+#: modules/site_health/Checks/Cron.php:37
+msgid "WordPress's own trigger is turned off, and the server's cron job does not seem to run."
+msgstr ""
+
+#: modules/site_health/Checks/Cron.php:41
+msgid "Scheduled tasks run only when someone visits the site"
+msgstr ""
+
+#: modules/site_health/Checks/Cron.php:41
+msgid "Backups, emails and updates can be late on quiet sites, and a visitor waits while they start."
+msgstr ""
+
+#: modules/site_health/Checks/Cron.php:43
+msgid "Scheduled tasks run from a server cron job"
+msgstr ""
+
+#: modules/site_health/Checks/DbCharset.php:24
+msgid "Database character set"
+msgstr ""
+
+#: modules/site_health/Checks/DbCharset.php:33
+msgid "Every table uses utf8mb4"
+msgstr ""
+
+#. translators: %d: number of tables.
+#: modules/site_health/Checks/DbCharset.php:39
+#, php-format
+msgid "%d table does not use utf8mb4"
+msgid_plural "%d tables do not use utf8mb4"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/site_health/Checks/DbVersion.php:25
+msgid "Database server version"
+msgstr ""
+
+#. translators: 1: MySQL or MariaDB, 2: version, 3: date.
+#: modules/site_health/Checks/DbVersion.php:47
+#, php-format
+msgid "%1$s %2$s stopped getting updates on %3$s"
+msgstr ""
+
+#. translators: 1: MySQL or MariaDB, 2: version, 3: date.
+#: modules/site_health/Checks/DbVersion.php:50
+#, php-format
+msgid "%1$s %2$s gets updates until %3$s"
+msgstr ""
+
+#. translators: 1: MySQL or MariaDB, 2: version.
+#: modules/site_health/Checks/DbVersion.php:54
+#, php-format
+msgid "%1$s %2$s no longer gets updates"
+msgstr ""
+
+#. translators: 1: MySQL or MariaDB, 2: version.
+#: modules/site_health/Checks/DbVersion.php:58
+#, php-format
+msgid "%1$s %2$s is newer than every version WP-Edits knows"
+msgstr ""
+
+#. translators: %s: list of tables with sizes.
+#: modules/site_health/Checks/DbVersion.php:79
+#, php-format
+msgid "Largest tables: %s."
+msgstr ""
+
+#: modules/site_health/Checks/Disk.php:24
+msgid "Disk space"
+msgstr ""
+
+#: modules/site_health/Checks/Disk.php:30
+msgid "The uploads folder cannot be written to"
+msgstr ""
+
+#: modules/site_health/Checks/Disk.php:30
+msgid "New images and files cannot be uploaded."
+msgstr ""
+
+#. translators: %s: percentage.
+#: modules/site_health/Checks/Disk.php:39
+#, php-format
+msgid "%s%% of the disk is free"
+msgstr ""
+
+#: modules/site_health/Checks/Disk.php:41
+msgid "When the disk fills up, the site, its database and its backups stop working."
+msgstr ""
+
+#: modules/site_health/Checks/Email.php:24
+msgid "Outgoing email"
+msgstr ""
+
+#: modules/site_health/Checks/Email.php:33
+msgid "Email goes out through PHP's own mail function"
+msgstr ""
+
+#: modules/site_health/Checks/Email.php:33
+msgid "Email sent that way often lands in spam or is not delivered at all."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: modules/site_health/Checks/Email.php:36
+#, php-format
+msgid "Email goes out through %s"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureAdminUser.php:24
+msgid "User called admin"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureAdminUser.php:33
+msgid "A user is called \"admin\""
+msgstr ""
+
+#: modules/site_health/Checks/ExposureAdminUser.php:33
+msgid "It is the first user name password guessers try."
+msgstr ""
+
+#: modules/site_health/Checks/ExposureAdminUser.php:34
+msgid "No user is called \"admin\""
+msgstr ""
+
+#: modules/site_health/Checks/ExposureDebugLog.php:24
+msgid "Public debug log"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureDebugLog.php:33
+msgid "Anyone can download wp-content/debug.log"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureDebugLog.php:33
+msgid "The log shows file paths, plugin errors and sometimes personal data."
+msgstr ""
+
+#: modules/site_health/Checks/ExposureDebugLog.php:34
+msgid "The debug log is not public"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureFileEditor.php:24
+msgid "Theme and plugin file editor"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureFileEditor.php:33
+msgid "The theme and plugin file editor is on"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureFileEditor.php:33
+msgid "Anyone who gets into an administrator account can change the site's code from the browser."
+msgstr ""
+
+#: modules/site_health/Checks/ExposureFileEditor.php:34
+msgid "The theme and plugin file editor is off"
+msgstr ""
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:25
+msgid "PHP in the uploads folder"
+msgstr ""
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:31
+msgid "PHP files in the uploads folder do not run"
+msgstr ""
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:33
+msgid "PHP files in the uploads folder can run"
+msgstr ""
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:33
+msgid "If an attacker gets a file uploaded, it could run as code."
+msgstr ""
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:36
+msgid "On nginx the rules live in the server configuration: verify on the server that PHP files in wp-content/uploads do not run."
+msgstr ""
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:37
+msgid "Could not tell from the server rules: verify on the server that PHP files in wp-content/uploads do not run."
+msgstr ""
+
+#: modules/site_health/Checks/ExposureUploadsListing.php:24
+msgid "Uploads folder listing"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureUploadsListing.php:33
+msgid "The server lists every file in the uploads folder"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureUploadsListing.php:33
+msgid "Anyone can browse every uploaded file, including ones not linked anywhere."
+msgstr ""
+
+#: modules/site_health/Checks/ExposureUploadsListing.php:34
+msgid "The uploads folder is not listed"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureXmlrpc.php:29
+msgid "XML-RPC is turned off by WP-Edits Hardening"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureXmlrpc.php:40
+msgid "xmlrpc.php answers requests"
+msgstr ""
+
+#: modules/site_health/Checks/ExposureXmlrpc.php:40
+msgid "Attackers use XML-RPC to guess passwords many at a time and to send pingback spam."
+msgstr ""
+
+#: modules/site_health/Checks/ExposureXmlrpc.php:41
+msgid "xmlrpc.php does not answer"
+msgstr ""
+
+#: modules/site_health/Checks/HttpFeatures.php:27
+msgid "HTTP/2, compression and browser caching"
+msgstr ""
+
+#: modules/site_health/Checks/HttpFeatures.php:39
+msgid "HTTP/2"
+msgstr ""
+
+#: modules/site_health/Checks/HttpFeatures.php:42
+msgid "compression"
+msgstr ""
+
+#: modules/site_health/Checks/HttpFeatures.php:45
+msgid "a long browser cache for CSS and JavaScript"
+msgstr ""
+
+#. translators: %s: list of missing features.
+#: modules/site_health/Checks/HttpFeatures.php:49
+#, php-format
+msgid "Missing: %s"
+msgstr ""
+
+#: modules/site_health/Checks/HttpFeatures.php:51
+msgid "The server uses HTTP/2 or newer, compression and browser caching"
+msgstr ""
+
+#: modules/site_health/Checks/NetworkBase.php:32
+msgid "The site could not request its own pages (a firewall, a login or a Cloudflare challenge may be in the way), so this was not checked. WordPress's own loopback test in Tools > Site Health shows more."
+msgstr ""
+
+#: modules/site_health/Checks/NetworkBase.php:36
+msgid "Not checked yet. These checks run once a day in the background, or after \"Check now\"."
+msgstr ""
+
+#: modules/site_health/Checks/PhpDisplayErrors.php:24
+msgid "PHP errors on pages"
+msgstr ""
+
+#: modules/site_health/Checks/PhpDisplayErrors.php:34
+msgid "PHP errors are not shown on pages"
+msgstr ""
+
+#: modules/site_health/Checks/PhpDisplayErrors.php:37
+msgid "PHP errors are shown on pages, which is fine off production"
+msgstr ""
+
+#: modules/site_health/Checks/PhpDisplayErrors.php:39
+msgid "PHP errors are shown to visitors"
+msgstr ""
+
+#: modules/site_health/Checks/PhpDisplayErrors.php:39
+msgid "Error messages can show file paths and other details to anyone, and break pages."
+msgstr ""
+
+#: modules/site_health/Checks/PhpEol.php:24
+msgid "PHP version support"
+msgstr ""
+
+#. translators: %s: PHP version, e.g. 8.1.
+#: modules/site_health/Checks/PhpEol.php:39
+#, php-format
+msgid "PHP %s no longer gets security updates"
+msgstr ""
+
+#. translators: %s: PHP version.
+#: modules/site_health/Checks/PhpEol.php:42
+#, php-format
+msgid "PHP %s is newer than every version WP-Edits knows, so it is supported"
+msgstr ""
+
+#. translators: 1: PHP version, 2: date.
+#: modules/site_health/Checks/PhpEol.php:48
+#, php-format
+msgid "PHP %1$s stopped getting security updates on %2$s"
+msgstr ""
+
+#. translators: 1: PHP version, 2: date.
+#: modules/site_health/Checks/PhpEol.php:51
+#, php-format
+msgid "PHP %1$s gets security updates until %2$s"
+msgstr ""
+
+#: modules/site_health/Checks/PhpExtensions.php:24
+msgid "Recommended PHP extensions"
+msgstr ""
+
+#: modules/site_health/Checks/PhpExtensions.php:33
+msgid "The recommended PHP extensions are installed"
+msgstr ""
+
+#. translators: %s: extension names, e.g. "intl, zip".
+#: modules/site_health/Checks/PhpExtensions.php:36
+#, php-format
+msgid "PHP extensions missing: %s"
+msgstr ""
+
+#: modules/site_health/Checks/PhpImage.php:24
+msgid "WebP and AVIF images"
+msgstr ""
+
+#: modules/site_health/Checks/PhpImage.php:34
+msgid "The image library cannot make WebP images"
+msgstr ""
+
+#: modules/site_health/Checks/PhpImage.php:34
+msgid "WebP images are about a third smaller than JPEG at the same quality."
+msgstr ""
+
+#: modules/site_health/Checks/PhpImage.php:37
+msgid "The image library makes WebP and AVIF images"
+msgstr ""
+
+#: modules/site_health/Checks/PhpImage.php:38
+msgid "The image library makes WebP images (AVIF not available)"
+msgstr ""
+
+#: modules/site_health/Checks/PhpMemory.php:24
+msgid "PHP memory limit"
+msgstr ""
+
+#: modules/site_health/Checks/PhpMemory.php:33
+msgid "PHP has no memory limit"
+msgstr ""
+
+#. translators: %s: size, e.g. "128 MB".
+#: modules/site_health/Checks/PhpMemory.php:36
+#, php-format
+msgid "PHP memory limit is %s"
+msgstr ""
+
+#: modules/site_health/Checks/PhpMemory.php:38
+msgid "Under 128 MB, larger pages, imports and image edits run out of memory."
+msgstr ""
+
+#: modules/site_health/Checks/PhpOpcache.php:24
+msgid "PHP OPcache"
+msgstr ""
+
+#: modules/site_health/Checks/PhpOpcache.php:33
+msgid "PHP OPcache is on"
+msgstr ""
+
+#: modules/site_health/Checks/PhpOpcache.php:34
+msgid "PHP OPcache is off"
+msgstr ""
+
+#: modules/site_health/Checks/PhpOpcache.php:34
+msgid "Without OPcache, PHP compiles WordPress again on every request, which makes every page slower."
+msgstr ""
+
+#: modules/site_health/Checks/PhpTime.php:24
+msgid "PHP time limit"
+msgstr ""
+
+#: modules/site_health/Checks/PhpTime.php:33
+msgid "PHP has no time limit"
+msgstr ""
+
+#. translators: %d: seconds.
+#: modules/site_health/Checks/PhpTime.php:36
+#, php-format
+msgid "PHP time limit is %d second"
+msgid_plural "PHP time limit is %d seconds"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/site_health/Checks/PhpUpload.php:24
+msgid "Largest upload"
+msgstr ""
+
+#. translators: %s: size, e.g. "32 MB".
+#: modules/site_health/Checks/PhpUpload.php:36
+#, php-format
+msgid "The largest file that can be uploaded is %s"
+msgstr ""
+
+#: modules/site_health/Checks/Ttfb.php:25
+msgid "Server response time"
+msgstr ""
+
+#: modules/site_health/Checks/Ttfb.php:31
+msgid "The home page did not answer normally, so its speed was not measured."
+msgstr ""
+
+#. translators: %d: milliseconds.
+#: modules/site_health/Checks/Ttfb.php:34
+#, php-format
+msgid "The home page takes %d ms to answer without its cache"
+msgstr ""
+
+#. translators: %d: milliseconds.
+#: modules/site_health/Checks/Ttfb.php:37
+#, php-format
+msgid "Median of three requests. As visitors usually get it, with any page cache: %d ms."
+msgstr ""
+
+#: modules/site_health/module.php:11
+msgid "Site health"
+msgstr ""
+
+#: modules/site_health/module.php:12
+msgid "Checks the hosting once a day: PHP version and limits, the database, speed, the HTTPS certificate, scheduled tasks, disk space, email and files that should not be public. The results appear in Tools > Site Health and in the Tuonetti dashboard box for those who manage WP-Edits, with advice written for the detected host. Clients see one calm line. It only reports and changes nothing."
+msgstr ""
+
+#: modules/site_health/module.php:21
+msgid "Not set yet"
+msgstr ""
+
+#: modules/site_health/module.php:22
+msgid "Yes, Tuonetti hosts this site"
+msgstr ""
+
+#: modules/site_health/module.php:23
+msgid "No, another host runs it"
+msgstr ""
+
+#: modules/site_health/module.php:25
+msgid "Hosted by Tuonetti"
+msgstr ""
+
+#: modules/site_health/module.php:26
+msgid "Yes: advice is written for Tuonetti. No: when the host holds the site back, the site's administrators see the offer to move it to Tuonetti's hosting. Until this is set, nobody sees the offer."
+msgstr ""
+
+#: modules/site_health/Presenter.php:62
+msgid "Tuonetti monitors this site's hosting."
+msgstr ""
+
+#. translators: %s: email link.
+#: modules/site_health/Presenter.php:67
+#, php-format
+msgid "This site's hosting is holding it back. Tuonetti's hosting can fix that: %s"
+msgstr ""
+
+#: modules/site_health/Presenter.php:79
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: modules/site_health/Presenter.php:98
+msgid "Only those who manage WP-Edits can change \"Hosted by Tuonetti\"."
+msgstr ""
+
+#: modules/site_health/Presenter.php:112
+msgid "Not checked yet."
+msgstr ""
+
+#. translators: 1: time ago, e.g. "3 hours", 2: number of critical items, 3: number of items to improve.
+#: modules/site_health/Presenter.php:126
+#, php-format
+msgid "Last checked %1$s ago: %2$d critical, %3$d to improve."
+msgstr ""
+
+#: modules/site_health/Presenter.php:143
+msgid "Hosting: not checked yet"
+msgstr ""
+
+#: modules/site_health/Presenter.php:147
+msgid "Hosting: good"
+msgstr ""
+
+#: modules/site_health/Presenter.php:147
+msgid "Hosting: needs attention"
+msgstr ""
+
+#: modules/site_health/Presenter.php:158
+msgid "Check started. The results appear here within a few minutes."
+msgstr ""
+
+#: modules/site_health/Presenter.php:160
+msgid "Details in Tools > Site Health"
+msgstr ""
+
+#: modules/site_health/Presenter.php:161
+#: src/Admin/ImportExport.php:153
+msgid "Check now"
+msgstr ""
+
+#: modules/site_health/Presenter.php:207
+#: src/Admin/Page.php:165
+msgid "Security"
+msgstr ""
+
+#: modules/site_health/Presenter.php:207
+msgid "Hosting"
+msgstr ""
+
+#: modules/speculative_loading/module.php:11
+msgid "Speculative loading"
+msgstr ""
+
+#: modules/speculative_loading/module.php:12
+msgid "Lets browsers load the page a visitor is about to open, so it appears at once. WordPress does this for logged-out visitors; this sets how eagerly, or turns it off."
+msgstr ""
+
+#: modules/speculative_loading/module.php:21
+msgid "WordPress default"
+msgstr ""
+
+#: modules/speculative_loading/module.php:23
+msgid "Prerender when a visitor points at a link"
+msgstr ""
+
+#: modules/speculative_loading/module.php:26
+msgid "Prerendering makes pages appear instantly but uses more server time. Logged-in users never get it."
+msgstr ""
+
+#: modules/speculative_loading/module.php:32
+msgid "Paths never loaded in advance"
+msgstr ""
+
+#: modules/speculative_loading/module.php:33
+msgid "One per line, starting with /. A * matches anything, like /cart/* or /shop/checkout/*. Pages that change something when opened belong here."
+msgstr ""
+
+#: modules/svg_uploads/module.php:11
+msgid "SVG uploads"
+msgstr ""
+
+#: modules/svg_uploads/module.php:12
+msgid "Lets the chosen roles upload SVG files. Every file is cleaned when it is uploaded: scripts, event handlers and references to other sites are removed, and a file that cannot be read as SVG is refused, as is compressed .svgz. SVGs show with their real size in the media library."
+msgstr ""
+
+#: modules/svg_uploads/module.php:19
+msgid "Who may upload SVG files"
+msgstr ""
+
+#: modules/svg_uploads/module.php:20
+msgid "They also need permission to upload files."
+msgstr ""
+
+#. translators: %s: plugin names.
+#: modules/svg_uploads/module.php:26
+#, php-format
+msgid "%s also handles SVG uploads. Keep one of them: with both, the stricter rule decides who may upload."
+msgstr ""
+
+#: modules/svg_uploads/Svg.php:95
+#: modules/svg_uploads/Svg.php:112
+msgid "Compressed SVG (.svgz) files are not accepted. Upload a plain .svg file."
+msgstr ""
+
+#: modules/svg_uploads/Svg.php:104
+msgid "You are not allowed to upload SVG files."
+msgstr ""
+
+#: modules/svg_uploads/Svg.php:108
+msgid "This SVG file could not be read, so it was not uploaded."
+msgstr ""
+
+#: modules/svg_uploads/Svg.php:116
+msgid "This SVG file could not be cleaned safely, so it was not uploaded."
+msgstr ""
+
+#: modules/svg_uploads/Svg.php:119
+msgid "This SVG file could not be saved."
+msgstr ""
+
+#: modules/users_extras/LastLogin.php:57
+msgid "Last login"
+msgstr ""
+
+#: modules/users_extras/LastLogin.php:58
+msgid "Registered"
+msgstr ""
+
+#: modules/users_extras/LastLogin.php:87
+msgid "Never"
+msgstr ""
+
+#. translators: %s: number of users.
+#: modules/users_extras/LastLogin.php:175
+#, php-format
+msgid "Never signed in %s"
+msgstr ""
+
+#. translators: %s: number of users.
+#: modules/users_extras/LastLogin.php:183
+#, php-format
+msgid "Not for 180 days %s"
+msgstr ""
+
+#: modules/users_extras/module.php:11
+msgid "Users list extras"
+msgstr ""
+
+#: modules/users_extras/module.php:12
+msgid "Adds \"Last login\" and \"Registered\" columns to the Users list, both sortable, and views for users who have never signed in or not for 180 days, so old accounts are easy to find and remove. Only the date of the last login is kept, written at most once a day; logins before the module was turned on are not known."
+msgstr ""
+
+#: modules/user_privacy/module.php:11
+msgid "User privacy"
+msgstr ""
+
+#: modules/user_privacy/module.php:12
+msgid "Keeps visitors from finding out the names people log in with: author lookups, author archives, the users REST route, the users sitemap and author details in embeds. Accounts whose public address name is their login name are listed below with a one-click fix."
+msgstr ""
+
+#: modules/user_privacy/module.php:21
+msgid "Block ?author= lookups only"
+msgstr ""
+
+#: modules/user_privacy/module.php:22
+msgid "Block lookups and author archives"
+msgstr ""
+
+#: modules/user_privacy/module.php:24
+msgid "Author pages for visitors"
+msgstr ""
+
+#: modules/user_privacy/module.php:25
+msgid "Both answer \"not found\". Keep author archives only if the site uses them, for example on a blog with several writers."
+msgstr ""
+
+#: modules/user_privacy/module.php:30
+msgid "Hide the users REST route from visitors"
+msgstr ""
+
+#: modules/user_privacy/module.php:31
+msgid "People who can edit posts still get it, so the editor's author picker keeps working."
+msgstr ""
+
+#: modules/user_privacy/module.php:36
+msgid "Remove the users sitemap"
+msgstr ""
+
+#: modules/user_privacy/module.php:41
+msgid "Remove author details from embeds"
+msgstr ""
+
+#: modules/user_privacy/module.php:42
+msgid "When another site embeds a post, it no longer gets the author's name and address."
+msgstr ""
+
+#: modules/user_privacy/Nicenames.php:55
+msgid "No account uses its login name in its public address."
+msgstr ""
+
+#. translators: %s: login name.
+#: modules/user_privacy/Nicenames.php:61
+#, php-format
+msgid "%s: the public address shows the login name."
+msgstr ""
+
+#: modules/user_privacy/Nicenames.php:72
+msgid "Fix"
+msgstr ""
+
+#: modules/user_privacy/Nicenames.php:85
+msgid "You are not allowed to change this account."
+msgstr ""
+
+#: modules/user_privacy/Nicenames.php:89
+msgid "No such account."
+msgstr ""
+
+#. translators: %s: login name.
+#: modules/user_privacy/Nicenames.php:108
+#, php-format
+msgid "The public address of %s no longer shows the login name."
+msgstr ""
+
+#: modules/version_strings/module.php:11
+msgid "Version strings"
+msgstr ""
+
+#: modules/version_strings/module.php:12
+msgid "Replaces the version number at the end of this site's CSS and JavaScript addresses with a short code. Browsers still fetch new files after an update, but nobody can read which WordPress or plugin versions run here."
+msgstr ""
+
+#: modules/wp7_controls/Controls.php:51
+msgid "The Connectors screen is managed by Tuonetti on this site."
+msgstr ""
+
+#: modules/wp7_controls/Controls.php:52
+msgid "Not allowed"
+msgstr ""
+
+#: modules/wp7_controls/module.php:11
+msgid "WordPress 7 controls"
+msgstr ""
+
+#: modules/wp7_controls/module.php:12
+msgid "Turns off the AI features WordPress 7 brings, unless WP_AI_SUPPORT in wp-config.php says otherwise, and hides Settings > Connectors (where AI and other service keys are entered) from everyone but the Tuonetti allow-list when Client mode is on."
+msgstr ""
+
+#: modules/wp7_controls/module.php:19
+msgid "AI features off"
+msgstr ""
+
+#: modules/wp7_controls/module.php:20
+msgid "WP_AI_SUPPORT in wp-config.php always wins over this box."
+msgstr ""
+
+#: modules/wp7_controls/module.php:25
+msgid "Connectors screen for the Tuonetti allow-list only"
+msgstr ""
+
+#: modules/wp7_controls/module.php:26
+msgid "Takes effect with Client mode on; without it, administrators keep the screen."
+msgstr ""
+
+#. translators: %s: WordPress version.
+#: src/Admin/Fields.php:47
+#, php-format
+msgid "Needs WordPress %s or newer."
+msgstr ""
+
+#: src/Admin/Fields.php:50
+msgid "Switched off in wp-config.php (WPE_TUO_DISABLE_MODULES)."
+msgstr ""
+
+#. translators: %s: plugin names.
+#: src/Admin/Fields.php:59
+#, php-format
+msgid "Also active: %s. Check that they do not both do the same thing."
+msgstr ""
+
+#: src/Admin/Fields.php:82
+msgid "I understand, turn it on."
+msgstr ""
+
+#: src/Admin/Fields.php:212
+msgid "(not set)"
+msgstr ""
+
+#: src/Admin/Fields.php:212
+msgid "(set; leave empty to keep)"
+msgstr ""
+
+#: src/Admin/Fields.php:215
+msgid "Clear"
+msgstr ""
+
+#: src/Admin/ImportExport.php:27
+msgid "Export"
+msgstr ""
+
+#: src/Admin/ImportExport.php:28
+msgid "Download this site's WP-Edits settings as a file. Secrets such as access keys and webhook addresses are never included."
+msgstr ""
+
+#: src/Admin/ImportExport.php:31
+msgid "Download export"
+msgstr ""
+
+#: src/Admin/ImportExport.php:34
+#: src/Admin/ImportExport.php:40
+msgid "Import"
+msgstr ""
+
+#: src/Admin/ImportExport.php:35
+msgid "Apply an export file from another site. Modules not in the file are turned off. Secrets on this site stay as they are. Nothing changes if any part of the file is wrong."
+msgstr ""
+
+#: src/Admin/ImportExport.php:39
+msgid "Also turn on modules that need a confirmation."
+msgstr ""
+
+#: src/Admin/ImportExport.php:75
+msgid "No file was uploaded."
+msgstr ""
+
+#: src/Admin/ImportExport.php:92
+msgid "Settings imported."
+msgstr ""
+
+#: src/Admin/ImportExport.php:110
+msgid "Host details checked."
+msgstr ""
+
+#: src/Admin/ImportExport.php:129
+msgid "not known"
+msgstr ""
+
+#: src/Admin/ImportExport.php:130
+msgid "yes"
+msgstr ""
+
+#: src/Admin/ImportExport.php:130
+msgid "no"
+msgstr ""
+
+#: src/Admin/ImportExport.php:132
+msgid "CDN or proxy in front"
+msgstr ""
+
+#: src/Admin/ImportExport.php:132
+#: src/Admin/ImportExport.php:137
+msgid "none found"
+msgstr ""
+
+#: src/Admin/ImportExport.php:133
+msgid "Local reverse proxy"
+msgstr ""
+
+#: src/Admin/ImportExport.php:134
+msgid "Web server"
+msgstr ""
+
+#: src/Admin/ImportExport.php:135
+msgid "PHP mode"
+msgstr ""
+
+#: src/Admin/ImportExport.php:136
+msgid "Hosting panel"
+msgstr ""
+
+#: src/Admin/ImportExport.php:137
+msgid "Managed host"
+msgstr ""
+
+#: src/Admin/ImportExport.php:138
+msgid "Request to itself"
+msgstr ""
+
+#: src/Admin/ImportExport.php:139
+msgid "Headers already sent"
+msgstr ""
+
+#: src/Admin/ImportExport.php:140
+msgid "Page cache"
+msgstr ""
+
+#: src/Admin/ImportExport.php:141
+msgid "Persistent object cache"
+msgstr ""
+
+#: src/Admin/ImportExport.php:142
+msgid "OPcache"
+msgstr ""
+
+#: src/Admin/ImportExport.php:143
+msgid "HTTPS"
+msgstr ""
+
+#: src/Admin/ImportExport.php:144
+msgid "Last checked"
+msgstr ""
+
+#: src/Admin/ImportExport.php:144
+msgid "never"
+msgstr ""
+
+#: src/Admin/ImportExport.php:146
+msgid "Host"
+msgstr ""
+
+#: src/Admin/Menu.php:81
+msgid "Support"
+msgstr ""
+
+#: src/Admin/Menu.php:82
+msgid "Changelog"
+msgstr ""
+
+#: src/Admin/Notices.php:90
+msgid "Dismiss"
+msgstr ""
+
+#: src/Admin/Page.php:67
+msgid "Unknown settings group."
+msgstr ""
+
+#: src/Admin/Page.php:104
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/Page.php:164
+msgid "Speed"
+msgstr ""
+
+#: src/Admin/Page.php:166
+msgid "Content"
+msgstr ""
+
+#: src/Admin/Page.php:167
+msgid "Admin"
+msgstr ""
+
+#: src/Admin/Page.php:168
+msgid "Agency"
+msgstr ""
+
+#: src/Admin/Page.php:211
+msgid "No modules in this group yet."
+msgstr ""
+
+#: src/Admin/Page.php:222
+msgid "Save changes"
+msgstr ""
+
+#. translators: 1: setting key, 2: module id.
+#: src/Settings.php:65
+#, php-format
+msgid "%1$s is not a setting of %2$s."
+msgstr ""
+
+#. translators: %s: module id.
+#: src/Settings.php:227
+#, php-format
+msgid "The import holds a secret for %s. Exports never do; secrets are set on each site."
+msgstr ""
+
+#. translators: 1: module id, 2: WordPress version.
+#: src/Settings.php:288
+#, php-format
+msgid "%1$s needs WordPress %2$s or newer."
+msgstr ""
+
+#. translators: %s: module id.
+#: src/Settings.php:295
+#, php-format
+msgid "Turning on %s needs a confirmation."
+msgstr ""
+
+#: src/Settings.php:318
+msgid "The module could not prepare its settings."
+msgstr ""
+
+#. translators: %s: module id.
+#: src/Settings.php:414
+#, php-format
+msgid "There is no module called %s."
+msgstr ""
+
+#: src/Settings.php:422
+msgid "The import file is larger than 256 KB."
+msgstr ""
+
+#: src/Settings.php:426
+msgid "This is not a WP-Edits export file."
+msgstr ""
+
+#: src/Types.php:53
+msgid "an address is empty."
+msgstr ""
+
+#: src/Types.php:63
+msgid "unknown setting type."
+msgstr ""
+
+#: src/Types.php:81
+msgid "must be on or off."
+msgstr ""
+
+#: src/Types.php:94
+msgid "must be a whole number."
+msgstr ""
+
+#. translators: 1: smallest allowed number, 2: largest allowed number.
+#: src/Types.php:100
+#, php-format
+msgid "must be between %1$d and %2$d."
+msgstr ""
+
+#: src/Types.php:113
+msgid "is not one of the choices."
+msgstr ""
+
+#: src/Types.php:125
+msgid "must be plain text."
+msgstr ""
+
+#. translators: %d: most characters allowed.
+#: src/Types.php:130
+#, php-format
+msgid "may be at most %d characters long."
+msgstr ""
+
+#: src/Types.php:133
+msgid "is not in the expected format."
+msgstr ""
+
+#: src/Types.php:145
+msgid "must be text."
+msgstr ""
+
+#. translators: %d: most bytes allowed.
+#: src/Types.php:150
+#, php-format
+msgid "may be at most %d bytes long."
+msgstr ""
+
+#: src/Types.php:168
+msgid "must be a web address."
+msgstr ""
+
+#: src/Types.php:172
+msgid "must be an https:// address without a user name or password."
+msgstr ""
+
+#: src/Types.php:172
+msgid "must be an http:// or https:// address without a user name or password."
+msgstr ""
+
+#: src/Types.php:187
+msgid "must be an email address."
+msgstr ""
+
+#. translators: %d: most characters allowed.
+#: src/Types.php:200
+#, php-format
+msgid "each item must be text of 1 to %d characters."
+msgstr ""
+
+#. translators: %s: the refused item.
+#: src/Types.php:204
+#, php-format
+msgid "\"%s\" is not in the expected form."
+msgstr ""
+
+#. translators: %s: the refused item.
+#: src/Types.php:208
+#, php-format
+msgid "\"%s\" is not one of the choices."
+msgstr ""
+
+#: src/Types.php:220
+msgid "names a role that does not exist."
+msgstr ""
+
+#: src/Types.php:235
+msgid "names a user that does not exist."
+msgstr ""
+
+#: src/Types.php:249
+msgid "must be a list of post types and numbers."
+msgstr ""
+
+#: src/Types.php:254
+msgid "names a post type in the wrong form."
+msgstr ""
+
+#: src/Types.php:275
+msgid "must be a list."
+msgstr ""
+
+#. translators: %d: most items allowed.
+#: src/Types.php:279
+#, php-format
+msgid "may hold at most %d items."
+msgstr ""
+
+#: src/Types.php:304
+msgid "Value"
+msgstr ""
+
+#. translators: 1: setting name, 2: why the value was refused.
+#: src/Types.php:306
+#, php-format
+msgid "%1$s %2$s"
+msgstr ""
+
+#: src/Upgrade.php:86
+msgid "There is no 1.x backup on this site."
+msgstr ""
+
+#: wp-edits-by-tuonetti.php:42
+msgid "WP-Edits by Tuonetti needs PHP 8.2 and WordPress 6.6 or newer, and is not running."
+msgstr ""

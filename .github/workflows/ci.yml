@@ -1,5 +1,9 @@
 name: CI
 
+# Quick checks on every pull request and on main: static analysis on one job,
+# the repository checks and test suites on PHP 8.3 with the latest WordPress
+# on the other. The full PHP x WordPress matrix runs nightly (nightly.yml).
+
 on:
   pull_request:
   push:
@@ -8,13 +12,13 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  checks:
+  static:
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        php: ['7.4', '8.3']
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -24,7 +28,7 @@ jobs:
       - name: Set up PHP
         uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
         with:
-          php-version: ${{ matrix.php }}
+          php-version: '8.3'
           coverage: none
           tools: composer
 
@@ -32,18 +36,60 @@ jobs:
         run: composer validate --strict
 
       - name: Install libraries
-        run: composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader
+        run: composer install --no-interaction --prefer-dist
 
       - name: Check libraries for known vulnerabilities
-        run: composer audit --no-dev --locked
+        run: composer audit --locked
 
-      - name: Lint and tests
-        run: |
-          bash scripts/php-lint.sh
-          php tests/smoke-structure.php
-          php tests/updater-url.php
+      - name: Coding standards
+        run: composer lint
 
-      - name: Build the release package (not published)
-        run: |
-          VERSION="$(sed -n 's/^ \* Version: *//p' wp-edits-by-tuonetti.php | head -1)"
-          php scripts/build-release.php "v${VERSION}"
+      - name: Static analysis
+        run: composer stan
+
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # The upgrade test runs the 1.1.0 release commit from history next to 2.0.
+          fetch-depth: 0
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        with:
+          php-version: '8.3'
+          coverage: none
+          tools: composer
+          extensions: sqlite3, pdo_sqlite, intl, gd
+
+      - name: Cache WordPress downloads
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            tests/tmp/wordpress-*
+            tests/tmp/wp-tests-*
+            tests/tmp/sqlite-plugin
+            tests/tmp/wp-cli.phar
+          key: wordpress-${{ hashFiles('tests/bin/install-wp.sh') }}-latest
+
+      - name: Install libraries
+        run: composer install --no-interaction --prefer-dist
+
+      - name: Build the bundled libraries
+        run: php scripts/build-lib.php
+
+      - name: Set up WordPress
+        run: bash tests/bin/install-wp.sh latest
+
+      # After WordPress is set up: the translation check needs its WP-CLI.
+      - name: Repository checks
+        run: composer checks
+
+      - name: Tests
+        env:
+          # The 1.1.0 upgrade test fails, instead of skipping, if the 1.1.0 commit is missing.
+          WPE_TUO_REQUIRE_LEGACY: '1'
+        run: composer test

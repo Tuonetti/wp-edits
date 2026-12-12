@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<ruleset name="WP-Edits by Tuonetti">
+	<description>WordPress Coding Standards with the security sniffs, PHP 8.2+.</description>
+
+	<file>.</file>
+	<exclude-pattern>/vendor/*</exclude-pattern>
+	<exclude-pattern>/lib/*</exclude-pattern>
+	<exclude-pattern>/build/*</exclude-pattern>
+	<exclude-pattern>/dev/*</exclude-pattern>
+	<exclude-pattern>/tests/*</exclude-pattern>
+	<exclude-pattern>/languages/*</exclude-pattern>
+	<exclude-pattern>/src/ModuleIndex.php</exclude-pattern>
+
+	<arg name="extensions" value="php"/>
+	<arg name="colors"/>
+	<arg value="sp"/>
+	<arg name="parallel" value="8"/>
+
+	<config name="testVersion" value="8.2-"/>
+	<config name="minimum_wp_version" value="6.6"/>
+
+	<rule ref="WordPress-Extra"/>
+	<rule ref="WordPress.Security"/>
+	<rule ref="PHPCompatibilityWP"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="wpe-tuo"/>
+			</property>
+		</properties>
+	</rule>
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="wpe_tuo"/>
+				<element value="Tuonetti\WPEdits"/>
+			</property>
+		</properties>
+	</rule>
+
+	<!-- PSR-4 class files (src/, modules/) are named after their class. -->
+	<rule ref="WordPress.Files.FileName">
+		<exclude-pattern>/src/*</exclude-pattern>
+		<exclude-pattern>/modules/*</exclude-pattern>
+	</rule>
+
+	<!-- Command-line build scripts print to the terminal, not to a web page. -->
+	<rule ref="WordPress.Security.EscapeOutput">
+		<exclude-pattern>/scripts/*</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.WP.AlternativeFunctions">
+		<exclude-pattern>/scripts/*</exclude-pattern>
+	</rule>
+	<!-- Build scripts never run inside WordPress and are not shipped. -->
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<exclude-pattern>/scripts/*</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.PHP.DevelopmentFunctions">
+		<exclude-pattern>/scripts/*</exclude-pattern>
+	</rule>
+	<!-- DOM property names (documentElement, parentNode) are PHP's, not ours. -->
+	<rule ref="WordPress.NamingConventions.ValidVariableName.UsedPropertyNotSnakeCase">
+		<exclude-pattern>/scripts/*</exclude-pattern>
+	</rule>
+</ruleset>

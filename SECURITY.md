@@ -11,5 +11,5 @@ We aim to reply within a week.
 
 ## Supported versions
 
-Only the latest release gets security fixes. Sites update to it from the
-Plugins screen.
+Only the latest release gets security fixes: 2.x now, 1.x no longer.
+Sites update to it from the Plugins screen.

@@ -15,6 +15,8 @@ done < <(find . \
   -path './.git' -prune -o \
   -path './vendor' -prune -o \
   -path './build' -prune -o \
+  -path './lib' -prune -o \
+  -path './tests/tmp' -prune -o \
   -type f -name '*.php' -print0)
 
 printf 'OK: linted %d PHP file(s)\n' "$count"

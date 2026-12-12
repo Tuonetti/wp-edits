@@ -2,6 +2,54 @@
 
 All notable changes to WP-Edits by Tuonetti.
 
+## [2.0.0] - 2026-12-07
+
+A new core and 32 modules in five groups (speed, security, content, admin,
+agency). Every module is off until it is switched on, except Admin branding
+and Site health, and a module that is off loads no code.
+
+### Added
+
+- **Tuonetti menu** in wp-admin with a tab per group and a Tools tab for
+  export, import and the detected host details.
+- New modules: Admin alerts, Admin branding, Agent abilities (WordPress
+  6.9), Block control, Branded login page, Client mode, Database cleanup,
+  Environment badge and staging safety, Feeds off, Google Fonts, Header and
+  footer code, Image settings, Login protection, Public preview links,
+  Security headers, Site health, Speculative loading (WordPress 6.8), Users
+  list extras, Version strings, WordPress 7 controls (WordPress 7.0).
+- The 1.1.0 features continue as modules, most with more to them:
+  Maintenance and coming soon, Duplicate posts, REST API access, Hardening
+  (with XML-RPC), User privacy (user enumeration), SVG uploads, Comments off,
+  Heartbeat and autosave, Front-end cleanup, Admin cleanup (dashboard
+  widgets), Content tweaks (excerpt length, `[year]`) and Media file names.
+- WP-CLI commands under `wp wp-edits` for modules, settings, export and
+  import, login unlocks, site health and going back to 1.x.
+- `WPE_TUO_DISABLE_MODULES` in `wp-config.php` switches modules off without
+  wp-admin.
+- Finnish translation.
+
+### Changed
+
+- Settings from 1.1.0 are moved to the new modules on update; the features
+  that were on stay on with the same settings. A copy of the old settings is
+  kept, and `wp wp-edits upgrade restore-1x` puts it back.
+- Export and import leave out settings that belong to one site: Client
+  mode's allowed users and Environment badge's production address.
+- `?author=` lookups now answer 404.
+- Comments off removes only WordPress's own comment REST routes, so other
+  plugins' routes keep working.
+- The coming soon page is Tuonetti's own design. Its logo and message
+  settings are removed, and so is the login link on the page.
+- Removing generator tags also removes known plugins' tags, together with
+  WordPress's own.
+- Requires PHP 8.2 and WordPress 6.6 or newer.
+
+### Removed
+
+- "Remove ?ver query strings", which broke cache busting after updates. Use
+  Version strings instead: it hides the versions and keeps cache busting.
+
 ## [1.1.0] - 2026-12-05
 
 First public release. Updates now come from the public GitHub releases of

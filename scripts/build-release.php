@@ -2,13 +2,17 @@
 /**
  * Build the release files for one version.
  *
- * Usage: php scripts/build-release.php v1.2.3
+ * Usage: php scripts/build-release.php v1.2.3 [--out=<dir>]
  *
- * Run `composer install --no-dev` first. Writes to build/:
+ * Run `composer install` and `php scripts/build-lib.php` first. Writes to
+ * build/ (or --out):
  *   wp-edits-by-tuonetti.zip   the plugin, ready to install
  *   wp-edits-by-tuonetti.json  update metadata that sites read
  *   SHA256SUMS                 checksums of both
  *   release-notes.md           this version's changelog section
+ *
+ * The staged plugin folder is scanned with scan-banned.php before it is
+ * zipped; a hit stops the build.
  *
  * @package WP_Edits_By_Tuonetti
  */
@@ -23,27 +27,23 @@ const MAIN_FILE = 'wp-edits-by-tuonetti.php';
 const INCLUDE_PATHS = array(
 	'wp-edits-by-tuonetti.php',
 	'uninstall.php',
-	'includes',
-	'features',
-	'vendor',
+	'src',
+	'modules',
+	'assets',
+	'languages',
+	'lib',
 	'LICENSE',
 	'README.md',
 	'CHANGELOG.md',
 );
 
-/** Paths inside vendor/ that are never shipped. */
-const VENDOR_EXCLUDE_PATTERNS = array(
-	'#/\.git(/|$)#',
-	'#/\.github(/|$)#',
-	'#/tests?(/|$)#',
-	'#/examples(/|$)#',
-	'#/build(/|$)#',
-	'#/phpunit\.xml(\.dist)?$#',
-	'#/phpcs\.xml(\.dist)?$#',
-	'#/\.editorconfig$#',
-	'#/\.gitattributes$#',
-	'#/\.gitignore$#',
-	'#/svg-scanner\.php$#',
+/** Paths that may be missing while there is nothing in them yet. */
+const OPTIONAL_PATHS = array( 'modules', 'languages' );
+
+/** Libraries the plugin needs at run time, built by scripts/build-lib.php. */
+const LIB_FILES = array(
+	'lib/plugin-update-checker/plugin-update-checker.php',
+	'lib/svg-sanitize/Sanitizer.php',
 );
 
 function fail( string $message ): void {
@@ -51,14 +51,37 @@ function fail( string $message ): void {
 	exit( 1 );
 }
 
+function remove_tree( string $dir ): void {
+	if ( ! is_dir( $dir ) ) {
+		return;
+	}
+	$it = new RecursiveIteratorIterator( new RecursiveDirectoryIterator( $dir, FilesystemIterator::SKIP_DOTS ), RecursiveIteratorIterator::CHILD_FIRST );
+	foreach ( $it as $f ) {
+		$f->isDir() && ! $f->isLink() ? rmdir( $f->getPathname() ) : unlink( $f->getPathname() );
+	}
+	rmdir( $dir );
+}
+
 $root = dirname( __DIR__ );
 chdir( $root );
 
-$tag = $argv[1] ?? '';
-if ( ! preg_match( '/^v(\d+\.\d+\.\d+)$/', $tag, $m ) ) {
+$release_tag = '';
+$build       = $root . '/build';
+foreach ( array_slice( $argv, 1 ) as $arg ) {
+	if ( str_starts_with( $arg, '--out=' ) ) {
+		$build = rtrim( substr( $arg, 6 ), '/' );
+	} elseif ( '' === $release_tag ) {
+		$release_tag = $arg;
+	} else {
+		fail( "unknown argument {$arg}" );
+	}
+}
+// A pre-release tag (v2.0.0-dev) builds a test package; only plain versions are published.
+if ( '' === $build || ! preg_match( '/^v(\d+\.\d+\.\d+)(-[0-9A-Za-z.]+)?$/', $release_tag, $m ) ) {
 	fail( 'give the tag, like v1.2.3' );
 }
-$version = $m[1];
+$version    = $m[1] . ( $m[2] ?? '' );
+$prerelease = '' !== ( $m[2] ?? '' );
 
 // The tag, the plugin header and the version constant must agree.
 $main = (string) file_get_contents( MAIN_FILE );
@@ -74,56 +97,69 @@ $header = function ( string $name ) use ( $main ): string {
 
 // This version's changelog section.
 $changelog = (string) file_get_contents( 'CHANGELOG.md' );
-if ( ! preg_match( '/^## \[?' . preg_quote( $version, '/' ) . '\]?[^\n]*\n(.*?)(?=^## |\z)/ms', $changelog, $cm ) ) {
+if ( preg_match( '/^## \[?' . preg_quote( $version, '/' ) . '\]?[^\n]*\n(.*?)(?=^## |\z)/ms', $changelog, $cm ) ) {
+	$notes = trim( $cm[1] );
+} elseif ( $prerelease ) {
+	$notes = 'Development build.';
+} else {
 	fail( "CHANGELOG.md has no section for {$version}" );
 }
-$notes = trim( $cm[1] );
 
-if ( ! is_file( 'vendor/autoload.php' ) ) {
-	fail( 'vendor/ is missing: run composer install --no-dev first' );
+foreach ( LIB_FILES as $lib_file ) {
+	if ( ! is_file( $lib_file ) ) {
+		fail( "{$lib_file} is missing: run php scripts/build-lib.php first" );
+	}
 }
 
 // Fresh build folder.
-$build = $root . '/build';
-if ( is_dir( $build ) ) {
-	$it = new RecursiveIteratorIterator( new RecursiveDirectoryIterator( $build, FilesystemIterator::SKIP_DOTS ), RecursiveIteratorIterator::CHILD_FIRST );
-	foreach ( $it as $f ) {
-		$f->isDir() ? rmdir( $f->getPathname() ) : unlink( $f->getPathname() );
-	}
-	rmdir( $build );
-}
+remove_tree( $build );
 mkdir( $build, 0755, true );
 
 // Collect the files.
 $files = array();
-foreach ( INCLUDE_PATHS as $path ) {
-	if ( is_file( $path ) ) {
-		$files[] = $path;
+foreach ( INCLUDE_PATHS as $include_path ) {
+	if ( is_file( $include_path ) ) {
+		$files[] = $include_path;
 		continue;
 	}
-	if ( ! is_dir( $path ) ) {
-		fail( "missing {$path}" );
+	if ( ! is_dir( $include_path ) ) {
+		if ( in_array( $include_path, OPTIONAL_PATHS, true ) ) {
+			continue;
+		}
+		fail( "missing {$include_path}" );
 	}
-	$it = new RecursiveIteratorIterator( new RecursiveDirectoryIterator( $path, FilesystemIterator::SKIP_DOTS ) );
+	$it = new RecursiveIteratorIterator( new RecursiveDirectoryIterator( $include_path, FilesystemIterator::SKIP_DOTS ) );
 	foreach ( $it as $f ) {
 		if ( $f->isLink() ) {
 			fail( 'symbolic link in the package: ' . $f->getPathname() );
 		}
-		if ( ! $f->isFile() ) {
+		if ( ! $f->isFile() || '.gitkeep' === $f->getFilename() ) {
 			continue;
 		}
-		$rel = str_replace( DIRECTORY_SEPARATOR, '/', $f->getPathname() );
-		if ( 0 === strpos( $rel, 'vendor/' ) ) {
-			foreach ( VENDOR_EXCLUDE_PATTERNS as $pattern ) {
-				if ( preg_match( $pattern, $rel ) ) {
-					continue 2;
-				}
-			}
-		}
-		$files[] = $rel;
+		$files[] = str_replace( DIRECTORY_SEPARATOR, '/', $f->getPathname() );
 	}
 }
 sort( $files );
+
+// Stage the plugin folder and scan it before anything is zipped.
+$stage = $build . '/stage/' . SLUG;
+foreach ( $files as $rel ) {
+	if ( ! is_dir( dirname( "{$stage}/{$rel}" ) ) ) {
+		mkdir( dirname( "{$stage}/{$rel}" ), 0755, true );
+	}
+	if ( ! copy( $rel, "{$stage}/{$rel}" ) ) {
+		fail( "cannot copy {$rel}" );
+	}
+}
+$scan = escapeshellarg( PHP_BINARY ) . ' ' . escapeshellarg( __DIR__ . '/scan-banned.php' ) . ' ' . escapeshellarg( $stage );
+if ( is_file( $root . '/dev/banned-extra.txt' ) ) {
+	$scan .= ' --extra=' . escapeshellarg( $root . '/dev/banned-extra.txt' );
+}
+passthru( $scan, $scan_code ); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.system_calls_passthru -- build script, run by hand or in CI.
+if ( 0 !== $scan_code ) {
+	remove_tree( $build . '/stage' );
+	fail( 'the package holds banned words or secrets, see above' );
+}
 
 // The zip: one top folder named after the plugin, so updates replace it in place.
 $zip_path = $build . '/' . SLUG . '.zip';
@@ -132,9 +168,10 @@ if ( true !== $zip->open( $zip_path, ZipArchive::CREATE | ZipArchive::OVERWRITE 
 	fail( 'cannot create the zip' );
 }
 foreach ( $files as $rel ) {
-	$zip->addFile( $rel, SLUG . '/' . $rel );
+	$zip->addFile( "{$stage}/{$rel}", SLUG . '/' . $rel );
 }
 $zip->close();
+remove_tree( $build . '/stage' );
 
 // Changelog as simple HTML for the "View details" window in wp-admin.
 // Wrapped lines are joined first: a list item or paragraph runs until a
@@ -162,7 +199,7 @@ foreach ( preg_split( '/\R/', $notes ) as $line ) {
 		$blocks[] = array( 'p', $line );
 	}
 }
-$inline = function ( string $text ): string {
+$inline  = function ( string $text ): string {
 	$text = htmlspecialchars( $text, ENT_QUOTES, 'UTF-8' );
 	$text = preg_replace( '/\*\*(.+?)\*\*/', '<strong>$1</strong>', $text );
 	return (string) preg_replace( '/`(.+?)`/', '<code>$1</code>', $text );
@@ -207,7 +244,7 @@ $metadata = array(
 		'changelog'   => '<h4>' . $version . '</h4>' . $html,
 	),
 );
-$tested = $header( 'Tested up to' );
+$tested   = $header( 'Tested up to' );
 if ( '' !== $tested ) {
 	$metadata['tested'] = $tested;
 }

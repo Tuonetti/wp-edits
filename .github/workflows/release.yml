@@ -30,6 +30,8 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          # The upgrade test runs the 1.1.0 release commit from history next to 2.0.
+          fetch-depth: 0
 
       - name: Set up PHP
         uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
@@ -37,18 +39,29 @@ jobs:
           php-version: '8.3'
           coverage: none
           tools: composer
+          extensions: sqlite3, pdo_sqlite, intl, gd
 
+      # The development tools are needed for the tests; vendor/ itself is
+      # never shipped (the zip carries lib/, built below).
       - name: Install libraries
-        run: composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader
+        run: composer install --no-interaction --prefer-dist
 
       - name: Check libraries for known vulnerabilities
-        run: composer audit --no-dev --locked
+        run: composer audit --locked
 
-      - name: Lint and tests
+      - name: Build the bundled libraries
+        run: php scripts/build-lib.php
+
+      - name: Set up WordPress
+        run: bash tests/bin/install-wp.sh latest
+
+      - name: Repository checks and tests
+        env:
+          # The 1.1.0 upgrade test fails, instead of skipping, if the 1.1.0 commit is missing.
+          WPE_TUO_REQUIRE_LEGACY: '1'
         run: |
-          bash scripts/php-lint.sh
-          php tests/smoke-structure.php
-          php tests/updater-url.php
+          composer checks
+          composer test
 
       - name: Build
         env:

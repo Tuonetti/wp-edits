@@ -1,0 +1,10 @@
+{
+	"modules": {
+		"hardening": true,
+		"admin_branding": true,
+		"site_health": true
+	},
+	"settings": {
+		"hardening": { "no_file_editor": false, "xmlrpc": "off", "app_passwords": "on", "hide_version": false, "remember_days": 0 }
+	}
+}

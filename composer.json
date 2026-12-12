@@ -1,6 +1,6 @@
 {
 	"name": "tuonetti/wp-edits-by-tuonetti",
-	"description": "Modular WordPress site tweaks with per-feature toggles.",
+	"description": "Tuonetti's site toolkit for WordPress: speed, cleanup, security and agency modules that cost nothing until ticked.",
 	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
 	"authors": [
@@ -10,14 +10,49 @@
 		}
 	],
 	"require": {
-		"php": ">=7.4",
+		"php": ">=8.2",
 		"yahnis-elsts/plugin-update-checker": "^6.0",
 		"enshrined/svg-sanitize": "^1.1"
 	},
+	"require-dev": {
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+		"php-stubs/wordpress-stubs": "^7.1",
+		"php-stubs/wp-cli-stubs": "^2.11",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"phpunit/phpunit": "^9.6",
+		"wp-coding-standards/wpcs": "^3.1",
+		"yoast/phpunit-polyfills": "^1.1"
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"Tuonetti\\WPEdits\\Tests\\Http\\": "tests/Http/",
+			"Tuonetti\\WPEdits\\Tests\\": "tests/Integration/"
+		}
+	},
+	"scripts": {
+		"test": [
+			"@test:int",
+			"@test:http"
+		],
+		"test:int": "phpunit --testsuite integration",
+		"test:http": "phpunit --testsuite http",
+		"lint": "phpcs",
+		"stan": "bash scripts/phpstan.sh",
+		"checks": [
+			"bash scripts/php-lint.sh",
+			"php scripts/build-index.php --check",
+			"php scripts/scan-banned.php . --extra=dev/banned-extra.txt --skip=dev --skip=vendor --skip=lib --skip=build --skip=tests/tmp",
+			"php scripts/check-i18n.php"
+		],
+		"build-lib": "php scripts/build-lib.php"
+	},
 	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		},
 		"optimize-autoloader": true,
 		"platform": {
-			"php": "7.4.33"
+			"php": "8.2.29"
 		},
 		"sort-packages": true
 	}

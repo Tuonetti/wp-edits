@@ -1,0 +1,16 @@
+{
+	"files": [
+		"src/Autoloader.php",
+		"src/Loader.php",
+		"src/ModuleIndex.php",
+		"src/Options.php",
+		"src/Plugin.php",
+		"wp-edits-by-tuonetti.php"
+	],
+	"hooks": [
+		"init:Tuonetti\\WPEdits\\Plugin::load_textdomain",
+		"plugins_loaded:Tuonetti\\WPEdits\\Plugin::check_version",
+		"plugins_loaded:Tuonetti\\WPEdits\\Plugin::load_modules"
+	],
+	"assets": []
+}

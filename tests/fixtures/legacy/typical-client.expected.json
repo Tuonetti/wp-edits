@@ -1,0 +1,28 @@
+{
+	"modules": {
+		"maintenance": true,
+		"rest_access": true,
+		"hardening": true,
+		"user_privacy": true,
+		"content_tweaks": true,
+		"media_filenames": true,
+		"heartbeat_autosave": true,
+		"frontend_cleanup": true,
+		"admin_cleanup": true,
+		"svg_uploads": true,
+		"admin_branding": true,
+		"site_health": true
+	},
+	"settings": {
+		"maintenance": { "mode": "coming_soon", "roles": [ "administrator" ], "access_key": "k3yfromonepointone0", "cookie_days": 14 },
+		"rest_access": { "mode": "logged_in", "allow": [], "block": [] },
+		"hardening": { "no_file_editor": true, "xmlrpc": "off", "app_passwords": "off", "hide_version": false, "remember_days": 0 },
+		"user_privacy": { "authors": "lookup", "users_rest": true, "users_sitemap": true, "embed_author": true },
+		"content_tweaks": { "excerpt_length": 0, "read_more": "", "shortcodes": true, "copyright_from": 0, "no_attachment_pages": false, "no_editor_extras": false },
+		"media_filenames": { "lowercase": true, "transliterate": false, "dashes": false },
+		"heartbeat_autosave": { "heartbeat_dashboard": "custom", "heartbeat_editor": "custom", "heartbeat_front": "off", "interval": 120, "autosave": 0, "revisions": 5, "revisions_by_type": [] },
+		"frontend_cleanup": { "emojis": true, "embeds": true, "rsd": true, "wlw": true, "shortlink": true, "rest_link": false, "feed_links": false, "adjacent_posts": true, "generators": true, "jquery_migrate": false, "dashicons": false, "global_styles": false, "self_pingbacks": true, "block_css": "keep" },
+		"admin_cleanup": { "widgets": [ "dashboard_quick_press", "dashboard_primary" ], "no_howdy": false, "admin_bar_admins_only": false, "notices_admins_only": false },
+		"svg_uploads": { "roles": [ "administrator" ] }
+	}
+}

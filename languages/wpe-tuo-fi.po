@@ -1,0 +1,3364 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fi\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-07T14:15:07+00:00\n"
+"POT-Creation-Date: 2026-12-07T14:15:07+00:00\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Project-Id-Version: WP-Edits by Tuonetti\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Domain: wpe-tuo\n"
+
+#. Plugin Name of the plugin
+#: wp-edits-by-tuonetti.php:3
+msgid "WP-Edits by Tuonetti"
+msgstr "WP-Edits by Tuonetti"
+
+#. Plugin URI of the plugin
+#: wp-edits-by-tuonetti.php:4
+msgid "https://github.com/Tuonetti/wp-edits"
+msgstr "https://github.com/Tuonetti/wp-edits"
+
+#. Description of the plugin
+#: wp-edits-by-tuonetti.php:5
+msgid "Tuonetti's site toolkit: speed, cleanup, security and agency modules that load nothing until switched on. Settings are under the Tuonetti menu."
+msgstr "Tuonetin työkalupakki sivustoille: nopeus-, siivous-, tietoturva- ja toimistomoduulit, jotka eivät lataa mitään ennen käyttöönottoa. Asetukset löytyvät Tuonetti-valikosta."
+
+#. Author of the plugin
+#: wp-edits-by-tuonetti.php:9
+#: modules/admin_branding/Branding.php:36
+#: modules/admin_branding/Branding.php:39
+#: modules/admin_branding/Dashboard.php:28
+#: src/Admin/Menu.php:49
+#: src/Admin/Menu.php:50
+#: src/Admin/Page.php:39
+msgid "Tuonetti"
+msgstr "Tuonetti"
+
+#. Author URI of the plugin
+#: wp-edits-by-tuonetti.php:10
+msgid "https://tuonetti.fi"
+msgstr "https://tuonetti.fi"
+
+#: modules/admin_alerts/module.php:13
+msgid "Admin alerts"
+msgstr "Ylläpitäjähälytykset"
+
+#: modules/admin_alerts/module.php:14
+msgid "Sends an email, and optionally a webhook message such as Slack, when an administrator account is created, a user becomes administrator, a plugin is installed or activated, the theme is switched or WP-Edits settings change. At most 20 alerts an hour, so an attack can't flood the inbox. Sent from a background event, so a slow mail server never slows the action."
+msgstr "Lähettää sähköpostin ja halutessasi webhook-viestin, esimerkiksi Slackiin, kun ylläpitäjätili luodaan, käyttäjästä tulee ylläpitäjä, lisäosa asennetaan tai otetaan käyttöön, teema vaihdetaan tai WP-Editsin asetukset muuttuvat. Enintään 20 hälytystä tunnissa, joten hyökkäys ei voi tukkia postilaatikkoa. Lähetetään taustatehtävänä, joten hidas sähköpostipalvelin ei hidasta toimintoa."
+
+#: modules/admin_alerts/module.php:21
+msgid "Send alerts to"
+msgstr "Lähetä hälytykset osoitteisiin"
+
+#: modules/admin_alerts/module.php:22
+msgid "One address per line. Empty: the site's administration email address."
+msgstr "Yksi osoite riviä kohden. Tyhjä: sivuston ylläpidon sähköpostiosoite."
+
+#: modules/admin_alerts/module.php:28
+msgid "Webhook (optional)"
+msgstr "Webhook (valinnainen)"
+
+#: modules/admin_alerts/module.php:29
+msgid "An https:// address, such as a Slack incoming webhook. Each alert is posted as {\"text\": \"...\"}. Never exported."
+msgstr "https://-osoite, esimerkiksi Slackin incoming webhook. Jokainen hälytys lähetetään muodossa {\"text\": \"...\"}. Ei koskaan mukana viennissä."
+
+#: modules/admin_alerts/module.php:36
+msgid "An administrator account is created"
+msgstr "Ylläpitäjätili luodaan"
+
+#: modules/admin_alerts/module.php:37
+msgid "A user becomes administrator"
+msgstr "Käyttäjästä tulee ylläpitäjä"
+
+#: modules/admin_alerts/module.php:38
+msgid "A plugin is installed"
+msgstr "Lisäosa asennetaan"
+
+#: modules/admin_alerts/module.php:39
+msgid "A plugin is activated"
+msgstr "Lisäosa otetaan käyttöön"
+
+#: modules/admin_alerts/module.php:40
+msgid "The theme is switched"
+msgstr "Teema vaihdetaan"
+
+#: modules/admin_alerts/module.php:41
+msgid "WP-Edits settings change"
+msgstr "WP-Editsin asetukset muuttuvat"
+
+#: modules/admin_alerts/module.php:42
+msgid "A hosting check turns critical (Site health)"
+msgstr "Palvelinympäristön tarkistus muuttuu kriittiseksi (Sivuston terveys)"
+
+#: modules/admin_alerts/module.php:43
+msgid "An agent changes something through WP-Edits abilities"
+msgstr "Agentti muuttaa jotain WP-Editsin toimintojen kautta"
+
+#: modules/admin_alerts/module.php:45
+msgid "Alert when"
+msgstr "Hälytä, kun"
+
+#. translators: %s: email addresses.
+#: modules/admin_alerts/Sender.php:106
+#, php-format
+msgid "Alerts go to: %s"
+msgstr "Hälytykset menevät osoitteisiin: %s"
+
+#: modules/admin_alerts/Sender.php:106
+msgid "nobody (no valid address)"
+msgstr "ei kenellekään (ei kelvollista osoitetta)"
+
+#: modules/admin_alerts/Sender.php:107
+msgid "Webhook: set"
+msgstr "Webhook: asetettu"
+
+#: modules/admin_alerts/Sender.php:107
+msgid "Webhook: not set"
+msgstr "Webhook: ei asetettu"
+
+#. translators: 1: alerts sent, 2: the hourly limit.
+#: modules/admin_alerts/Sender.php:109
+#, php-format
+msgid "Sent in the last hour: %1$d of %2$d"
+msgstr "Lähetetty viimeisen tunnin aikana: %1$d / %2$d"
+
+#. translators: %d: number of alerts.
+#: modules/admin_alerts/Sender.php:113
+#, php-format
+msgid "%d alert held back; a summary follows when the hour ends."
+msgid_plural "%d alerts held back; a summary follows when the hour ends."
+msgstr[0] "%d hälytys pidätetty; yhteenveto tulee tunnin päättyessä."
+msgstr[1] "%d hälytystä pidätetty; yhteenveto tulee tunnin päättyessä."
+
+#: modules/admin_alerts/Sender.php:128
+msgid "nobody signed in (a visitor or a background task)"
+msgstr "kukaan ei ole kirjautuneena (vierailija tai taustatehtävä)"
+
+#. translators: 1: site name, 2: site address.
+#: modules/admin_alerts/Sender.php:135
+#: modules/admin_alerts/Sender.php:243
+#, php-format
+msgid "Site: %1$s (%2$s)"
+msgstr "Sivusto: %1$s (%2$s)"
+
+#. translators: %s: what happened.
+#: modules/admin_alerts/Sender.php:137
+#, php-format
+msgid "What: %s"
+msgstr "Mitä: %s"
+
+#. translators: %s: user login.
+#: modules/admin_alerts/Sender.php:139
+#, php-format
+msgid "Who: %s"
+msgstr "Kuka: %s"
+
+#. translators: 1: date and time, 2: time zone.
+#: modules/admin_alerts/Sender.php:141
+#, php-format
+msgid "When: %1$s (%2$s)"
+msgstr "Milloin: %1$s (%2$s)"
+
+#: modules/admin_alerts/Sender.php:154
+msgid "Administrator account created"
+msgstr "Ylläpitäjätili luotu"
+
+#: modules/admin_alerts/Sender.php:155
+msgid "User made administrator"
+msgstr "Käyttäjästä tehty ylläpitäjä"
+
+#: modules/admin_alerts/Sender.php:156
+msgid "Plugin installed"
+msgstr "Lisäosa asennettu"
+
+#: modules/admin_alerts/Sender.php:157
+msgid "Plugin activated"
+msgstr "Lisäosa otettu käyttöön"
+
+#: modules/admin_alerts/Sender.php:158
+msgid "Theme switched"
+msgstr "Teema vaihdettu"
+
+#: modules/admin_alerts/Sender.php:159
+msgid "WP-Edits settings changed"
+msgstr "WP-Editsin asetukset muuttuivat"
+
+#: modules/admin_alerts/Sender.php:160
+msgid "Hosting check turned critical"
+msgstr "Palvelinympäristön tarkistus muuttui kriittiseksi"
+
+#: modules/admin_alerts/Sender.php:161
+msgid "Change made through an agent ability"
+msgstr "Muutos tehty agentin toiminnolla"
+
+#. translators: 1: user login, 2: user ID.
+#: modules/admin_alerts/Sender.php:176
+#, php-format
+msgid "new administrator %1$s (user ID %2$s)"
+msgstr "uusi ylläpitäjä %1$s (käyttäjätunnus %2$s)"
+
+#. translators: 1: user login, 2: user ID.
+#: modules/admin_alerts/Sender.php:179
+#, php-format
+msgid "%1$s (user ID %2$s) is now a network super admin"
+msgstr "%1$s (käyttäjätunnus %2$s) on nyt verkoston pääkäyttäjä"
+
+#. translators: 1: user login, 2: user ID.
+#: modules/admin_alerts/Sender.php:180
+#, php-format
+msgid "%1$s (user ID %2$s) is now an administrator"
+msgstr "%1$s (käyttäjätunnus %2$s) on nyt ylläpitäjä"
+
+#. translators: %s: plugin name.
+#: modules/admin_alerts/Sender.php:185
+#, php-format
+msgid "%s, network wide"
+msgstr "%s, koko verkostossa"
+
+#. translators: 1: old theme, 2: new theme.
+#: modules/admin_alerts/Sender.php:190
+#, php-format
+msgid "from %1$s to %2$s"
+msgstr "%1$s → %2$s"
+
+#. translators: %s: module title.
+#: modules/admin_alerts/Sender.php:217
+#, php-format
+msgid "\"%s\" turned on"
+msgstr "\"%s\" otettu käyttöön"
+
+#. translators: %s: module title.
+#: modules/admin_alerts/Sender.php:220
+#, php-format
+msgid "\"%s\" turned off"
+msgstr "\"%s\" poistettu käytöstä"
+
+#. translators: %s: module title.
+#: modules/admin_alerts/Sender.php:224
+#, php-format
+msgid "\"%s\" saved with no visible change (a secret such as a key or webhook may have changed)"
+msgstr "\"%s\" tallennettu ilman näkyvää muutosta (salaisuus, kuten avain tai webhook, on voinut muuttua)"
+
+#. translators: 1: module title, 2: setting names.
+#: modules/admin_alerts/Sender.php:227
+#, php-format
+msgid "\"%1$s\" settings changed: %2$s"
+msgstr "Moduulin \"%1$s\" asetukset muuttuivat: %2$s"
+
+#. translators: %d: number of alerts.
+#: modules/admin_alerts/Sender.php:238
+#, php-format
+msgid "%d more alert held back"
+msgid_plural "%d more alerts held back"
+msgstr[0] "%d hälytys lisää pidätetty"
+msgstr[1] "%d hälytystä lisää pidätetty"
+
+#. translators: %d: the hourly limit.
+#: modules/admin_alerts/Sender.php:245
+#, php-format
+msgid "At most %d alerts are sent an hour. These were not sent one by one:"
+msgstr "Tunnissa lähetetään enintään %d hälytystä. Näitä ei lähetetty yksitellen:"
+
+#: modules/admin_alerts/Sender.php:251
+msgid "Check the site's users, plugins and WP-Edits settings."
+msgstr "Tarkista sivuston käyttäjät, lisäosat ja WP-Editsin asetukset."
+
+#: modules/admin_alerts/Watch.php:103
+msgid "unknown plugin"
+msgstr "tuntematon lisäosa"
+
+#. translators: %s: Tuonetti's support email address.
+#: modules/admin_branding/Branding.php:47
+#, php-format
+msgid "Support: %s"
+msgstr "Tuki: %s"
+
+#: modules/admin_branding/Branding.php:55
+msgid "Client portal"
+msgstr "Asiakasportaali"
+
+#: modules/admin_branding/Branding.php:68
+msgid "Site status"
+msgstr "Sivuston tila"
+
+#. translators: %s: Tuonetti's support email address as a link.
+#: modules/admin_branding/Branding.php:91
+#: modules/login_branding/Login.php:54
+#, php-format
+msgid "Site maintained by Tuonetti. Support: %s"
+msgstr "Sivustoa ylläpitää Tuonetti. Tuki: %s"
+
+#: modules/admin_branding/Dashboard.php:39
+msgid "This site is maintained by Tuonetti."
+msgstr "Tätä sivustoa ylläpitää Tuonetti."
+
+#. translators: 1: support email address as a link, 2: client portal address as a link.
+#: modules/admin_branding/Dashboard.php:41
+#, php-format
+msgid "Need help? Email %1$s or sign in to the client portal at %2$s."
+msgstr "Tarvitsetko apua? Lähetä sähköpostia osoitteeseen %1$s tai kirjaudu asiakasportaaliin osoitteessa %2$s."
+
+#: modules/admin_branding/module.php:11
+msgid "Admin branding"
+msgstr "Hallinnan brändäys"
+
+#: modules/admin_branding/module.php:12
+msgid "The Tuonetti logo replaces the WordPress logo in the admin bar and opens a menu with support and the client portal. The admin footer says the site is maintained by Tuonetti, and a Tuonetti box on the dashboard tells everyone how to get help."
+msgstr "Tuonetin logo korvaa WordPressin logon hallintapalkissa ja avaa valikon, jossa on tuki ja asiakasportaali. Hallinnan alatunnisteessa kerrotaan, että sivustoa ylläpitää Tuonetti, ja ohjausnäkymän Tuonetti-laatikko kertoo kaikille, mistä saa apua."
+
+#: modules/admin_cleanup/module.php:11
+msgid "Admin cleanup"
+msgstr "Hallinnan siistiminen"
+
+#: modules/admin_cleanup/module.php:12
+msgid "A calmer admin for clients: hide dashboard widgets nobody uses, drop \"Howdy\" from the admin bar, show the admin bar on the site to administrators only, and keep admin notices for administrators."
+msgstr "Rauhallisempi hallinta asiakkaille: piilota ohjausnäkymän pienoisohjelmat, joita kukaan ei käytä, poista \"Hei\" hallintapalkista, näytä hallintapalkki sivustolla vain ylläpitäjille ja näytä hallinnan ilmoitukset vain ylläpitäjille."
+
+#: modules/admin_cleanup/module.php:21
+msgid "At a Glance"
+msgstr "Pikakatsaus"
+
+#: modules/admin_cleanup/module.php:22
+msgid "Activity"
+msgstr "Toiminta"
+
+#: modules/admin_cleanup/module.php:23
+msgid "Quick Draft"
+msgstr "Pikaluonnos"
+
+#: modules/admin_cleanup/module.php:24
+msgid "WordPress Events and News"
+msgstr "WordPress-tapahtumat ja -uutiset"
+
+#: modules/admin_cleanup/module.php:25
+msgid "Site Health Status"
+msgstr "Sivuston terveyden tila"
+
+#: modules/admin_cleanup/module.php:26
+msgid "Welcome panel"
+msgstr "Tervetulopaneeli"
+
+#: modules/admin_cleanup/module.php:27
+msgid "Recent Drafts (older WordPress)"
+msgstr "Viimeisimmät luonnokset (vanhempi WordPress)"
+
+#: modules/admin_cleanup/module.php:29
+msgid "Dashboard widgets to hide"
+msgstr "Piilotettavat ohjausnäkymän pienoisohjelmat"
+
+#: modules/admin_cleanup/module.php:34
+msgid "Just the name in the admin bar, without \"Howdy\""
+msgstr "Hallintapalkissa pelkkä nimi ilman \"Hei\"-tervehdystä"
+
+#: modules/admin_cleanup/module.php:39
+msgid "Admin bar on the site for administrators only"
+msgstr "Hallintapalkki sivustolla vain ylläpitäjille"
+
+#: modules/admin_cleanup/module.php:44
+msgid "Admin notices for administrators only"
+msgstr "Hallinnan ilmoitukset vain ylläpitäjille"
+
+#: modules/admin_cleanup/module.php:45
+msgid "Editors and other users no longer see plugin and update notices."
+msgstr "Toimittajat ja muut käyttäjät eivät enää näe lisäosien ja päivitysten ilmoituksia."
+
+#: modules/agent_abilities/module.php:11
+msgid "Agent abilities"
+msgstr "Agenttitoiminnot"
+
+#: modules/agent_abilities/module.php:12
+msgid "Registers WP-Edits actions with the WordPress Abilities API, so AI agents and tools such as Agent Connector can list modules, read and change settings, run the hosting checks and preview a database cleanup. Only those who may change WP-Edits can use them. Agents can never read or set a secret, change Client mode, Admin alerts or this module, or run a cleanup, and every change sends an Admin alert."
+msgstr "Rekisteröi WP-Editsin toiminnot WordPressin Abilities API -rajapintaan, jotta tekoälyagentit ja työkalut, kuten Agent Connector, voivat listata moduulit, lukea ja muuttaa asetuksia, ajaa palvelinympäristön tarkistukset ja esikatsella tietokannan siivouksen. Niitä voivat käyttää vain ne, joilla on oikeus muuttaa WP-Editsiä. Agentit eivät voi koskaan lukea tai asettaa salaisuutta, muuttaa asiakastilaa, ylläpitäjähälytyksiä tai tätä moduulia eivätkä ajaa siivousta, ja jokaisesta muutoksesta lähtee ylläpitäjähälytys."
+
+#: modules/agent_abilities/Registry.php:46
+msgid "WP-Edits by Tuonetti: modules, settings, hosting checks and database cleanup previews."
+msgstr "WP-Edits by Tuonetti: moduulit, asetukset, palvelinympäristön tarkistukset ja tietokannan siivouksen esikatselut."
+
+#: modules/agent_abilities/Registry.php:143
+msgid "Agents cannot set a secret. Set it on the WP-Edits settings page."
+msgstr "Agentit eivät voi asettaa salaisuutta. Aseta se WP-Editsin asetussivulla."
+
+#: modules/agent_abilities/Registry.php:220
+msgid "List WP-Edits modules"
+msgstr "Listaa WP-Editsin moduulit"
+
+#: modules/agent_abilities/Registry.php:220
+msgid "Every module with its group, whether it is on, the WordPress version it needs and plugins that already do part of its job."
+msgstr "Jokainen moduuli ryhmineen: onko se käytössä, mitä WordPress-versiota se vaatii ja mitkä lisäosat tekevät jo osan sen työstä."
+
+#: modules/agent_abilities/Registry.php:221
+msgid "Get WP-Edits module settings"
+msgstr "Hae WP-Editsin moduulin asetukset"
+
+#: modules/agent_abilities/Registry.php:221
+msgid "One module's settings. Secrets are never returned; secrets_set names those that have a value."
+msgstr "Yhden moduulin asetukset. Salaisuuksia ei koskaan palauteta; secrets_set kertoo, millä niistä on arvo."
+
+#: modules/agent_abilities/Registry.php:222
+msgid "Turn a WP-Edits module on or off"
+msgstr "Ota WP-Editsin moduuli käyttöön tai poista se käytöstä"
+
+#: modules/agent_abilities/Registry.php:222
+msgid "Turns one module on or off. Client mode, Agent abilities and modules that need a confirmation are refused. Sends an Admin alert."
+msgstr "Ottaa yhden moduulin käyttöön tai poistaa sen käytöstä. Asiakastila, Agenttitoiminnot ja vahvistusta vaativat moduulit torjutaan. Lähettää ylläpitäjähälytyksen."
+
+#: modules/agent_abilities/Registry.php:223
+msgid "Change WP-Edits module settings"
+msgstr "Muuta WP-Editsin moduulin asetuksia"
+
+#: modules/agent_abilities/Registry.php:223
+msgid "Changes one module's settings, checked like the settings page. Settings left out keep their values. Sends an Admin alert."
+msgstr "Muuttaa yhden moduulin asetuksia samoin tarkistuksin kuin asetussivu. Pois jätetyt asetukset säilyttävät arvonsa. Lähettää ylläpitäjähälytyksen."
+
+#: modules/agent_abilities/Registry.php:224
+msgid "Run the WP-Edits hosting checks"
+msgstr "Aja WP-Editsin palvelinympäristön tarkistukset"
+
+#: modules/agent_abilities/Registry.php:224
+msgid "Returns the last hosting check results and starts a fresh check in the background."
+msgstr "Palauttaa viimeisimmät tarkistustulokset ja käynnistää uuden tarkistuksen taustalla."
+
+#: modules/agent_abilities/Registry.php:225
+msgid "Get the detected hosting environment"
+msgstr "Hae tunnistettu palvelinympäristö"
+
+#: modules/agent_abilities/Registry.php:225
+msgid "What WP-Edits detected about the host: CDN, web server, panel, caches, HTTPS."
+msgstr "Mitä WP-Edits tunnisti palvelimesta: CDN, verkkopalvelin, hallintapaneeli, välimuistit, HTTPS."
+
+#: modules/agent_abilities/Registry.php:226
+msgid "Preview a WP-Edits database cleanup"
+msgstr "Esikatsele WP-Editsin tietokannan siivous"
+
+#: modules/agent_abilities/Registry.php:226
+msgid "How many rows Database cleanup would remove with its current settings. Nothing is removed."
+msgstr "Kuinka monta riviä Tietokannan siivous poistaisi nykyisillä asetuksillaan. Mitään ei poisteta."
+
+#. translators: %s: module id.
+#: modules/agent_abilities/Registry.php:254
+#, php-format
+msgid "Agents cannot change %s. Change it on the WP-Edits settings page."
+msgstr "Agentit eivät voi muuttaa moduulia %s. Muuta se WP-Editsin asetussivulla."
+
+#: modules/agent_abilities/Schemas.php:32
+msgid "Module id, as wp-edits/list-modules lists them."
+msgstr "Moduulin tunniste, kuten wp-edits/list-modules ne listaa."
+
+#: modules/agent_abilities/Schemas.php:52
+msgid "True to turn the module on, false to turn it off."
+msgstr "True ottaa moduulin käyttöön, false poistaa sen käytöstä."
+
+#: modules/block_control/module.php:11
+msgid "Block control"
+msgstr "Lohkojen hallinta"
+
+#: modules/block_control/module.php:12
+msgid "Hides chosen blocks from the block inserter for everyone, so clients pick from the blocks the site is built with. Blocks already in content keep working. Can also bring back the classic editor for chosen post types, and the classic widgets screen."
+msgstr "Piilottaa valitut lohkot lohkojen lisäystyökalusta kaikilta, joten asiakkaat valitsevat niistä lohkoista, joilla sivusto on rakennettu. Sisällössä jo olevat lohkot toimivat edelleen. Voi myös palauttaa klassisen editorin valituille sisältötyypeille sekä klassisen pienoisohjelmanäkymän."
+
+#: modules/block_control/module.php:20
+msgid "Blocks to hide"
+msgstr "Piilotettavat lohkot"
+
+#: modules/block_control/module.php:21
+msgid "One block name per line, such as core/verse or core/freeform."
+msgstr "Yksi lohkon nimi riviä kohden, esimerkiksi core/verse tai core/freeform."
+
+#: modules/block_control/module.php:27
+msgid "Classic editor for these post types"
+msgstr "Klassinen editori näille sisältötyypeille"
+
+#: modules/block_control/module.php:28
+msgid "One post type per line, such as post or page. Empty: the block editor everywhere."
+msgstr "Yksi sisältötyyppi riviä kohden, esimerkiksi post tai page. Tyhjä: lohkoeditori kaikkialla."
+
+#: modules/block_control/module.php:33
+msgid "Classic widgets screen"
+msgstr "Klassinen pienoisohjelmanäkymä"
+
+#. translators: %s: plugin names.
+#: modules/block_control/module.php:39
+#, php-format
+msgid "%s also switches editors. Keep one of them, so it is clear which setting decides."
+msgstr "%s vaihtaa myös editoria. Pidä vain toinen, jotta on selvää, mikä asetus ratkaisee."
+
+#: modules/client_mode/Allowlist.php:28
+msgid "Only users on the Tuonetti allow-list can change Client mode."
+msgstr "Vain Tuonetin sallittujen listalla olevat käyttäjät voivat muuttaa asiakastilaa."
+
+#: modules/client_mode/Allowlist.php:43
+msgid "Client mode needs at least one user on the Tuonetti allow-list."
+msgstr "Asiakastila vaatii vähintään yhden käyttäjän Tuonetin sallittujen listalle."
+
+#. translators: %s: comma-separated user names.
+#: modules/client_mode/Allowlist.php:65
+#, php-format
+msgid "On the allow-list: %s"
+msgstr "Sallittujen listalla: %s"
+
+#. translators: %s: user name.
+#: modules/client_mode/Allowlist.php:72
+#, php-format
+msgid "MainWP is connected as %s."
+msgstr "MainWP on yhdistetty käyttäjänä %s."
+
+#: modules/client_mode/module.php:11
+msgid "Client mode"
+msgstr "Asiakastila"
+
+#: modules/client_mode/module.php:12
+msgid "Only users on the Tuonetti allow-list may install, activate, update, delete or edit plugins and themes, update WordPress, and see or change WP-Edits; MainWP does the updates. Nobody outside the list can edit, demote, delete or reset the password of a listed user. The person who turns it on and MainWP's connected admin join the list automatically. It guards against mistakes and account takeovers; client admins keep unfiltered HTML for their page builders. WP-CLI and scheduled tasks are never restricted."
+msgstr "Vain Tuonetin sallittujen listalla olevat käyttäjät voivat asentaa, ottaa käyttöön, päivittää, poistaa tai muokata lisäosia ja teemoja, päivittää WordPressin sekä nähdä tai muuttaa WP-Editsiä; MainWP hoitaa päivitykset. Kukaan listan ulkopuolelta ei voi muokata, alentaa tai poistaa listalla olevaa käyttäjää tai nollata hänen salasanaansa. Tilan käyttöön ottava henkilö ja MainWP:n yhdistetty ylläpitäjä lisätään listalle automaattisesti. Tila suojaa virheiltä ja tilien kaappauksilta; asiakkaiden ylläpitäjät saavat edelleen käyttää suodattamatonta HTML:ää sivunrakentajissaan. WP-CLI:tä ja ajastettuja tehtäviä ei koskaan rajoiteta."
+
+#: modules/client_mode/module.php:20
+msgid "Tuonetti allow-list"
+msgstr "Tuonetin sallittujen lista"
+
+#: modules/client_mode/module.php:21
+msgid "Administrators who keep every right. The list is never empty while Client mode is on."
+msgstr "Ylläpitäjät, jotka säilyttävät kaikki oikeudet. Lista ei ole koskaan tyhjä, kun asiakastila on käytössä."
+
+#: modules/client_mode/module.php:28
+#: src/Admin/Page.php:169
+msgid "Tools"
+msgstr "Työkalut"
+
+#: modules/client_mode/module.php:29
+msgid "Settings"
+msgstr "Asetukset"
+
+#: modules/client_mode/module.php:30
+msgid "Comments"
+msgstr "Kommentit"
+
+#: modules/client_mode/module.php:31
+msgid "Users"
+msgstr "Käyttäjät"
+
+#: modules/client_mode/module.php:32
+msgid "Appearance"
+msgstr "Ulkoasu"
+
+#: modules/client_mode/module.php:34
+msgid "Menus to hide from users not on the list"
+msgstr "Valikot, jotka piilotetaan listan ulkopuolisilta käyttäjiltä"
+
+#: modules/client_mode/module.php:35
+msgid "Hiding a menu only tidies the admin; the pages still open for users who have the rights."
+msgstr "Valikon piilottaminen vain siistii hallintaa; sivut aukeavat yhä käyttäjille, joilla on oikeudet."
+
+#: modules/comments_off/Comments.php:29
+#: modules/comments_off/Comments.php:91
+msgid "Comments are turned off on this site."
+msgstr "Kommentointi on pois käytöstä tällä sivustolla."
+
+#: modules/comments_off/module.php:11
+msgid "Comments off"
+msgstr "Kommentit pois"
+
+#: modules/comments_off/module.php:12
+msgid "Closes comments and pings on every post type and hides the comment screens, menus and widgets. WordPress's own comment REST routes, comment feeds and the reply script go too, and comments posted straight to the server are refused. Existing comments are hidden, never deleted, and come back when this is turned off."
+msgstr "Sulkee kommentit ja pingit kaikilta sisältötyypeiltä ja piilottaa kommenttinäkymät, -valikot ja -pienoisohjelmat. Myös WordPressin omat kommenttien REST-reitit, kommenttisyötteet ja vastausskripti poistuvat, ja suoraan palvelimelle lähetetyt kommentit torjutaan. Olemassa olevat kommentit piilotetaan, niitä ei koskaan poisteta, ja ne palaavat, kun tämä otetaan pois käytöstä."
+
+#: modules/content_tweaks/module.php:11
+msgid "Content tweaks"
+msgstr "Sisällön hienosäädöt"
+
+#: modules/content_tweaks/module.php:12
+msgid "Small things most sites set by hand: excerpt length and the \"read more\" link, the shortcodes [year], [site_name] and [copyright], no separate pages for uploaded files, and no Openverse images, remote patterns or block directory in the editor."
+msgstr "Pieniä asioita, jotka useimmilla sivustoilla asetetaan käsin: otteen pituus ja \"lue lisää\" -linkki, lyhytkoodit [year], [site_name] ja [copyright], ei erillisiä sivuja ladatuille tiedostoille, eikä Openverse-kuvia, etämalleja tai lohkohakemistoa editorissa."
+
+#: modules/content_tweaks/module.php:21
+msgid "Excerpt length (words)"
+msgstr "Otteen pituus (sanaa)"
+
+#: modules/content_tweaks/module.php:22
+msgid "0 keeps the WordPress default (55)."
+msgstr "0 pitää WordPressin oletuksen (55)."
+
+#: modules/content_tweaks/module.php:28
+msgid "\"Read more\" link text after an excerpt"
+msgstr "\"Lue lisää\" -linkin teksti otteen perässä"
+
+#: modules/content_tweaks/module.php:29
+msgid "Empty keeps the WordPress default […] without a link."
+msgstr "Tyhjä pitää WordPressin oletuksen […] ilman linkkiä."
+
+#: modules/content_tweaks/module.php:34
+msgid "Shortcodes [year], [site_name] and [copyright]"
+msgstr "Lyhytkoodit [year], [site_name] ja [copyright]"
+
+#: modules/content_tweaks/module.php:35
+msgid "For footers: [copyright] shows \"© 2019–2026 Site name\". A shortcode another plugin already has is left to it."
+msgstr "Alatunnisteisiin: [copyright] näyttää \"© 2019–2026 Sivuston nimi\". Lyhytkoodi, joka toisella lisäosalla jo on, jätetään sille."
+
+#: modules/content_tweaks/module.php:42
+msgid "First year in [copyright]"
+msgstr "Ensimmäinen vuosi [copyright]-koodissa"
+
+#: modules/content_tweaks/module.php:43
+msgid "0 shows the current year only."
+msgstr "0 näyttää vain kuluvan vuoden."
+
+#: modules/content_tweaks/module.php:48
+msgid "No separate pages for uploaded files"
+msgstr "Ei erillisiä sivuja ladatuille tiedostoille"
+
+#: modules/content_tweaks/module.php:49
+msgid "Links to an upload go to the file itself. Left to SEOPress when it already redirects them."
+msgstr "Linkit ladattuun tiedostoon vievät suoraan tiedostoon. Jätetään SEOPressille, jos se jo uudelleenohjaa ne."
+
+#: modules/content_tweaks/module.php:54
+msgid "No Openverse, remote patterns or block directory in the editor"
+msgstr "Ei Openverseä, etämalleja tai lohkohakemistoa editorissa"
+
+#: modules/content_tweaks/module.php:55
+msgid "The editor then offers only what is on this site, and loads faster."
+msgstr "Editori tarjoaa silloin vain sen, mitä tällä sivustolla on, ja latautuu nopeammin."
+
+#: modules/content_tweaks/Tweaks.php:111
+msgid "SEOPress already sends attachment pages elsewhere, so they are left to it."
+msgstr "SEOPress ohjaa liitesivut jo muualle, joten ne jätetään sille."
+
+#. translators: %s: shortcode names.
+#: modules/content_tweaks/Tweaks.php:115
+#, php-format
+msgid "Left to another plugin that has them already: %s."
+msgstr "Jätetään toiselle lisäosalle, jolla ne jo ovat: %s."
+
+#: modules/db_cleanup/module.php:11
+msgid "Database cleanup"
+msgstr "Tietokannan siivous"
+
+#: modules/db_cleanup/module.php:12
+msgid "Once a week, removes the leftovers ticked below in small batches. The first cleanup runs a day after this is turned on, so check the counts on this card first. Deleted items cannot be brought back."
+msgstr "Poistaa kerran viikossa alla valitut jäänteet pienissä erissä. Ensimmäinen siivous ajetaan vuorokauden kuluttua käyttöönotosta, joten tarkista ensin määrät tältä kortilta. Poistettuja kohteita ei voi palauttaa."
+
+#: modules/db_cleanup/module.php:19
+msgid "Old revisions"
+msgstr "Vanhat versiot"
+
+#: modules/db_cleanup/module.php:20
+msgid "Keeps the newest revisions of each post, as many as set below. Autosaves are left alone."
+msgstr "Säilyttää kunkin artikkelin uusimmat versiot, niin monta kuin alla on asetettu. Automaattisiin tallennuksiin ei kosketa."
+
+#: modules/db_cleanup/module.php:27
+msgid "Revisions to keep per post"
+msgstr "Säilytettävät versiot artikkelia kohden"
+
+#: modules/db_cleanup/module.php:28
+msgid "0 removes every revision."
+msgstr "0 poistaa kaikki versiot."
+
+#: modules/db_cleanup/module.php:33
+msgid "Auto-drafts older than 7 days"
+msgstr "Yli 7 päivää vanhat automaattiluonnokset"
+
+#: modules/db_cleanup/module.php:34
+msgid "Empty drafts the editor creates when it opens. WordPress removes them too, but only when someone writes a new post."
+msgstr "Tyhjiä luonnoksia, joita editori luo avautuessaan. WordPress poistaa niitä myös itse, mutta vain kun joku kirjoittaa uuden artikkelin."
+
+#: modules/db_cleanup/module.php:39
+msgid "Trashed posts"
+msgstr "Roskakoriin siirretyt artikkelit"
+
+#: modules/db_cleanup/module.php:40
+msgid "Posts, pages and other content in the trash for longer than the days below."
+msgstr "Artikkelit, sivut ja muu sisältö, joka on ollut roskakorissa alla annettua päivämäärää kauemmin."
+
+#: modules/db_cleanup/module.php:47
+msgid "Days in the trash"
+msgstr "Päivää roskakorissa"
+
+#: modules/db_cleanup/module.php:52
+msgid "Expired transients"
+msgstr "Vanhentuneet transientit"
+
+#: modules/db_cleanup/module.php:53
+msgid "Cached values whose time ran out. Plugins create them again when needed."
+msgstr "Välimuistiin tallennettuja arvoja, joiden aika on umpeutunut. Lisäosat luovat ne uudelleen tarvittaessa."
+
+#: modules/db_cleanup/module.php:58
+msgid "Orphaned post meta"
+msgstr "Orvot artikkelien metatiedot"
+
+#: modules/db_cleanup/module.php:59
+msgid "Post meta whose post no longer exists. Can be slow on very large sites."
+msgstr "Metatiedot artikkeleista, joita ei enää ole. Voi olla hidasta hyvin suurilla sivustoilla."
+
+#. translators: %d: number of revisions.
+#: modules/db_cleanup/Report.php:85
+#, php-format
+msgid "Revisions over the limit: %d"
+msgstr "Rajan ylittäviä versioita: %d"
+
+#. translators: %d: number of drafts.
+#: modules/db_cleanup/Report.php:87
+#, php-format
+msgid "Auto-drafts older than 7 days: %d"
+msgstr "Yli 7 päivää vanhoja automaattiluonnoksia: %d"
+
+#. translators: %d: number of posts. The number of days is set on this card.
+#: modules/db_cleanup/Report.php:89
+#, php-format
+msgid "Posts in the trash for longer than the set days: %d"
+msgstr "Artikkeleita roskakorissa asetettua päivämäärää kauemmin: %d"
+
+#. translators: %d: number of transients.
+#: modules/db_cleanup/Report.php:91
+#, php-format
+msgid "Expired transients: %d"
+msgstr "Vanhentuneita transientteja: %d"
+
+#. translators: %d: number of database rows.
+#: modules/db_cleanup/Report.php:93
+#, php-format
+msgid "Orphaned post meta rows: %d"
+msgstr "Orpoja metatietorivejä: %d"
+
+#. translators: 1: date and time, 2: number of rows.
+#: modules/db_cleanup/Report.php:104
+#, php-format
+msgid "Last cleanup %1$s removed %2$d rows."
+msgstr "Edellinen siivous %1$s poisti %2$d riviä."
+
+#. translators: %s: date and time.
+#: modules/db_cleanup/Report.php:112
+#, php-format
+msgid "Next cleanup: %s."
+msgstr "Seuraava siivous: %s."
+
+#: modules/db_cleanup/Report.php:115
+msgid "Largest autoloaded options (WordPress reads these on every page):"
+msgstr "Suurimmat automaattisesti ladattavat asetukset (WordPress lukee nämä joka sivulla):"
+
+#. translators: 1: a name, 2: a detail about it (a module and what went wrong, or an option and its size).
+#: modules/db_cleanup/Report.php:119
+#: src/Admin/Page.php:97
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#. translators: 1: option name, 2: size such as "12 KB", 3: plugin folder.
+#: modules/db_cleanup/Report.php:123
+#, php-format
+msgid "%1$s: %2$s, likely from %3$s"
+msgstr "%1$s: %2$s, todennäköisesti lähteestä %3$s"
+
+#: modules/duplicate_posts/Duplicator.php:67
+msgid "You are not allowed to copy this."
+msgstr "Sinulla ei ole oikeutta kopioida tätä."
+
+#: modules/duplicate_posts/Duplicator.php:71
+msgid "The original was not found."
+msgstr "Alkuperäistä ei löytynyt."
+
+#. translators: %s: title of the original.
+#: modules/duplicate_posts/Duplicator.php:77
+#, php-format
+msgid "%s (copy)"
+msgstr "%s (kopio)"
+
+#. translators: %s: post title.
+#: modules/duplicate_posts/Duplicator.php:136
+#, php-format
+msgid "Duplicate \"%s\""
+msgstr "Monista \"%s\""
+
+#: modules/duplicate_posts/Duplicator.php:137
+#: modules/duplicate_posts/Duplicator.php:157
+#: modules/duplicate_posts/Duplicator.php:193
+msgid "Duplicate"
+msgstr "Monista"
+
+#. translators: %d: number of copies.
+#: modules/duplicate_posts/Duplicator.php:232
+#, php-format
+msgid "%d copy created as a draft."
+msgid_plural "%d copies created as drafts."
+msgstr[0] "%d kopio luotu luonnokseksi."
+msgstr[1] "%d kopiota luotu luonnoksiksi."
+
+#: modules/duplicate_posts/module.php:11
+msgid "Duplicate posts"
+msgstr "Artikkelien monistus"
+
+#: modules/duplicate_posts/module.php:12
+msgid "Adds Duplicate to the post lists (as a link and a bulk action) and to the admin bar on the edit screen. The copy is a draft owned by you, with the content, excerpt, categories and tags, custom fields, featured image, template, parent and order. Users can copy only what they may edit."
+msgstr "Lisää Monista-toiminnon artikkelilistoihin (linkkinä ja massatoimintona) sekä muokkausnäkymän hallintapalkkiin. Kopio on sinun omistamasi luonnos, jossa on sisältö, ote, kategoriat ja avainsanat, lisäkentät, artikkelikuva, sivupohja, yläsivu ja järjestys. Käyttäjät voivat kopioida vain sitä, mitä saavat muokata."
+
+#: modules/duplicate_posts/module.php:20
+msgid "Post types"
+msgstr "Sisältötyypit"
+
+#: modules/duplicate_posts/module.php:21
+msgid "One post type per line, such as post, page or product. Empty: every type with an admin screen."
+msgstr "Yksi sisältötyyppi riviä kohden, esimerkiksi post, page tai product. Tyhjä: kaikki tyypit, joilla on hallintanäkymä."
+
+#: modules/environment_badge/Badge.php:48
+msgid "Environment type of this site"
+msgstr "Tämän sivuston ympäristötyyppi"
+
+#: modules/environment_badge/Badge.php:61
+msgid "Staging"
+msgstr "Testi"
+
+#: modules/environment_badge/Badge.php:63
+msgid "Development"
+msgstr "Kehitys"
+
+#: modules/environment_badge/Badge.php:65
+msgid "Local"
+msgstr "Paikallinen"
+
+#: modules/environment_badge/Badge.php:67
+msgid "Production"
+msgstr "Tuotanto"
+
+#: modules/environment_badge/module.php:11
+msgid "Environment badge and staging safety"
+msgstr "Ympäristömerkki ja testisivuston turvatoimet"
+
+#: modules/environment_badge/module.php:12
+msgid "A coloured badge in the admin bar shows whether this is the production, staging, development or local site, from WordPress's environment type. Off production, search engines are kept out and outgoing email is held or sent to one address. A warning appears when the site's address differs from the production address it was first set up on, which usually means a copy."
+msgstr "Värillinen merkki hallintapalkissa näyttää, onko tämä tuotanto-, testi-, kehitys- vai paikallinen sivusto, WordPressin ympäristötyypin mukaan. Tuotannon ulkopuolella hakukoneet pidetään poissa ja lähtevä sähköposti pidätetään tai ohjataan yhteen osoitteeseen. Varoitus näkyy, kun sivuston osoite eroaa tuotanto-osoitteesta, johon se alun perin asennettiin, mikä yleensä tarkoittaa kopiota."
+
+#: modules/environment_badge/module.php:21
+msgid "Production address"
+msgstr "Tuotanto-osoite"
+
+#: modules/environment_badge/module.php:22
+msgid "Filled in with this site's address when the module is first turned on in production. It is never exported, so a copy of the site does not take it. Change it if the site moved for good."
+msgstr "Täytetään tämän sivuston osoitteella, kun moduuli otetaan ensimmäisen kerran käyttöön tuotannossa. Sitä ei koskaan viedä asetusten mukana, joten sivuston kopio ei saa sitä. Muuta, jos sivusto on siirtynyt pysyvästi."
+
+#: modules/environment_badge/module.php:29
+msgid "Hold: send nothing, keep a list of the last 20"
+msgstr "Pidätä: älä lähetä mitään, säilytä 20 viimeisintä listassa"
+
+#: modules/environment_badge/module.php:30
+msgid "Send everything to one address"
+msgstr "Lähetä kaikki yhteen osoitteeseen"
+
+#: modules/environment_badge/module.php:31
+msgid "Send as usual"
+msgstr "Lähetä normaalisti"
+
+#: modules/environment_badge/module.php:33
+msgid "Email off production"
+msgstr "Sähköposti tuotannon ulkopuolella"
+
+#: modules/environment_badge/module.php:38
+msgid "Address for email off production"
+msgstr "Osoite sähköpostille tuotannon ulkopuolella"
+
+#: modules/environment_badge/module.php:39
+msgid "Needed for \"Send everything to one address\". With \"Hold\", used when the site's mail plugin can't hold email."
+msgstr "Tarvitaan vaihtoehtoon \"Lähetä kaikki yhteen osoitteeseen\". \"Pidätä\"-vaihtoehdossa käytetään, kun sivuston sähköpostilisäosa ei pysty pidättämään viestejä."
+
+#: modules/environment_badge/module.php:44
+msgid "Keep search engines out off production"
+msgstr "Pidä hakukoneet poissa tuotannon ulkopuolella"
+
+#: modules/environment_badge/Safety.php:88
+msgid "unknown"
+msgstr "tuntematon"
+
+#. translators: 1: plugin folder name, 2: email address.
+#: modules/environment_badge/Safety.php:91
+#, php-format
+msgid "The mail plugin (%1$s) can't hold email, so email off production goes to %2$s instead."
+msgstr "Sähköpostilisäosa (%1$s) ei pysty pidättämään viestejä, joten sähköposti tuotannon ulkopuolella menee sen sijaan osoitteeseen %2$s."
+
+#. translators: %s: plugin folder name.
+#: modules/environment_badge/Safety.php:98
+#, php-format
+msgid "The mail plugin (%s) can't hold email. Set an address for email off production, or email goes out as usual."
+msgstr "Sähköpostilisäosa (%s) ei pysty pidättämään viestejä. Aseta osoite sähköpostille tuotannon ulkopuolella, tai sähköposti lähtee normaalisti."
+
+#. translators: %s: plugin folder name.
+#: modules/environment_badge/Safety.php:101
+#, php-format
+msgid "The mail plugin (%s) replaces WordPress's mail function in a way that can't be held or redirected. Email off production goes out as usual."
+msgstr "Sähköpostilisäosa (%s) korvaa WordPressin sähköpostitoiminnon tavalla, jota ei voi pidättää eikä ohjata. Sähköposti tuotannon ulkopuolella lähtee normaalisti."
+
+#. translators: 1: this site's address, 2: production address, 3: the constant name, 4: the value.
+#: modules/environment_badge/Safety.php:199
+#, php-format
+msgid "This site's address (%1$s) is not the production address it was set up on (%2$s). If this is a copy, set %3$s to %4$s in wp-config.php, so email is held and search engines stay out. If the site moved for good, update the production address in WP-Edits."
+msgstr "Tämän sivuston osoite (%1$s) ei ole tuotanto-osoite, johon se asennettiin (%2$s). Jos tämä on kopio, aseta wp-config.php-tiedostossa %3$s arvoon %4$s, jotta sähköposti pidätetään ja hakukoneet pysyvät poissa. Jos sivusto on siirtynyt pysyvästi, päivitä tuotanto-osoite WP-Editsiin."
+
+#: modules/environment_badge/Safety.php:227
+msgid "Sending all email to one address needs that address."
+msgstr "Kaiken sähköpostin lähettäminen yhteen osoitteeseen vaatii osoitteen."
+
+#. translators: %s: environment label such as Staging.
+#: modules/environment_badge/Safety.php:241
+#, php-format
+msgid "WordPress says this site is: %s."
+msgstr "WordPressin mukaan tämä sivusto on: %s."
+
+#. translators: %s: production address.
+#: modules/environment_badge/Safety.php:244
+#, php-format
+msgid "This site's address differs from the production address (%s)."
+msgstr "Tämän sivuston osoite eroaa tuotanto-osoitteesta (%s)."
+
+#. translators: %d: number of messages.
+#: modules/environment_badge/Safety.php:255
+#, php-format
+msgid "%d email held."
+msgid_plural "%d emails held (the last 20 are kept)."
+msgstr[0] "%d sähköposti pidätetty."
+msgstr[1] "%d sähköpostia pidätetty (20 viimeisintä säilytetään)."
+
+#. translators: 1: date and time, 2: subject, 3: recipients.
+#: modules/environment_badge/Safety.php:259
+#, php-format
+msgid "%1$s: \"%2$s\" to %3$s"
+msgstr "%1$s: \"%2$s\" vastaanottajille %3$s"
+
+#: modules/feeds_off/Feeds.php:32
+msgid "This site has no feeds."
+msgstr "Tällä sivustolla ei ole syötteitä."
+
+#: modules/feeds_off/Feeds.php:33
+msgid "Not found"
+msgstr "Ei löytynyt"
+
+#: modules/feeds_off/module.php:11
+msgid "Feeds off"
+msgstr "Syötteet pois"
+
+#: modules/feeds_off/module.php:12
+msgid "Closes the RSS and Atom feeds of posts and comments, for sites that do not publish news. The feed links leave the page head too."
+msgstr "Sulkee artikkelien ja kommenttien RSS- ja Atom-syötteet sivustoilta, jotka eivät julkaise uutisia. Myös syötelinkit poistuvat sivun head-osiosta."
+
+#: modules/feeds_off/module.php:21
+msgid "Answer \"not found\""
+msgstr "Vastaa \"ei löytynyt\""
+
+#: modules/feeds_off/module.php:22
+msgid "Send to the front page"
+msgstr "Ohjaa etusivulle"
+
+#: modules/feeds_off/module.php:24
+msgid "Feed addresses"
+msgstr "Syötteiden osoitteet"
+
+#: modules/frontend_cleanup/module.php:12
+msgid "Front-end cleanup"
+msgstr "Julkisen puolen siistiminen"
+
+#: modules/frontend_cleanup/module.php:13
+msgid "Removes tags, scripts and styles that WordPress adds to every page and most sites never use. Tick only what you need gone."
+msgstr "Poistaa tagit, skriptit ja tyylit, jotka WordPress lisää jokaiselle sivulle ja joita useimmat sivustot eivät koskaan käytä. Valitse vain se, minkä haluat pois."
+
+#: modules/frontend_cleanup/module.php:20
+msgid "Emoji script and styles"
+msgstr "Emojiskripti ja -tyylit"
+
+#: modules/frontend_cleanup/module.php:21
+msgid "Browsers show emoji on their own. Removes the detection script, its styles and the emoji images in feeds and emails."
+msgstr "Selaimet näyttävät emojit itse. Poistaa tunnistusskriptin, sen tyylit ja emojikuvat syötteistä ja sähköposteista."
+
+#: modules/frontend_cleanup/module.php:26
+msgid "Embed discovery and script"
+msgstr "Upotusten tunnistus ja skripti"
+
+#: modules/frontend_cleanup/module.php:27
+msgid "Other sites can no longer embed your posts as cards. YouTube and other embeds in your own posts keep working."
+msgstr "Muut sivustot eivät enää voi upottaa artikkeleitasi kortteina. YouTube- ja muut upotukset omissa artikkeleissasi toimivat edelleen."
+
+#: modules/frontend_cleanup/module.php:32
+msgid "RSD link"
+msgstr "RSD-linkki"
+
+#: modules/frontend_cleanup/module.php:33
+msgid "Only old desktop blogging apps use it."
+msgstr "Vain vanhat työpöydän bloggaussovellukset käyttävät sitä."
+
+#: modules/frontend_cleanup/module.php:38
+msgid "Windows Live Writer link"
+msgstr "Windows Live Writer -linkki"
+
+#: modules/frontend_cleanup/module.php:39
+msgid "WordPress no longer prints it; this removes it when a theme still adds it."
+msgstr "WordPress ei enää tulosta sitä; tämä poistaa sen, jos teema vielä lisää sen."
+
+#: modules/frontend_cleanup/module.php:44
+msgid "Shortlink tag and header"
+msgstr "Lyhytlinkkitagi ja -otsake"
+
+#: modules/frontend_cleanup/module.php:49
+msgid "REST API link tag and header"
+msgstr "REST API -linkkitagi ja -otsake"
+
+#: modules/frontend_cleanup/module.php:50
+msgid "The REST API itself keeps working."
+msgstr "Itse REST API toimii edelleen."
+
+#: modules/frontend_cleanup/module.php:55
+msgid "Feed links"
+msgstr "Syötelinkit"
+
+#: modules/frontend_cleanup/module.php:56
+msgid "Removes the RSS links from the page head. The feeds themselves stay; use Feeds off to close them."
+msgstr "Poistaa RSS-linkit sivun head-osiosta. Itse syötteet säilyvät; sulje ne Syötteet pois -moduulilla."
+
+#: modules/frontend_cleanup/module.php:61
+msgid "Previous and next post links"
+msgstr "Edellisen ja seuraavan artikkelin linkit"
+
+#: modules/frontend_cleanup/module.php:62
+msgid "The hidden links in the page head, not the links your theme shows."
+msgstr "Piilotetut linkit sivun head-osiossa, eivät teemasi näyttämät linkit."
+
+#: modules/frontend_cleanup/module.php:67
+msgid "Generator tags"
+msgstr "Generator-tagit"
+
+#: modules/frontend_cleanup/module.php:68
+msgid "Removes the tags that name WordPress and known plugins, with their versions."
+msgstr "Poistaa tagit, jotka kertovat WordPressin ja tunnettujen lisäosien nimet versioineen."
+
+#: modules/frontend_cleanup/module.php:73
+msgid "jQuery Migrate on the front end"
+msgstr "jQuery Migrate julkisella puolella"
+
+#: modules/frontend_cleanup/module.php:74
+msgid "Very old themes and plugins may need it. Check the site after ticking this."
+msgstr "Hyvin vanhat teemat ja lisäosat saattavat tarvita sitä. Tarkista sivusto tämän valitsemisen jälkeen."
+
+#: modules/frontend_cleanup/module.php:79
+msgid "Dashicons for visitors"
+msgstr "Dashicons-kuvakkeet vierailijoille"
+
+#: modules/frontend_cleanup/module.php:80
+msgid "Logged-in users keep them for the admin bar. A theme or plugin that needs them still loads them."
+msgstr "Kirjautuneet käyttäjät saavat ne edelleen hallintapalkkia varten. Teema tai lisäosa, joka tarvitsee niitä, lataa ne yhä."
+
+#: modules/frontend_cleanup/module.php:85
+msgid "Global styles and duotone filters"
+msgstr "Globaalit tyylit ja duotone-suodattimet"
+
+#: modules/frontend_cleanup/module.php:86
+msgid "For classic themes and page builders. Leave this off on a block theme: its colours, fonts and spacing come from global styles."
+msgstr "Klassisille teemoille ja sivunrakentajille. Jätä tämä pois lohkoteemassa: sen värit, fontit ja välit tulevat globaaleista tyyleistä."
+
+#: modules/frontend_cleanup/module.php:91
+msgid "Pingbacks to your own posts"
+msgstr "Pingbackit omiin artikkeleihin"
+
+#: modules/frontend_cleanup/module.php:98
+msgid "Keep"
+msgstr "Säilytä"
+
+#: modules/frontend_cleanup/module.php:99
+msgid "Per block"
+msgstr "Lohkokohtaisesti"
+
+#: modules/frontend_cleanup/module.php:100
+msgid "Remove"
+msgstr "Poista"
+
+#: modules/frontend_cleanup/module.php:102
+msgid "Block styles"
+msgstr "Lohkojen tyylit"
+
+#: modules/frontend_cleanup/module.php:103
+msgid "Keep: as WordPress does. Per block: load only the styles of blocks on the page. Remove: no block library styles at all, for sites built with a page builder."
+msgstr "Säilytä: kuten WordPress tekee. Lohkokohtaisesti: lataa vain sivulla olevien lohkojen tyylit. Poista: ei lohkokirjaston tyylejä lainkaan, sivunrakentajalla tehdyille sivustoille."
+
+#: modules/google_fonts/GoogleFonts.php:76
+msgid "No Google Fonts seen yet. The list fills in after visitors open the site."
+msgstr "Google Fontteja ei ole vielä havaittu. Lista täyttyy, kun vierailijat avaavat sivuston."
+
+#. translators: 1: stylesheet handle, 2: plugin or theme name.
+#: modules/google_fonts/GoogleFonts.php:81
+#, php-format
+msgid "%1$s, added by %2$s"
+msgstr "%1$s (lisännyt: %2$s)"
+
+#. translators: %s: plugin folder name.
+#: modules/google_fonts/GoogleFonts.php:138
+#, php-format
+msgid "the plugin in %s"
+msgstr "lisäosa kansiossa %s"
+
+#. translators: %s: theme name.
+#: modules/google_fonts/GoogleFonts.php:143
+#, php-format
+msgid "the theme %s"
+msgstr "teema %s"
+
+#: modules/google_fonts/GoogleFonts.php:145
+msgid "an unknown plugin or theme"
+msgstr "tuntematon lisäosa tai teema"
+
+#: modules/google_fonts/module.php:11
+msgid "Google Fonts"
+msgstr "Google Fonts"
+
+#: modules/google_fonts/module.php:12
+msgid "Removes stylesheets loaded from Google Fonts and the connections opened for them. Visitors' browsers no longer contact Google for fonts, which also helps with privacy rules. Fonts then fall back to what the theme lists next, so check how the site looks."
+msgstr "Poistaa Google Fontsista ladatut tyylitiedostot ja niitä varten avatut yhteydet. Vierailijoiden selaimet eivät enää ota yhteyttä Googleen fonttien vuoksi, mikä auttaa myös tietosuojasääntöjen kanssa. Fontit vaihtuvat silloin siihen, mitä teema luettelee seuraavaksi, joten tarkista sivuston ulkoasu."
+
+#. translators: %s: names of page builders or themes.
+#: modules/google_fonts/module.php:19
+#, php-format
+msgid "%s can load Google Fonts from this site's own server. Turn that on in its settings first; this module then removes whatever Google Fonts are left."
+msgstr "%s voi ladata Google Fontit tämän sivuston omalta palvelimelta. Ota se ensin käyttöön sen asetuksista; tämä moduuli poistaa sitten jäljelle jääneet Google Fontit."
+
+#: modules/hardening/module.php:11
+msgid "Hardening"
+msgstr "Koventaminen"
+
+#: modules/hardening/module.php:12
+msgid "Turns off the file editor, XML-RPC and application passwords where they are not needed, hides the WordPress version and shortens \"Remember me\"."
+msgstr "Poistaa tiedostoeditorin, XML-RPC:n ja sovellussalasanat käytöstä, kun niitä ei tarvita, piilottaa WordPressin version ja lyhentää \"Muista minut\" -toimintoa."
+
+#: modules/hardening/module.php:19
+msgid "File editor off"
+msgstr "Tiedostoeditori pois"
+
+#: modules/hardening/module.php:20
+msgid "Nobody can edit plugin or theme code from wp-admin, the same as DISALLOW_FILE_EDIT in wp-config.php. Installing and updating still work."
+msgstr "Kukaan ei voi muokata lisäosien tai teemojen koodia wp-administa, sama kuin DISALLOW_FILE_EDIT wp-config.php-tiedostossa. Asentaminen ja päivittäminen toimivat edelleen."
+
+#: modules/hardening/module.php:27
+#: modules/hardening/module.php:39
+msgid "On"
+msgstr "Käytössä"
+
+#: modules/hardening/module.php:28
+msgid "Pingbacks off"
+msgstr "Pingbackit pois"
+
+#: modules/hardening/module.php:29
+#: modules/hardening/module.php:41
+#: modules/heartbeat_autosave/module.php:16
+#: modules/security_headers/module.php:61
+#: modules/security_headers/module.php:80
+#: modules/speculative_loading/module.php:22
+msgid "Off"
+msgstr "Pois"
+
+#: modules/hardening/module.php:31
+#: modules/site_health/Checks/ExposureXmlrpc.php:24
+msgid "XML-RPC"
+msgstr "XML-RPC"
+
+#: modules/hardening/module.php:32
+msgid "An old remote interface, often used for password guessing. \"Off\" answers every request with 403 before WordPress does anything. \"Pingbacks off\" keeps it for apps that still need it."
+msgstr "Vanha etärajapinta, jota käytetään usein salasanojen arvaamiseen. \"Pois\" vastaa jokaiseen pyyntöön koodilla 403, ennen kuin WordPress tekee mitään. \"Pingbackit pois\" säilyttää sen sovelluksille, jotka sitä yhä tarvitsevat."
+
+#: modules/hardening/module.php:40
+#: modules/rest_access/module.php:23
+msgid "Administrators only"
+msgstr "Vain ylläpitäjät"
+
+#: modules/hardening/module.php:43
+msgid "Application passwords"
+msgstr "Sovellussalasanat"
+
+#: modules/hardening/module.php:44
+msgid "Passwords that let apps and services use the REST API as a user. Turn off only if nothing connects to the site that way."
+msgstr "Salasanat, joilla sovellukset ja palvelut voivat käyttää REST API:a käyttäjänä. Poista käytöstä vain, jos mikään ei yhdisty sivustoon sitä kautta."
+
+#: modules/hardening/module.php:49
+msgid "Hide the WordPress version"
+msgstr "Piilota WordPressin versio"
+
+#: modules/hardening/module.php:50
+msgid "Removes the version from the page head and feeds. Version strings, in Speed, also hides it in the addresses of scripts and styles."
+msgstr "Poistaa version sivun head-osiosta ja syötteistä. Nopeus-ryhmän Versiomerkinnät piilottaa sen myös skriptien ja tyylien osoitteista."
+
+#: modules/hardening/module.php:57
+msgid "\"Remember me\" lasts (days)"
+msgstr "\"Muista minut\" kestää (päivää)"
+
+#: modules/hardening/module.php:58
+msgid "0 keeps WordPress's 14 days."
+msgstr "0 pitää WordPressin 14 päivää."
+
+#. translators: %s: plugin names.
+#: modules/hardening/module.php:64
+#, php-format
+msgid "%s uses XML-RPC. Set XML-RPC to \"Pingbacks off\" instead of \"Off\"."
+msgstr "%s käyttää XML-RPC:tä. Aseta XML-RPC arvoon \"Pingbackit pois\" eikä \"Pois\"."
+
+#: modules/header_footer_code/Code.php:62
+msgid "Only users who may post unfiltered HTML can change the header and footer code."
+msgstr "Vain käyttäjät, jotka saavat julkaista suodattamatonta HTML:ää, voivat muuttaa head- ja alatunnistekoodia."
+
+#: modules/header_footer_code/module.php:11
+msgid "Header and footer code"
+msgstr "Head- ja alatunnistekoodi"
+
+#: modules/header_footer_code/module.php:12
+msgid "Adds HTML and JavaScript, such as an analytics or verification tag, to every page: in the head, at the start of the body or in the footer. The code is printed as it is and never run as PHP. Only users who may post unfiltered HTML can change it."
+msgstr "Lisää HTML:ää ja JavaScriptiä, kuten analytiikka- tai vahvistustagin, jokaiselle sivulle: head-osioon, bodyn alkuun tai alatunnisteeseen. Koodi tulostetaan sellaisenaan eikä sitä koskaan ajeta PHP:nä. Vain käyttäjät, jotka saavat julkaista suodattamatonta HTML:ää, voivat muuttaa sitä."
+
+#: modules/header_footer_code/module.php:20
+msgid "In the head"
+msgstr "Head-osioon"
+
+#: modules/header_footer_code/module.php:21
+msgid "Before </head>. For meta tags, styles and most tracking scripts."
+msgstr "Ennen </head>-tagia. Metatageille, tyyleille ja useimmille seurantaskripteille."
+
+#: modules/header_footer_code/module.php:27
+msgid "At the start of the body"
+msgstr "Bodyn alkuun"
+
+#: modules/header_footer_code/module.php:28
+msgid "Right after <body>, for tags that ask for it, such as a tag manager's noscript part. The theme must support it (most do)."
+msgstr "Heti <body>-tagin jälkeen, sitä vaativille tageille, kuten tagienhallinnan noscript-osalle. Teeman on tuettava sitä (useimmat tukevat)."
+
+#: modules/header_footer_code/module.php:34
+msgid "In the footer"
+msgstr "Alatunnisteeseen"
+
+#: modules/header_footer_code/module.php:35
+msgid "Before </body>. For scripts that can wait until the page has loaded."
+msgstr "Ennen </body>-tagia. Skripteille, jotka voivat odottaa sivun latautumista."
+
+#: modules/header_footer_code/module.php:40
+msgid "Leave the code out for administrators"
+msgstr "Jätä koodi pois ylläpitäjiltä"
+
+#: modules/header_footer_code/module.php:41
+msgid "So your own visits are not counted."
+msgstr "Jotta omia käyntejäsi ei lasketa."
+
+#: modules/heartbeat_autosave/module.php:14
+msgid "Normal"
+msgstr "Normaali"
+
+#: modules/heartbeat_autosave/module.php:15
+msgid "Custom interval"
+msgstr "Oma aikaväli"
+
+#: modules/heartbeat_autosave/module.php:23
+msgid "Heartbeat and autosave"
+msgstr "Heartbeat ja automaattinen tallennus"
+
+#: modules/heartbeat_autosave/module.php:24
+msgid "Fewer background requests from open browser tabs, a chosen autosave interval and a limit on stored revisions."
+msgstr "Vähemmän taustapyyntöjä avoimista selainvälilehdistä, valittu automaattisen tallennuksen väli ja raja tallennetuille versioille."
+
+#: modules/heartbeat_autosave/module.php:27
+msgid "If the heartbeat is off in the editor, post locking stops: two people can edit the same post and overwrite each other. The classic editor also stops autosaving, and expired logins are not noticed until saving."
+msgstr "Jos heartbeat on pois editorissa, artikkelien lukitus lakkaa: kaksi ihmistä voi muokata samaa artikkelia ja kirjoittaa toistensa muutosten päälle. Klassinen editori lakkaa myös tallentamasta automaattisesti, eikä vanhentuneita kirjautumisia huomata ennen tallennusta."
+
+#: modules/heartbeat_autosave/module.php:30
+msgid "Heartbeat on admin screens"
+msgstr "Heartbeat hallintanäkymissä"
+
+#: modules/heartbeat_autosave/module.php:31
+msgid "Every admin screen except the editor."
+msgstr "Kaikki hallintanäkymät paitsi editori."
+
+#: modules/heartbeat_autosave/module.php:34
+msgid "Heartbeat in the editor"
+msgstr "Heartbeat editorissa"
+
+#: modules/heartbeat_autosave/module.php:35
+msgid "Keep it on unless the server struggles: it locks posts while someone edits them."
+msgstr "Pidä käytössä, ellei palvelin kuormitu: se lukitsee artikkelit, kun joku muokkaa niitä."
+
+#: modules/heartbeat_autosave/module.php:38
+msgid "Heartbeat on the site"
+msgstr "Heartbeat sivustolla"
+
+#: modules/heartbeat_autosave/module.php:39
+msgid "Only plugins that need it load it for visitors."
+msgstr "Vain sitä tarvitsevat lisäosat lataavat sen vierailijoille."
+
+#: modules/heartbeat_autosave/module.php:46
+msgid "Custom interval (seconds)"
+msgstr "Oma aikaväli (sekuntia)"
+
+#: modules/heartbeat_autosave/module.php:47
+msgid "Used where the heartbeat is set to a custom interval. WordPress uses 60."
+msgstr "Käytetään, kun heartbeat on asetettu omaan aikaväliin. WordPress käyttää 60:tä."
+
+#: modules/heartbeat_autosave/module.php:54
+msgid "Autosave interval (seconds)"
+msgstr "Automaattisen tallennuksen väli (sekuntia)"
+
+#: modules/heartbeat_autosave/module.php:55
+msgid "0 keeps WordPress's own interval (60 seconds)."
+msgstr "0 pitää WordPressin oman välin (60 sekuntia)."
+
+#: modules/heartbeat_autosave/module.php:62
+msgid "Revisions to keep"
+msgstr "Säilytettävät versiot"
+
+#: modules/heartbeat_autosave/module.php:63
+msgid "-1 keeps WordPress's own limit (unlimited unless wp-config.php sets one). 0 keeps none."
+msgstr "-1 pitää WordPressin oman rajan (rajaton, ellei wp-config.php aseta rajaa). 0 ei säilytä yhtään."
+
+#: modules/heartbeat_autosave/module.php:70
+msgid "Revisions per post type"
+msgstr "Versiot sisältötyypeittäin"
+
+#: modules/heartbeat_autosave/module.php:71
+msgid "One per line, like page=10. Overrides the number above for that post type; -1 is unlimited."
+msgstr "Yksi riviä kohden, esimerkiksi page=10. Ohittaa yllä olevan määrän kyseiselle sisältötyypille; -1 on rajaton."
+
+#. translators: %s: image format, WebP or AVIF.
+#: modules/image_settings/Images.php:128
+#, php-format
+msgid "This server's image library cannot write %s. Keep the uploaded format, or ask the host to add support."
+msgstr "Tämän palvelimen kuvakirjasto ei pysty tallentamaan muotoa %s. Pidä ladattu muoto tai pyydä palveluntarjoajaa lisäämään tuki."
+
+#: modules/image_settings/Images.php:143
+msgid "This server can save WebP images."
+msgstr "Tämä palvelin pystyy tallentamaan WebP-kuvia."
+
+#: modules/image_settings/Images.php:143
+msgid "This server cannot save WebP images."
+msgstr "Tämä palvelin ei pysty tallentamaan WebP-kuvia."
+
+#: modules/image_settings/Images.php:144
+msgid "This server can save AVIF images."
+msgstr "Tämä palvelin pystyy tallentamaan AVIF-kuvia."
+
+#: modules/image_settings/Images.php:144
+msgid "This server cannot save AVIF images."
+msgstr "Tämä palvelin ei pysty tallentamaan AVIF-kuvia."
+
+#. translators: %s: image size name and dimensions.
+#: modules/image_settings/Images.php:150
+#, php-format
+msgid "%s, not made"
+msgstr "%s, ei tehdä"
+
+#. translators: %s: list of image sizes.
+#: modules/image_settings/Images.php:154
+#, php-format
+msgid "Image sizes on this site: %s."
+msgstr "Kuvakoot tällä sivustolla: %s."
+
+#. translators: %s: list of image size names.
+#: modules/image_settings/Images.php:159
+#, php-format
+msgid "Not registered on this site now, so nothing to skip: %s."
+msgstr "Ei tällä hetkellä rekisteröity tällä sivustolla, joten ohitettavaa ei ole: %s."
+
+#: modules/image_settings/module.php:11
+msgid "Image settings"
+msgstr "Kuva-asetukset"
+
+#: modules/image_settings/module.php:12
+msgid "Sets how WordPress handles uploaded images: the size above which it scales an image down, JPEG and WebP quality, saving as WebP or AVIF (offered only when the server can write them), and which image sizes are made at all. Applies to new uploads."
+msgstr "Määrittää, miten WordPress käsittelee ladattuja kuvia: koon, jota suuremmat kuvat pienennetään, JPEG- ja WebP-laadun, tallennuksen WebP- tai AVIF-muotoon (tarjotaan vain, jos palvelin pystyy kirjoittamaan niitä) sekä sen, mitä kuvakokoja ylipäätään tehdään. Koskee uusia latauksia."
+
+#: modules/image_settings/module.php:21
+msgid "As WordPress does (2560 pixels)"
+msgstr "Kuten WordPress (2560 pikseliä)"
+
+#: modules/image_settings/module.php:22
+msgid "Never scale down"
+msgstr "Älä koskaan pienennä"
+
+#: modules/image_settings/module.php:23
+msgid "1920 pixels"
+msgstr "1920 pikseliä"
+
+#: modules/image_settings/module.php:24
+msgid "2560 pixels"
+msgstr "2560 pikseliä"
+
+#: modules/image_settings/module.php:25
+msgid "Custom, below"
+msgstr "Oma, alla"
+
+#: modules/image_settings/module.php:27
+msgid "Scale down images larger than"
+msgstr "Pienennä kuvat, jotka ovat suurempia kuin"
+
+#: modules/image_settings/module.php:28
+msgid "The longer side, in pixels. The original stays in the uploads folder."
+msgstr "Pidempi sivu pikseleinä. Alkuperäinen jää uploads-kansioon."
+
+#: modules/image_settings/module.php:35
+msgid "Custom limit (pixels)"
+msgstr "Oma raja (pikseliä)"
+
+#: modules/image_settings/module.php:42
+msgid "JPEG quality"
+msgstr "JPEG-laatu"
+
+#: modules/image_settings/module.php:43
+msgid "1 to 100. 0 keeps the WordPress default (82)."
+msgstr "1–100. 0 pitää WordPressin oletuksen (82)."
+
+#: modules/image_settings/module.php:50
+msgid "WebP quality"
+msgstr "WebP-laatu"
+
+#: modules/image_settings/module.php:51
+msgid "1 to 100. 0 keeps the WordPress default (86)."
+msgstr "1–100. 0 pitää WordPressin oletuksen (86)."
+
+#: modules/image_settings/module.php:58
+msgid "Keep the uploaded format"
+msgstr "Pidä ladattu muoto"
+
+#: modules/image_settings/module.php:59
+msgid "WebP"
+msgstr "WebP"
+
+#: modules/image_settings/module.php:60
+msgid "AVIF"
+msgstr "AVIF"
+
+#: modules/image_settings/module.php:62
+msgid "Save JPEG and PNG images as"
+msgstr "Tallenna JPEG- ja PNG-kuvat muodossa"
+
+#: modules/image_settings/module.php:63
+msgid "The sizes WordPress makes are saved in this format; the uploaded file is kept as it is. GIF images are left alone, as they may move."
+msgstr "WordPressin tekemät koot tallennetaan tässä muodossa; ladattu tiedosto säilyy sellaisenaan. GIF-kuviin ei kosketa, koska ne voivat olla animoituja."
+
+#: modules/image_settings/module.php:69
+msgid "Image sizes not to make"
+msgstr "Kuvakoot, joita ei tehdä"
+
+#: modules/image_settings/module.php:70
+msgid "One size name per line, from the list on this card. Fewer sizes save disk space; a theme that needs a missing size uses the next larger one."
+msgstr "Yksi koon nimi riviä kohden, tämän kortin listasta. Vähemmän kokoja säästää levytilaa; teema, joka tarvitsee puuttuvaa kokoa, käyttää seuraavaksi suurempaa."
+
+#. translators: %s: plugin names.
+#: modules/image_settings/module.php:76
+#, php-format
+msgid "%s may already convert images to WebP or AVIF. If it does, keep \"Save JPEG and PNG images as\" on the uploaded format, so images are not converted twice."
+msgstr "%s saattaa jo muuntaa kuvia WebP- tai AVIF-muotoon. Jos niin on, pidä \"Tallenna JPEG- ja PNG-kuvat muodossa\" ladatussa muodossa, jotta kuvia ei muunneta kahdesti."
+
+#: modules/login_branding/module.php:11
+msgid "Branded login page"
+msgstr "Brändätty kirjautumissivu"
+
+#: modules/login_branding/module.php:12
+msgid "The Tuonetti logo and colours on the login page. The logo links to the site's home page, and a small line under the form says the site is maintained by Tuonetti, with the support address."
+msgstr "Tuonetin logo ja värit kirjautumissivulla. Logo vie sivuston etusivulle, ja lomakkeen alla oleva pieni rivi kertoo, että sivustoa ylläpitää Tuonetti, ja antaa tuen osoitteen."
+
+#. translators: 1: detected proxy or CDN, 2: proxy setting.
+#: modules/login_protection/Limiter.php:215
+#, php-format
+msgid "In front of the site: %1$s. Proxy setting: %2$s."
+msgstr "Sivuston edessä: %1$s. Välityspalvelinasetus: %2$s."
+
+#: modules/login_protection/Limiter.php:215
+msgid "no proxy detected"
+msgstr "välityspalvelinta ei havaittu"
+
+#. translators: %s: IP address.
+#: modules/login_protection/Limiter.php:217
+#, php-format
+msgid "Your address as login protection sees it: %s. If this is not your own address, change the proxy setting."
+msgstr "Osoitteesi kirjautumissuojauksen näkemänä: %s. Jos tämä ei ole oma osoitteesi, muuta välityspalvelinasetusta."
+
+#. translators: %d: number of addresses.
+#: modules/login_protection/Limiter.php:219
+#, php-format
+msgid "Addresses locked now: %d."
+msgstr "Lukittuja osoitteita nyt: %d."
+
+#. translators: 1: number of failed logins, 2: IP address.
+#: modules/login_protection/Limiter.php:225
+#, php-format
+msgid "Warning: %1$d failed logins this week came from a shared address (%2$s), which is never locked. The real visitor address is probably hidden by a proxy: check the proxy setting and trusted proxies."
+msgstr "Varoitus: %1$d epäonnistunutta kirjautumista tällä viikolla tuli jaetusta osoitteesta (%2$s), jota ei koskaan lukita. Todellinen vierailijan osoite on luultavasti välityspalvelimen takana: tarkista välityspalvelinasetus ja luotetut välityspalvelimet."
+
+#. translators: %d: minutes.
+#: modules/login_protection/Limiter.php:362
+#, php-format
+msgid "Too many failed login attempts. Try again in %d minute."
+msgid_plural "Too many failed login attempts. Try again in %d minutes."
+msgstr[0] "Liian monta epäonnistunutta kirjautumisyritystä. Yritä uudelleen %d minuutin kuluttua."
+msgstr[1] "Liian monta epäonnistunutta kirjautumisyritystä. Yritä uudelleen %d minuutin kuluttua."
+
+#: modules/login_protection/Messages.php:40
+msgid "Error:"
+msgstr "Virhe:"
+
+#: modules/login_protection/Messages.php:41
+msgid "The username, email address or password is incorrect."
+msgstr "Käyttäjätunnus, sähköpostiosoite tai salasana on väärin."
+
+#: modules/login_protection/Messages.php:43
+msgid "Lost your password?"
+msgstr "Unohditko salasanasi?"
+
+#: modules/login_protection/module.php:17
+msgid "Login protection"
+msgstr "Kirjautumissuojaus"
+
+#: modules/login_protection/module.php:18
+msgid "Five failed logins in 15 minutes lock that address for 15 minutes, doubling up to a day. Failures on one account slow it down instead of locking it, never for an address that signed in to it recently. Covers the login form, XML-RPC and application passwords, gives the same message for a wrong user name and a wrong password, and logs each failure for fail2ban."
+msgstr "Viisi epäonnistunutta kirjautumista 15 minuutissa lukitsee osoitteen 15 minuutiksi, ja aika kaksinkertaistuu aina vuorokauteen asti. Yhden tilin epäonnistumiset hidastavat tiliä lukitsematta sitä, eikä koskaan osoitteelta, joka on äskettäin kirjautunut tilille. Kattaa kirjautumislomakkeen, XML-RPC:n ja sovellussalasanat, antaa saman viestin väärästä käyttäjätunnuksesta ja väärästä salasanasta ja kirjaa jokaisen epäonnistumisen fail2bania varten."
+
+#: modules/login_protection/module.php:23
+msgid "Never lock these addresses"
+msgstr "Älä koskaan lukitse näitä osoitteita"
+
+#: modules/login_protection/module.php:24
+msgid "One address or range per line, such as 203.0.113.7 or 203.0.113.0/24. Use for an office with a fixed address."
+msgstr "Yksi osoite tai osoitealue riviä kohden, esimerkiksi 203.0.113.7 tai 203.0.113.0/24. Käytä toimistolle, jolla on kiinteä osoite."
+
+#: modules/login_protection/module.php:31
+msgid "Detect automatically (recommended)"
+msgstr "Tunnista automaattisesti (suositus)"
+
+#: modules/login_protection/module.php:32
+msgid "No proxy: use the connecting address"
+msgstr "Ei välityspalvelinta: käytä yhdistävää osoitetta"
+
+#: modules/login_protection/module.php:33
+msgid "Cloudflare"
+msgstr "Cloudflare"
+
+#: modules/login_protection/module.php:34
+msgid "Another proxy (X-Forwarded-For)"
+msgstr "Muu välityspalvelin (X-Forwarded-For)"
+
+#: modules/login_protection/module.php:36
+msgid "Visitor address"
+msgstr "Vierailijan osoite"
+
+#: modules/login_protection/module.php:37
+msgid "A forwarded address is believed only when the request comes from a trusted proxy."
+msgstr "Välitettyyn osoitteeseen luotetaan vain, kun pyyntö tulee luotetulta välityspalvelimelta."
+
+#: modules/login_protection/module.php:40
+msgid "Trusted proxies"
+msgstr "Luotetut välityspalvelimet"
+
+#: modules/login_protection/module.php:41
+msgid "Addresses of proxies in front of this server, besides Cloudflare and private addresses, which are always trusted."
+msgstr "Tämän palvelimen edessä olevien välityspalvelimien osoitteet Cloudflaren ja yksityisten osoitteiden lisäksi; niihin luotetaan aina."
+
+#: modules/login_protection/module.php:46
+msgid "Log failed logins"
+msgstr "Kirjaa epäonnistuneet kirjautumiset"
+
+#: modules/login_protection/module.php:47
+msgid "One line per failure to the server's auth log (\"Authentication failure for <user> from <ip>\"), or to the PHP error log where that is not available."
+msgstr "Yksi rivi epäonnistumista kohden palvelimen auth-lokiin (\"Authentication failure for <user> from <ip>\") tai PHP:n virhelokiin, jos auth-loki ei ole käytettävissä."
+
+#. translators: %s: plugin names.
+#: modules/login_protection/module.php:53
+#, php-format
+msgid "%s also limits logins. Keep one of them, or failed logins are counted twice and lock-outs get confusing."
+msgstr "%s rajoittaa myös kirjautumisia. Pidä vain toinen, tai epäonnistuneet kirjautumiset lasketaan kahdesti ja lukitukset sekoittuvat."
+
+#: modules/maintenance/Gate.php:120
+msgid "This site is closed for maintenance. Please try again soon."
+msgstr "Sivusto on suljettu huollon ajaksi. Yritä pian uudelleen."
+
+#: modules/maintenance/Gate.php:141
+msgid "Opening soon"
+msgstr "Avautuu pian"
+
+#: modules/maintenance/Gate.php:141
+msgid "We'll be back soon"
+msgstr "Palaamme pian"
+
+#: modules/maintenance/Gate.php:142
+msgid "This site is being built and opens soon."
+msgstr "Sivustoa rakennetaan, ja se avautuu pian."
+
+#: modules/maintenance/Gate.php:142
+msgid "This site is being updated and will be back shortly."
+msgstr "Sivustoa päivitetään, ja se palaa pian."
+
+#: modules/maintenance/Gate.php:144
+msgid "This site is built by Tuonetti"
+msgstr "Sivuston toteuttaa Tuonetti"
+
+#: modules/maintenance/Gate.php:178
+msgid "No access key yet: save the settings to make one."
+msgstr "Pääsyavainta ei vielä ole: tallenna asetukset, niin avain luodaan."
+
+#: modules/maintenance/Gate.php:183
+msgid "Access link for people without an account:"
+msgstr "Pääsylinkki ihmisille, joilla ei ole tiliä:"
+
+#: modules/maintenance/module.php:11
+msgid "Maintenance and coming soon"
+msgstr "Huoltotila ja tulossa pian -sivu"
+
+#: modules/maintenance/module.php:12
+msgid "Shows visitors a Tuonetti page instead of the site, with status 503 so search engines come back later. The chosen roles see the site as usual, and an access link lets people without an account see it too. The REST API is closed to visitors as well."
+msgstr "Näyttää vierailijoille Tuonetin sivun sivuston sijaan tilakoodilla 503, jotta hakukoneet palaavat myöhemmin. Valitut roolit näkevät sivuston normaalisti, ja pääsylinkin avulla myös ihmiset ilman tiliä näkevät sen. Myös REST API suljetaan vierailijoilta."
+
+#: modules/maintenance/module.php:21
+msgid "Maintenance: \"We'll be back soon\""
+msgstr "Huoltotila: \"Palaamme pian\""
+
+#: modules/maintenance/module.php:22
+msgid "Coming soon: \"Opening soon\""
+msgstr "Tulossa pian: \"Avautuu pian\""
+
+#: modules/maintenance/module.php:24
+msgid "Page"
+msgstr "Sivu"
+
+#: modules/maintenance/module.php:29
+msgid "Who sees the site when signed in"
+msgstr "Kuka näkee sivuston kirjautuneena"
+
+#: modules/maintenance/module.php:36
+msgid "Access key"
+msgstr "Pääsyavain"
+
+#: modules/maintenance/module.php:37
+msgid "Part of the access link. Left empty, a new key is made when the module is turned on. Changing it ends access for everyone who used the old link."
+msgstr "Osa pääsylinkkiä. Jos kenttä jätetään tyhjäksi, uusi avain luodaan, kun moduuli otetaan käyttöön. Avaimen vaihtaminen päättää pääsyn kaikilta, jotka käyttivät vanhaa linkkiä."
+
+#: modules/maintenance/module.php:44
+msgid "Access lasts (days)"
+msgstr "Pääsy kestää (päivää)"
+
+#: modules/maintenance/module.php:45
+msgid "How long the access link keeps working in the browser it was opened in."
+msgstr "Kuinka kauan pääsylinkki toimii selaimessa, jossa se avattiin."
+
+#: modules/maintenance/module.php:48
+msgid "Visitors see the Tuonetti page instead of the site until this module is turned off."
+msgstr "Vierailijat näkevät Tuonetin sivun sivuston sijaan, kunnes tämä moduuli otetaan pois käytöstä."
+
+#: modules/media_filenames/module.php:11
+msgid "Media file names"
+msgstr "Mediatiedostojen nimet"
+
+#: modules/media_filenames/module.php:12
+msgid "Tidies the name of every uploaded file, so links never break on a server that tells capitals apart. \"Äiti Ö_kuva.JPG\" becomes \"aiti-o-kuva.jpg\". Files already uploaded keep their names."
+msgstr "Siistii jokaisen ladatun tiedoston nimen, jotta linkit eivät koskaan katkea palvelimella, joka erottaa isot ja pienet kirjaimet. \"Äiti Ö_kuva.JPG\" muuttuu muotoon \"aiti-o-kuva.jpg\". Jo ladatut tiedostot säilyttävät nimensä."
+
+#: modules/media_filenames/module.php:19
+msgid "Lower case, the extension too"
+msgstr "Pienet kirjaimet, myös tiedostopääte"
+
+#: modules/media_filenames/module.php:24
+msgid "ä, ö and å to a, o and a; other accents removed"
+msgstr "ä, ö ja å muotoon a, o ja a; muut tarkkeet poistetaan"
+
+#: modules/media_filenames/module.php:29
+msgid "Dashes for spaces and underscores, never two in a row"
+msgstr "Väliviivat välilyöntien ja alaviivojen tilalle, ei koskaan kahta peräkkäin"
+
+#: modules/public_previews/Links.php:53
+#: modules/public_previews/Links.php:228
+msgid "You may not share this post."
+msgstr "Et voi jakaa tätä artikkelia."
+
+#: modules/public_previews/Links.php:56
+msgid "Preview links are only for saved drafts, pending and scheduled posts."
+msgstr "Esikatselulinkit ovat vain tallennetuille luonnoksille sekä odottaville ja ajastetuille artikkeleille."
+
+#: modules/public_previews/Links.php:59
+msgid "A link can last from 1 to 720 hours."
+msgstr "Linkki voi olla voimassa 1–720 tuntia."
+
+#: modules/public_previews/Links.php:223
+msgid "This page has expired. Reload it and try again."
+msgstr "Tämä sivu on vanhentunut. Lataa se uudelleen ja yritä uudelleen."
+
+#: modules/public_previews/Links.php:234
+msgid "The link no longer works."
+msgstr "Linkki ei enää toimi."
+
+#: modules/public_previews/Links.php:239
+msgid "Unknown action."
+msgstr "Tuntematon toiminto."
+
+#: modules/public_previews/Links.php:280
+#: modules/public_previews/Links.php:366
+msgid "Public preview"
+msgstr "Julkinen esikatselu"
+
+#: modules/public_previews/Links.php:301
+#: modules/public_previews/Links.php:367
+msgid "A link that shows this draft to anyone who has it, without an account."
+msgstr "Linkki, joka näyttää tämän luonnoksen kenelle tahansa, jolla linkki on, ilman tiliä."
+
+#: modules/public_previews/Links.php:302
+#: modules/public_previews/Links.php:370
+msgid "Preview link"
+msgstr "Esikatselulinkki"
+
+#: modules/public_previews/Links.php:304
+#: modules/public_previews/Links.php:369
+msgid "Works for (hours)"
+msgstr "Voimassa (tuntia)"
+
+#: modules/public_previews/Links.php:308
+#: modules/public_previews/Links.php:371
+msgid "Make a new link"
+msgstr "Luo uusi linkki"
+
+#: modules/public_previews/Links.php:309
+#: modules/public_previews/Links.php:372
+msgid "Revoke"
+msgstr "Peru"
+
+#: modules/public_previews/Links.php:368
+msgid "Save the draft first, then make a link."
+msgstr "Tallenna luonnos ensin ja luo sitten linkki."
+
+#: modules/public_previews/Links.php:373
+msgid "Copy"
+msgstr "Kopioi"
+
+#: modules/public_previews/Links.php:374
+msgid "Copied."
+msgstr "Kopioitu."
+
+#: modules/public_previews/Links.php:375
+msgid "That did not work. Reload the page and try again."
+msgstr "Se ei onnistunut. Lataa sivu uudelleen ja yritä uudelleen."
+
+#: modules/public_previews/Links.php:376
+msgid "Making a new link ends the old one."
+msgstr "Uuden linkin luominen päättää vanhan."
+
+#. translators: %s: date and time.
+#: modules/public_previews/Links.php:468
+#, php-format
+msgid "Works until %s."
+msgstr "Voimassa %s asti."
+
+#: modules/public_previews/module.php:11
+msgid "Public preview links"
+msgstr "Julkiset esikatselulinkit"
+
+#: modules/public_previews/module.php:12
+msgid "Adds a Public preview box to unpublished posts and pages. It makes a link that shows the draft to anyone who has it, without an account. The link expires, can be revoked at any time, tells search engines and caches not to keep the page, and stops working once the post is published."
+msgstr "Lisää Julkinen esikatselu -laatikon julkaisemattomiin artikkeleihin ja sivuihin. Se luo linkin, joka näyttää luonnoksen kenelle tahansa, jolla linkki on, ilman tiliä. Linkki vanhenee, sen voi perua milloin tahansa, se kieltää hakukoneita ja välimuisteja säilyttämästä sivua, ja se lakkaa toimimasta, kun artikkeli julkaistaan."
+
+#: modules/public_previews/module.php:21
+msgid "Link lifetime (hours)"
+msgstr "Linkin voimassaolo (tuntia)"
+
+#: modules/public_previews/module.php:22
+msgid "How long a new link works, from 1 hour to 720 hours (30 days). Each link can also be given its own lifetime in the box."
+msgstr "Kuinka kauan uusi linkki toimii, 1 tunnista 720 tuntiin (30 päivää). Jokaiselle linkille voi myös antaa oman voimassaolon laatikossa."
+
+#. translators: %s: plugin names.
+#: modules/public_previews/module.php:29
+#, php-format
+msgid "%s also makes public preview links. Keep one of them, so editors see one preview box."
+msgstr "%s luo myös julkisia esikatselulinkkejä. Pidä vain toinen, jotta toimittajat näkevät yhden esikatselulaatikon."
+
+#. translators: 1: plugin or theme name, 2: REST namespace.
+#: modules/rest_access/Discovery.php:150
+#, php-format
+msgid "WP-Edits: %1$s added REST API routes (%2$s). Visitors cannot use them until they are allowed."
+msgstr "WP-Edits: %1$s lisäsi REST API -reittejä (%2$s). Vierailijat eivät voi käyttää niitä, ennen kuin ne sallitaan."
+
+#: modules/rest_access/Discovery.php:151
+msgid "An unknown plugin"
+msgstr "Tuntematon lisäosa"
+
+#: modules/rest_access/Discovery.php:155
+msgid "Allow"
+msgstr "Salli"
+
+#: modules/rest_access/Discovery.php:156
+msgid "Keep blocked"
+msgstr "Pidä estettynä"
+
+#: modules/rest_access/Discovery.php:171
+#: src/Admin/ImportExport.php:118
+#: src/Admin/Page.php:32
+#: src/Admin/Page.php:71
+#: src/Settings.php:418
+msgid "You are not allowed to change WP-Edits."
+msgstr "Sinulla ei ole oikeutta muuttaa WP-Editsiä."
+
+#: modules/rest_access/Discovery.php:174
+msgid "That is not a REST namespace."
+msgstr "Se ei ole REST-nimiavaruus."
+
+#. translators: %s: REST namespace.
+#: modules/rest_access/Discovery.php:189
+#, php-format
+msgid "Visitors can now use %s."
+msgstr "Vierailijat voivat nyt käyttää nimiavaruutta %s."
+
+#. translators: %s: REST namespace.
+#: modules/rest_access/Discovery.php:190
+#, php-format
+msgid "%s stays blocked for visitors."
+msgstr "%s pysyy estettynä vierailijoilta."
+
+#. translators: 1: REST namespace and its owner, 2: calls today, 3: calls in seven days.
+#: modules/rest_access/Discovery.php:206
+#, php-format
+msgid "%1$s: %2$d blocked visitor calls today, %3$d this week."
+msgstr "%1$s: %2$d estettyä vierailijan kutsua tänään, %3$d tällä viikolla."
+
+#: modules/rest_access/Discovery.php:213
+msgid "No visitor calls blocked in the last seven days."
+msgstr "Vierailijoiden kutsuja ei ole estetty viimeisen seitsemän päivän aikana."
+
+#. translators: %s: REST namespaces.
+#: modules/rest_access/Discovery.php:218
+#, php-format
+msgid "Waiting for a decision (see the notice at the top): %s"
+msgstr "Odottaa päätöstä (katso ilmoitus ylhäällä): %s"
+
+#: modules/rest_access/Discovery.php:306
+msgid "A must-use plugin"
+msgstr "Pakollinen lisäosa (must-use)"
+
+#: modules/rest_access/Gate.php:106
+msgid "Visitors cannot use this part of the REST API on this site."
+msgstr "Vierailijat eivät voi käyttää tätä REST API:n osaa tällä sivustolla."
+
+#: modules/rest_access/Gate.php:122
+msgid "REST API restricted to administrators."
+msgstr "REST API on rajattu ylläpitäjille."
+
+#: modules/rest_access/Gate.php:125
+msgid "REST API restricted to logged-in users."
+msgstr "REST API on rajattu kirjautuneille käyttäjille."
+
+#: modules/rest_access/module.php:11
+msgid "REST API access"
+msgstr "REST API -pääsy"
+
+#: modules/rest_access/module.php:12
+msgid "Limits what visitors can ask the REST API. In allow-list mode they can read posts and pages, use embeds and the routes known plugins need (forms, shop checkout, consent banner), and nothing else; the users list stays closed. Logged-in users are never limited, except in \"Administrators only\". New plugin routes raise a notice with Allow and Keep blocked buttons."
+msgstr "Rajaa, mitä vierailijat voivat kysyä REST API:lta. Sallittujen listan tilassa he voivat lukea artikkeleita ja sivuja, käyttää upotuksia ja tunnettujen lisäosien tarvitsemia reittejä (lomakkeet, kaupan kassa, evästebanneri) eikä mitään muuta; käyttäjälista pysyy suljettuna. Kirjautuneita käyttäjiä ei koskaan rajoiteta, paitsi tilassa \"Vain ylläpitäjät\". Uusien lisäosien reitit nostavat ilmoituksen, jossa on Salli- ja Pidä estettynä -painikkeet."
+
+#: modules/rest_access/module.php:21
+msgid "Allow-list for visitors (recommended)"
+msgstr "Sallittujen lista vierailijoille (suositus)"
+
+#: modules/rest_access/module.php:22
+msgid "Logged-in users only"
+msgstr "Vain kirjautuneet käyttäjät"
+
+#: modules/rest_access/module.php:25
+#: modules/speculative_loading/module.php:25
+msgid "Mode"
+msgstr "Tila"
+
+#: modules/rest_access/module.php:26
+msgid "\"Logged-in users only\" stops forms and shops that use the REST API for visitors. \"Administrators only\" also stops the block editor for editors and authors."
+msgstr "\"Vain kirjautuneet käyttäjät\" pysäyttää vierailijoilta lomakkeet ja kaupat, jotka käyttävät REST API:a. \"Vain ylläpitäjät\" pysäyttää lisäksi lohkoeditorin toimittajilta ja kirjoittajilta."
+
+#: modules/rest_access/module.php:32
+msgid "Also allow for visitors"
+msgstr "Salli lisäksi vierailijoille"
+
+#: modules/rest_access/module.php:33
+msgid "One REST namespace or route per line, such as myplugin/v1."
+msgstr "Yksi REST-nimiavaruus tai -reitti riviä kohden, esimerkiksi myplugin/v1."
+
+#: modules/rest_access/module.php:39
+msgid "Always block for visitors"
+msgstr "Estä aina vierailijoilta"
+
+#: modules/rest_access/module.php:40
+msgid "Wins over everything above, including the built-in list."
+msgstr "Voittaa kaiken yllä olevan, myös sisäänrakennetun listan."
+
+#: modules/security_headers/Headers.php:162
+msgid "The host has not been checked yet, or the check was blocked, so no header is added."
+msgstr "Palvelinta ei ole vielä tarkistettu tai tarkistus estettiin, joten otsakkeita ei lisätä."
+
+#: modules/security_headers/Headers.php:164
+msgid "Check the host now"
+msgstr "Tarkista palvelin nyt"
+
+#: modules/security_headers/Headers.php:166
+msgid "The host could not be checked; the headers are added anyway, as set below."
+msgstr "Palvelinta ei voitu tarkistaa; otsakkeet lisätään silti alla olevien asetusten mukaan."
+
+#: modules/security_headers/Headers.php:171
+msgid "The server and CDN send none of these headers themselves."
+msgstr "Palvelin ja CDN eivät itse lähetä mitään näistä otsakkeista."
+
+#. translators: %s: header names.
+#: modules/security_headers/Headers.php:172
+#, php-format
+msgid "Already sent by the server or CDN, so not added: %s"
+msgstr "Palvelin tai CDN lähettää jo nämä, joten niitä ei lisätä: %s"
+
+#: modules/security_headers/Headers.php:175
+msgid "WP-Edits adds no header now."
+msgstr "WP-Edits ei lisää nyt yhtään otsaketta."
+
+#. translators: %s: header names.
+#: modules/security_headers/Headers.php:175
+#, php-format
+msgid "WP-Edits adds: %s"
+msgstr "WP-Edits lisää: %s"
+
+#: modules/security_headers/Headers.php:177
+msgid "HSTS waits until the site address is https://."
+msgstr "HSTS odottaa, kunnes sivuston osoite on https://."
+
+#: modules/security_headers/Headers.php:217
+msgid "REST API access is limited to signed-in users, so browsers cannot deliver CSP reports. Use its allow-list mode to collect them."
+msgstr "REST API -pääsy on rajattu kirjautuneille käyttäjille, joten selaimet eivät voi toimittaa CSP-raportteja. Kerää ne käyttämällä sen sallittujen listan tilaa."
+
+#: modules/security_headers/Headers.php:221
+msgid "No CSP reports yet."
+msgstr "CSP-raportteja ei vielä ole."
+
+#: modules/security_headers/Headers.php:224
+msgid "Most reported (directive, blocked source, count):"
+msgstr "Eniten raportoidut (direktiivi, estetty lähde, määrä):"
+
+#: modules/security_headers/module.php:16
+msgid "Security headers"
+msgstr "Tietoturvaotsakkeet"
+
+#: modules/security_headers/module.php:17
+msgid "Adds X-Content-Type-Options, Referrer-Policy, frame protection, Permissions-Policy, HSTS (optional) and a Content Security Policy (optional, report-only first). Host-aware: only the headers that the server or Cloudflare do not already send, and nothing until the host has been checked."
+msgstr "Lisää X-Content-Type-Options-, Referrer-Policy-, kehyssuojaus-, Permissions-Policy-, HSTS- (valinnainen) ja Content Security Policy -otsakkeet (valinnainen, ensin vain raportointi). Huomioi palvelimen: vain ne otsakkeet, joita palvelin tai Cloudflare ei jo lähetä, eikä mitään ennen kuin palvelin on tarkistettu."
+
+#: modules/security_headers/module.php:24
+msgid "X-Content-Type-Options: nosniff"
+msgstr "X-Content-Type-Options: nosniff"
+
+#: modules/security_headers/module.php:31
+msgid "strict-origin-when-cross-origin (recommended)"
+msgstr "strict-origin-when-cross-origin (suositus)"
+
+#: modules/security_headers/module.php:32
+#: modules/security_headers/module.php:43
+msgid "Do not send"
+msgstr "Älä lähetä"
+
+#: modules/security_headers/module.php:34
+msgid "Referrer-Policy"
+msgstr "Referrer-Policy"
+
+#: modules/security_headers/module.php:41
+msgid "Only this site may show its pages in a frame (recommended)"
+msgstr "Vain tämä sivusto saa näyttää sivujaan kehyksessä (suositus)"
+
+#: modules/security_headers/module.php:42
+msgid "No site may show its pages in a frame"
+msgstr "Mikään sivusto ei saa näyttää sivuja kehyksessä"
+
+#: modules/security_headers/module.php:45
+msgid "Frame protection"
+msgstr "Kehyssuojaus"
+
+#: modules/security_headers/module.php:46
+msgid "X-Frame-Options, and frame-ancestors in the Content Security Policy when that is on."
+msgstr "X-Frame-Options sekä frame-ancestors Content Security Policyssä, kun se on käytössä."
+
+#: modules/security_headers/module.php:53
+msgid "Permissions-Policy"
+msgstr "Permissions-Policy"
+
+#: modules/security_headers/module.php:54
+msgid "Features no page may use, such as camera=(). Empty: not sent. A shop with Apple Pay or Google Pay buttons needs payment=() removed."
+msgstr "Ominaisuudet, joita mikään sivu ei saa käyttää, esimerkiksi camera=(). Tyhjä: ei lähetetä. Kauppa, jossa on Apple Pay- tai Google Pay -painikkeet, tarvitsee payment=():n poistamisen."
+
+#: modules/security_headers/module.php:62
+msgid "5 minutes (start here)"
+msgstr "5 minuuttia (aloita tästä)"
+
+#: modules/security_headers/module.php:63
+msgid "1 day"
+msgstr "1 päivä"
+
+#: modules/security_headers/module.php:64
+msgid "1 year"
+msgstr "1 vuosi"
+
+#: modules/security_headers/module.php:66
+msgid "HSTS (Strict-Transport-Security)"
+msgstr "HSTS (Strict-Transport-Security)"
+
+#: modules/security_headers/module.php:67
+msgid "Browsers then refuse plain http for this long. Sent only over https and once the site address is https. Start short; raise it when everything works over https."
+msgstr "Selaimet kieltäytyvät silloin pelkästä http:stä näin kauan. Lähetetään vain https:n kautta ja vasta kun sivuston osoite on https. Aloita lyhyellä; pidennä, kun kaikki toimii https:n kautta."
+
+#: modules/security_headers/module.php:72
+msgid "HSTS covers subdomains too"
+msgstr "HSTS kattaa myös aliverkkotunnukset"
+
+#: modules/security_headers/module.php:73
+msgid "Only when every subdomain works over https."
+msgstr "Vain kun jokainen aliverkkotunnus toimii https:n kautta."
+
+#: modules/security_headers/module.php:81
+msgid "Report only: nothing is blocked, browsers report what would be"
+msgstr "Vain raportointi: mitään ei estetä, selaimet raportoivat, mitä estettäisiin"
+
+#: modules/security_headers/module.php:82
+msgid "Enforce: browsers block what the policy does not allow"
+msgstr "Pakota: selaimet estävät sen, mitä käytäntö ei salli"
+
+#: modules/security_headers/module.php:84
+msgid "Content Security Policy"
+msgstr "Content Security Policy"
+
+#: modules/security_headers/module.php:85
+msgid "Start with Report only and read the reports on this card. Enforce once they stay empty through normal use."
+msgstr "Aloita vain raportoinnilla ja lue raportit tältä kortilta. Ota pakotus käyttöön, kun raportit pysyvät tyhjinä normaalissa käytössä."
+
+#: modules/security_headers/module.php:92
+msgid "Policy"
+msgstr "Käytäntö"
+
+#: modules/security_headers/module.php:93
+msgid "Directives separated by semicolons, on one line. frame-ancestors and the report address are added for you. Changing the policy clears the reports."
+msgstr "Direktiivit puolipisteillä erotettuina yhdellä rivillä. frame-ancestors ja raporttiosoite lisätään puolestasi. Käytännön muuttaminen tyhjentää raportit."
+
+#: modules/security_headers/module.php:98
+msgid "Add the headers even when the host could not be checked"
+msgstr "Lisää otsakkeet, vaikka palvelinta ei voitu tarkistaa"
+
+#: modules/security_headers/module.php:99
+msgid "When the site cannot ask itself for its home page (a firewall challenge, for example), nothing is added, so no header is sent twice. Tick to add them anyway."
+msgstr "Kun sivusto ei voi pyytää omaa etusivuaan (esimerkiksi palomuurin haasteen vuoksi), mitään ei lisätä, jotta mitään otsaketta ei lähetetä kahdesti. Valitse, jos haluat lisätä ne silti."
+
+#. translators: %s: plugin names.
+#: modules/security_headers/module.php:105
+#, php-format
+msgid "%s may send security headers too. WP-Edits adds only the ones missing when the host was last checked, so check the host again after changing that plugin's settings."
+msgstr "%s saattaa myös lähettää tietoturvaotsakkeita. WP-Edits lisää vain ne, jotka puuttuivat palvelimen viimeisimmässä tarkistuksessa, joten tarkista palvelin uudelleen, kun muutat kyseisen lisäosan asetuksia."
+
+#. translators: %s: what to do.
+#: modules/site_health/Advice.php:51
+#, php-format
+msgid "Tuonetti: %s."
+msgstr "Tuonetti: %s."
+
+#. translators: 1: what to do, 2: where, e.g. "in Plesk, Websites & Domains > PHP Settings".
+#: modules/site_health/Advice.php:54
+#, php-format
+msgid "Tuonetti: %1$s %2$s."
+msgstr "Tuonetti: %1$s %2$s."
+
+#. translators: 1: what to do, 2: where, e.g. "in Plesk, Websites & Domains > PHP Settings".
+#: modules/site_health/Advice.php:58
+#, php-format
+msgid "%1$s %2$s."
+msgstr "%1$s %2$s."
+
+#. translators: 1: host name, e.g. Kinsta, 2: what to do.
+#: modules/site_health/Advice.php:62
+#, php-format
+msgid "Ask %1$s support to %2$s."
+msgstr "Pyydä palveluntarjoajan %1$s tukea tekemään tämä: %2$s."
+
+#. translators: %s: what to do.
+#: modules/site_health/Advice.php:65
+#, php-format
+msgid "Ask your hosting provider to %s."
+msgstr "Pyydä palveluntarjoajaasi tekemään tämä: %s."
+
+#: modules/site_health/Advice.php:76
+msgid "switch the site to PHP 8.4 or newer"
+msgstr "vaihda sivusto PHP 8.4:ään tai uudempaan"
+
+#: modules/site_health/Advice.php:78
+msgid "raise memory_limit to at least 256M"
+msgstr "nosta memory_limit vähintään arvoon 256M"
+
+#: modules/site_health/Advice.php:80
+msgid "raise max_execution_time to at least 30 seconds"
+msgstr "nosta max_execution_time vähintään 30 sekuntiin"
+
+#: modules/site_health/Advice.php:82
+msgid "raise upload_max_filesize and post_max_size to at least 64M"
+msgstr "nosta upload_max_filesize ja post_max_size vähintään arvoon 64M"
+
+#: modules/site_health/Advice.php:84
+msgid "turn display_errors off"
+msgstr "poista display_errors käytöstä"
+
+#: modules/site_health/Advice.php:86
+msgid "turn on PHP OPcache"
+msgstr "ota PHP OPcache käyttöön"
+
+#: modules/site_health/Advice.php:88
+msgid "install ImageMagick or GD with WebP and AVIF support"
+msgstr "asenna ImageMagick tai GD WebP- ja AVIF-tuella"
+
+#: modules/site_health/Advice.php:90
+msgid "install the missing PHP extensions"
+msgstr "asenna puuttuvat PHP-laajennukset"
+
+#: modules/site_health/Advice.php:92
+msgid "upgrade the database server to MariaDB 11.4 or MySQL 8.4 or newer"
+msgstr "päivitä tietokantapalvelin MariaDB 11.4:ään tai MySQL 8.4:ään tai uudempaan"
+
+#: modules/site_health/Advice.php:94
+msgid "add a page cache and a persistent object cache, or move the site to a faster server"
+msgstr "lisää sivuvälimuisti ja pysyvä objektivälimuisti tai siirrä sivusto nopeammalle palvelimelle"
+
+#: modules/site_health/Advice.php:96
+msgid "turn on HTTP/2, gzip or Brotli compression and a long browser cache for CSS and JavaScript (Cloudflare in front does all three)"
+msgstr "ota käyttöön HTTP/2, gzip- tai Brotli-pakkaus ja pitkä selainvälimuisti CSS:lle ja JavaScriptille (Cloudflare sivuston edessä hoitaa kaikki kolme)"
+
+#: modules/site_health/Advice.php:98
+msgid "free disk space (old backups and logs) or move to a bigger plan, and let the web server write to wp-content/uploads"
+msgstr "vapauta levytilaa (vanhat varmuuskopiot ja lokit) tai siirry isompaan pakettiin, ja anna verkkopalvelimen kirjoittaa kansioon wp-content/uploads"
+
+#: modules/site_health/Advice.php:100
+msgid "renew the HTTPS certificate and check that its automatic renewal works"
+msgstr "uusi HTTPS-varmenne ja tarkista, että sen automaattinen uusiminen toimii"
+
+#: modules/site_health/Advice.php:102
+msgid "run wp-cron.php from a server cron job every 5 minutes and add define( 'DISABLE_WP_CRON', true ); to wp-config.php"
+msgstr "aja wp-cron.php palvelimen cron-tehtävänä 5 minuutin välein ja lisää define( 'DISABLE_WP_CRON', true ); wp-config.php-tiedostoon"
+
+#: modules/site_health/Advice.php:104
+msgid "Back up the database, then convert the listed tables to utf8mb4 (utf8mb4_unicode_ci) with a database tool, or ask your hosting provider."
+msgstr "Varmuuskopioi tietokanta ja muunna sitten listatut taulut utf8mb4-merkistöön (utf8mb4_unicode_ci) tietokantatyökalulla, tai pyydä apua palveluntarjoajaltasi."
+
+#: modules/site_health/Advice.php:106
+msgid "Install an SMTP plugin such as FluentSMTP and send through a real mail service."
+msgstr "Asenna SMTP-lisäosa, kuten FluentSMTP, ja lähetä postit oikean sähköpostipalvelun kautta."
+
+#: modules/site_health/Advice.php:108
+msgid "Delete wp-content/debug.log now, then set WP_DEBUG_LOG to a file outside the public folder, or turn logging off."
+msgstr "Poista wp-content/debug.log heti ja aseta sitten WP_DEBUG_LOG osoittamaan tiedostoon julkisen kansion ulkopuolella, tai poista lokitus käytöstä."
+
+#: modules/site_health/Advice.php:110
+msgid "Turn directory listing off: \"Options -Indexes\" in .htaccess on Apache, \"autoindex off;\" on nginx."
+msgstr "Poista hakemistolistaus käytöstä: Apachessa \"Options -Indexes\" .htaccess-tiedostoon, nginxissä \"autoindex off;\"."
+
+#: modules/site_health/Advice.php:112
+msgid "Turn XML-RPC off in WP-Edits Hardening, unless an app such as the WordPress mobile app or Jetpack needs it."
+msgstr "Poista XML-RPC käytöstä WP-Editsin Koventaminen-moduulissa, ellei jokin sovellus, kuten WordPressin mobiilisovellus tai Jetpack, tarvitse sitä."
+
+#: modules/site_health/Advice.php:114
+msgid "Create an administrator with another name, give the posts of \"admin\" to it, then delete \"admin\"."
+msgstr "Luo ylläpitäjä toisella nimellä, siirrä \"admin\"-käyttäjän artikkelit sille ja poista sitten \"admin\"."
+
+#: modules/site_health/Advice.php:116
+msgid "Turn on \"File editor off\" in WP-Edits Hardening, or add define( 'DISALLOW_FILE_EDIT', true ); to wp-config.php."
+msgstr "Ota \"Tiedostoeditori pois\" käyttöön WP-Editsin Koventaminen-moduulissa tai lisää define( 'DISALLOW_FILE_EDIT', true ); wp-config.php-tiedostoon."
+
+#: modules/site_health/Advice.php:118
+msgid "Stop PHP from running in wp-content/uploads: on Apache, a .htaccess file there that denies .php files; on nginx, a location rule that does the same."
+msgstr "Estä PHP:n ajaminen kansiossa wp-content/uploads: Apachessa sinne .htaccess-tiedosto, joka kieltää .php-tiedostot; nginxissä location-sääntö, joka tekee saman."
+
+#: modules/site_health/Advice.php:120
+msgid "Check the details above."
+msgstr "Tarkista yllä olevat tiedot."
+
+#: modules/site_health/Advice.php:132
+msgid "in RunCloud, under the web application's Settings (PHP settings)"
+msgstr "RunCloudissa verkkosovelluksen asetuksissa (PHP settings)"
+
+#: modules/site_health/Advice.php:133
+msgid "in RunCloud, under the web application's Settings (PHP version)"
+msgstr "RunCloudissa verkkosovelluksen asetuksissa (PHP version)"
+
+#: modules/site_health/Advice.php:134
+msgid "on the RunCloud server (PHP packages)"
+msgstr "RunCloud-palvelimella (PHP-paketit)"
+
+#: modules/site_health/Advice.php:135
+msgid "on the RunCloud server"
+msgstr "RunCloud-palvelimella"
+
+#: modules/site_health/Advice.php:136
+msgid "in RunCloud, on the web application's SSL/TLS page"
+msgstr "RunCloudissa verkkosovelluksen SSL/TLS-sivulla"
+
+#: modules/site_health/Advice.php:137
+msgid "in RunCloud, on the server's Cron Job page"
+msgstr "RunCloudissa palvelimen Cron Job -sivulla"
+
+#: modules/site_health/Advice.php:140
+msgid "in Plesk, under Websites & Domains > PHP Settings"
+msgstr "Pleskissä kohdassa Websites & Domains > PHP Settings"
+
+#: modules/site_health/Advice.php:141
+msgid "in Plesk, under Websites & Domains > PHP Settings (PHP version)"
+msgstr "Pleskissä kohdassa Websites & Domains > PHP Settings (PHP-versio)"
+
+#: modules/site_health/Advice.php:142
+msgid "in Plesk, under Tools & Settings > PHP Settings"
+msgstr "Pleskissä kohdassa Tools & Settings > PHP Settings"
+
+#: modules/site_health/Advice.php:143
+msgid "on the Plesk server"
+msgstr "Plesk-palvelimella"
+
+#: modules/site_health/Advice.php:144
+msgid "in Plesk, under SSL/TLS Certificates"
+msgstr "Pleskissä kohdassa SSL/TLS Certificates"
+
+#: modules/site_health/Advice.php:145
+msgid "in Plesk, under Scheduled Tasks"
+msgstr "Pleskissä kohdassa Scheduled Tasks"
+
+#: modules/site_health/Advice.php:148
+msgid "in cPanel, in the MultiPHP INI Editor"
+msgstr "cPanelissa MultiPHP INI Editorissa"
+
+#: modules/site_health/Advice.php:149
+msgid "in cPanel, in the MultiPHP Manager"
+msgstr "cPanelissa MultiPHP Managerissa"
+
+#: modules/site_health/Advice.php:150
+msgid "in cPanel, under SSL/TLS Status (AutoSSL)"
+msgstr "cPanelissa kohdassa SSL/TLS Status (AutoSSL)"
+
+#: modules/site_health/Advice.php:151
+msgid "in cPanel, under Cron Jobs"
+msgstr "cPanelissa kohdassa Cron Jobs"
+
+#: modules/site_health/Advice.php:154
+msgid "in the container's php.ini"
+msgstr "kontin php.ini-tiedostossa"
+
+#: modules/site_health/Advice.php:155
+#: modules/site_health/Advice.php:156
+msgid "in the container image"
+msgstr "kontin levykuvassa"
+
+#. translators: %s: what is checked, e.g. "PHP memory limit".
+#: modules/site_health/Checks/Base.php:45
+#: modules/site_health/Presenter.php:204
+#, php-format
+msgid "Not checked: %s"
+msgstr "Ei tarkistettu: %s"
+
+#: modules/site_health/Checks/Base.php:46
+msgid "The facts this check needs were not available."
+msgstr "Tämän tarkistuksen tarvitsemia tietoja ei ollut saatavilla."
+
+#. translators: %s: size in megabytes.
+#: modules/site_health/Checks/Base.php:93
+#, php-format
+msgid "%s MB"
+msgstr "%s Mt"
+
+#: modules/site_health/Checks/Certificate.php:24
+msgid "HTTPS certificate"
+msgstr "HTTPS-varmenne"
+
+#: modules/site_health/Checks/Certificate.php:29
+msgid "The site address does not use HTTPS. WordPress's own HTTPS check covers that."
+msgstr "Sivuston osoite ei käytä HTTPS:ää. WordPressin oma HTTPS-tarkistus kattaa sen."
+
+#: modules/site_health/Checks/Certificate.php:33
+msgid "The certificate could not be read."
+msgstr "Varmennetta ei voitu lukea."
+
+#. translators: %s: date.
+#: modules/site_health/Checks/Certificate.php:40
+#, php-format
+msgid "The HTTPS certificate expired on %s"
+msgstr "HTTPS-varmenne vanheni %s"
+
+#: modules/site_health/Checks/Certificate.php:40
+msgid "Browsers warn visitors away from the site."
+msgstr "Selaimet varoittavat vierailijoita sivustosta."
+
+#. translators: %s: date.
+#: modules/site_health/Checks/Certificate.php:43
+#, php-format
+msgid "The HTTPS certificate is valid until %s"
+msgstr "HTTPS-varmenne on voimassa %s asti"
+
+#: modules/site_health/Checks/Cron.php:24
+msgid "Scheduled tasks"
+msgstr "Ajastetut tehtävät"
+
+#. translators: %s: time, e.g. "3 hours".
+#: modules/site_health/Checks/Cron.php:36
+#, php-format
+msgid "Scheduled tasks are %s late"
+msgstr "Ajastetut tehtävät ovat %s myöhässä"
+
+#: modules/site_health/Checks/Cron.php:37
+msgid "They run only when someone visits the site."
+msgstr "Ne ajetaan vain, kun joku vierailee sivustolla."
+
+#: modules/site_health/Checks/Cron.php:37
+msgid "WordPress's own trigger is turned off, and the server's cron job does not seem to run."
+msgstr "WordPressin oma käynnistin on pois käytöstä, eikä palvelimen cron-tehtävä näytä toimivan."
+
+#: modules/site_health/Checks/Cron.php:41
+msgid "Scheduled tasks run only when someone visits the site"
+msgstr "Ajastetut tehtävät ajetaan vain, kun joku vierailee sivustolla"
+
+#: modules/site_health/Checks/Cron.php:41
+msgid "Backups, emails and updates can be late on quiet sites, and a visitor waits while they start."
+msgstr "Varmuuskopiot, sähköpostit ja päivitykset voivat myöhästyä hiljaisilla sivustoilla, ja vierailija joutuu odottamaan niiden käynnistymistä."
+
+#: modules/site_health/Checks/Cron.php:43
+msgid "Scheduled tasks run from a server cron job"
+msgstr "Ajastetut tehtävät ajetaan palvelimen cron-tehtävästä"
+
+#: modules/site_health/Checks/DbCharset.php:24
+msgid "Database character set"
+msgstr "Tietokannan merkistö"
+
+#: modules/site_health/Checks/DbCharset.php:33
+msgid "Every table uses utf8mb4"
+msgstr "Kaikki taulut käyttävät utf8mb4-merkistöä"
+
+#. translators: %d: number of tables.
+#: modules/site_health/Checks/DbCharset.php:39
+#, php-format
+msgid "%d table does not use utf8mb4"
+msgid_plural "%d tables do not use utf8mb4"
+msgstr[0] "%d taulu ei käytä utf8mb4-merkistöä"
+msgstr[1] "%d taulua ei käytä utf8mb4-merkistöä"
+
+#: modules/site_health/Checks/DbVersion.php:25
+msgid "Database server version"
+msgstr "Tietokantapalvelimen versio"
+
+#. translators: 1: MySQL or MariaDB, 2: version, 3: date.
+#: modules/site_health/Checks/DbVersion.php:47
+#, php-format
+msgid "%1$s %2$s stopped getting updates on %3$s"
+msgstr "%1$s %2$s lakkasi saamasta päivityksiä %3$s"
+
+#. translators: 1: MySQL or MariaDB, 2: version, 3: date.
+#: modules/site_health/Checks/DbVersion.php:50
+#, php-format
+msgid "%1$s %2$s gets updates until %3$s"
+msgstr "%1$s %2$s saa päivityksiä %3$s asti"
+
+#. translators: 1: MySQL or MariaDB, 2: version.
+#: modules/site_health/Checks/DbVersion.php:54
+#, php-format
+msgid "%1$s %2$s no longer gets updates"
+msgstr "%1$s %2$s ei enää saa päivityksiä"
+
+#. translators: 1: MySQL or MariaDB, 2: version.
+#: modules/site_health/Checks/DbVersion.php:58
+#, php-format
+msgid "%1$s %2$s is newer than every version WP-Edits knows"
+msgstr "%1$s %2$s on uudempi kuin yksikään WP-Editsin tuntema versio"
+
+#. translators: %s: list of tables with sizes.
+#: modules/site_health/Checks/DbVersion.php:79
+#, php-format
+msgid "Largest tables: %s."
+msgstr "Suurimmat taulut: %s."
+
+#: modules/site_health/Checks/Disk.php:24
+msgid "Disk space"
+msgstr "Levytila"
+
+#: modules/site_health/Checks/Disk.php:30
+msgid "The uploads folder cannot be written to"
+msgstr "Uploads-kansioon ei voi kirjoittaa"
+
+#: modules/site_health/Checks/Disk.php:30
+msgid "New images and files cannot be uploaded."
+msgstr "Uusia kuvia ja tiedostoja ei voi ladata."
+
+#. translators: %s: percentage.
+#: modules/site_health/Checks/Disk.php:39
+#, php-format
+msgid "%s%% of the disk is free"
+msgstr "%s %% levystä on vapaana"
+
+#: modules/site_health/Checks/Disk.php:41
+msgid "When the disk fills up, the site, its database and its backups stop working."
+msgstr "Kun levy täyttyy, sivusto, sen tietokanta ja sen varmuuskopiot lakkaavat toimimasta."
+
+#: modules/site_health/Checks/Email.php:24
+msgid "Outgoing email"
+msgstr "Lähtevä sähköposti"
+
+#: modules/site_health/Checks/Email.php:33
+msgid "Email goes out through PHP's own mail function"
+msgstr "Sähköposti lähtee PHP:n oman mail-toiminnon kautta"
+
+#: modules/site_health/Checks/Email.php:33
+msgid "Email sent that way often lands in spam or is not delivered at all."
+msgstr "Näin lähetetty sähköposti päätyy usein roskapostiin tai jää kokonaan toimittamatta."
+
+#. translators: %s: plugin name.
+#: modules/site_health/Checks/Email.php:36
+#, php-format
+msgid "Email goes out through %s"
+msgstr "Sähköposti lähtee lisäosan %s kautta"
+
+#: modules/site_health/Checks/ExposureAdminUser.php:24
+msgid "User called admin"
+msgstr "Käyttäjä nimeltä admin"
+
+#: modules/site_health/Checks/ExposureAdminUser.php:33
+msgid "A user is called \"admin\""
+msgstr "Yhden käyttäjän nimi on \"admin\""
+
+#: modules/site_health/Checks/ExposureAdminUser.php:33
+msgid "It is the first user name password guessers try."
+msgstr "Se on ensimmäinen käyttäjätunnus, jota salasanojen arvaajat kokeilevat."
+
+#: modules/site_health/Checks/ExposureAdminUser.php:34
+msgid "No user is called \"admin\""
+msgstr "Yhdenkään käyttäjän nimi ei ole \"admin\""
+
+#: modules/site_health/Checks/ExposureDebugLog.php:24
+msgid "Public debug log"
+msgstr "Julkinen virheloki"
+
+#: modules/site_health/Checks/ExposureDebugLog.php:33
+msgid "Anyone can download wp-content/debug.log"
+msgstr "Kuka tahansa voi ladata tiedoston wp-content/debug.log"
+
+#: modules/site_health/Checks/ExposureDebugLog.php:33
+msgid "The log shows file paths, plugin errors and sometimes personal data."
+msgstr "Loki näyttää tiedostopolkuja, lisäosien virheitä ja joskus henkilötietoja."
+
+#: modules/site_health/Checks/ExposureDebugLog.php:34
+msgid "The debug log is not public"
+msgstr "Virheloki ei ole julkinen"
+
+#: modules/site_health/Checks/ExposureFileEditor.php:24
+msgid "Theme and plugin file editor"
+msgstr "Teemojen ja lisäosien tiedostoeditori"
+
+#: modules/site_health/Checks/ExposureFileEditor.php:33
+msgid "The theme and plugin file editor is on"
+msgstr "Teemojen ja lisäosien tiedostoeditori on käytössä"
+
+#: modules/site_health/Checks/ExposureFileEditor.php:33
+msgid "Anyone who gets into an administrator account can change the site's code from the browser."
+msgstr "Kuka tahansa, joka pääsee ylläpitäjätilille, voi muuttaa sivuston koodia selaimessa."
+
+#: modules/site_health/Checks/ExposureFileEditor.php:34
+msgid "The theme and plugin file editor is off"
+msgstr "Teemojen ja lisäosien tiedostoeditori on pois käytöstä"
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:25
+msgid "PHP in the uploads folder"
+msgstr "PHP uploads-kansiossa"
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:31
+msgid "PHP files in the uploads folder do not run"
+msgstr "PHP-tiedostot eivät toimi uploads-kansiossa"
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:33
+msgid "PHP files in the uploads folder can run"
+msgstr "PHP-tiedostot voivat toimia uploads-kansiossa"
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:33
+msgid "If an attacker gets a file uploaded, it could run as code."
+msgstr "Jos hyökkääjä saa ladattua tiedoston, se voisi toimia koodina."
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:36
+msgid "On nginx the rules live in the server configuration: verify on the server that PHP files in wp-content/uploads do not run."
+msgstr "Nginxissä säännöt ovat palvelimen asetuksissa: varmista palvelimella, että PHP-tiedostot eivät toimi kansiossa wp-content/uploads."
+
+#: modules/site_health/Checks/ExposurePhpInUploads.php:37
+msgid "Could not tell from the server rules: verify on the server that PHP files in wp-content/uploads do not run."
+msgstr "Palvelimen säännöistä ei voitu päätellä: varmista palvelimella, että PHP-tiedostot eivät toimi kansiossa wp-content/uploads."
+
+#: modules/site_health/Checks/ExposureUploadsListing.php:24
+msgid "Uploads folder listing"
+msgstr "Uploads-kansion listaus"
+
+#: modules/site_health/Checks/ExposureUploadsListing.php:33
+msgid "The server lists every file in the uploads folder"
+msgstr "Palvelin listaa kaikki uploads-kansion tiedostot"
+
+#: modules/site_health/Checks/ExposureUploadsListing.php:33
+msgid "Anyone can browse every uploaded file, including ones not linked anywhere."
+msgstr "Kuka tahansa voi selata kaikkia ladattuja tiedostoja, myös niitä, joihin ei linkitetä mistään."
+
+#: modules/site_health/Checks/ExposureUploadsListing.php:34
+msgid "The uploads folder is not listed"
+msgstr "Uploads-kansiota ei listata"
+
+#: modules/site_health/Checks/ExposureXmlrpc.php:29
+msgid "XML-RPC is turned off by WP-Edits Hardening"
+msgstr "WP-Editsin Koventaminen on poistanut XML-RPC:n käytöstä"
+
+#: modules/site_health/Checks/ExposureXmlrpc.php:40
+msgid "xmlrpc.php answers requests"
+msgstr "xmlrpc.php vastaa pyyntöihin"
+
+#: modules/site_health/Checks/ExposureXmlrpc.php:40
+msgid "Attackers use XML-RPC to guess passwords many at a time and to send pingback spam."
+msgstr "Hyökkääjät käyttävät XML-RPC:tä arvatakseen monta salasanaa kerralla ja lähettääkseen pingback-roskapostia."
+
+#: modules/site_health/Checks/ExposureXmlrpc.php:41
+msgid "xmlrpc.php does not answer"
+msgstr "xmlrpc.php ei vastaa"
+
+#: modules/site_health/Checks/HttpFeatures.php:27
+msgid "HTTP/2, compression and browser caching"
+msgstr "HTTP/2, pakkaus ja selainvälimuisti"
+
+#: modules/site_health/Checks/HttpFeatures.php:39
+msgid "HTTP/2"
+msgstr "HTTP/2"
+
+#: modules/site_health/Checks/HttpFeatures.php:42
+msgid "compression"
+msgstr "pakkaus"
+
+#: modules/site_health/Checks/HttpFeatures.php:45
+msgid "a long browser cache for CSS and JavaScript"
+msgstr "pitkä selainvälimuisti CSS:lle ja JavaScriptille"
+
+#. translators: %s: list of missing features.
+#: modules/site_health/Checks/HttpFeatures.php:49
+#, php-format
+msgid "Missing: %s"
+msgstr "Puuttuu: %s"
+
+#: modules/site_health/Checks/HttpFeatures.php:51
+msgid "The server uses HTTP/2 or newer, compression and browser caching"
+msgstr "Palvelin käyttää HTTP/2:ta tai uudempaa, pakkausta ja selainvälimuistia"
+
+#: modules/site_health/Checks/NetworkBase.php:32
+msgid "The site could not request its own pages (a firewall, a login or a Cloudflare challenge may be in the way), so this was not checked. WordPress's own loopback test in Tools > Site Health shows more."
+msgstr "Sivusto ei voinut pyytää omia sivujaan (tiellä voi olla palomuuri, kirjautuminen tai Cloudflaren haaste), joten tätä ei tarkistettu. WordPressin oma loopback-testi kohdassa Työkalut > Sivuston terveys kertoo lisää."
+
+#: modules/site_health/Checks/NetworkBase.php:36
+msgid "Not checked yet. These checks run once a day in the background, or after \"Check now\"."
+msgstr "Ei vielä tarkistettu. Nämä tarkistukset ajetaan taustalla kerran päivässä tai \"Tarkista nyt\" -painikkeen jälkeen."
+
+#: modules/site_health/Checks/PhpDisplayErrors.php:24
+msgid "PHP errors on pages"
+msgstr "PHP-virheet sivuilla"
+
+#: modules/site_health/Checks/PhpDisplayErrors.php:34
+msgid "PHP errors are not shown on pages"
+msgstr "PHP-virheitä ei näytetä sivuilla"
+
+#: modules/site_health/Checks/PhpDisplayErrors.php:37
+msgid "PHP errors are shown on pages, which is fine off production"
+msgstr "PHP-virheet näytetään sivuilla, mikä sopii tuotannon ulkopuolella"
+
+#: modules/site_health/Checks/PhpDisplayErrors.php:39
+msgid "PHP errors are shown to visitors"
+msgstr "PHP-virheet näytetään vierailijoille"
+
+#: modules/site_health/Checks/PhpDisplayErrors.php:39
+msgid "Error messages can show file paths and other details to anyone, and break pages."
+msgstr "Virheilmoitukset voivat näyttää tiedostopolkuja ja muita tietoja kenelle tahansa ja rikkoa sivuja."
+
+#: modules/site_health/Checks/PhpEol.php:24
+msgid "PHP version support"
+msgstr "PHP-version tuki"
+
+#. translators: %s: PHP version, e.g. 8.1.
+#: modules/site_health/Checks/PhpEol.php:39
+#, php-format
+msgid "PHP %s no longer gets security updates"
+msgstr "PHP %s ei enää saa tietoturvapäivityksiä"
+
+#. translators: %s: PHP version.
+#: modules/site_health/Checks/PhpEol.php:42
+#, php-format
+msgid "PHP %s is newer than every version WP-Edits knows, so it is supported"
+msgstr "PHP %s on uudempi kuin yksikään WP-Editsin tuntema versio, joten se on tuettu"
+
+#. translators: 1: PHP version, 2: date.
+#: modules/site_health/Checks/PhpEol.php:48
+#, php-format
+msgid "PHP %1$s stopped getting security updates on %2$s"
+msgstr "PHP %1$s lakkasi saamasta tietoturvapäivityksiä %2$s"
+
+#. translators: 1: PHP version, 2: date.
+#: modules/site_health/Checks/PhpEol.php:51
+#, php-format
+msgid "PHP %1$s gets security updates until %2$s"
+msgstr "PHP %1$s saa tietoturvapäivityksiä %2$s asti"
+
+#: modules/site_health/Checks/PhpExtensions.php:24
+msgid "Recommended PHP extensions"
+msgstr "Suositellut PHP-laajennukset"
+
+#: modules/site_health/Checks/PhpExtensions.php:33
+msgid "The recommended PHP extensions are installed"
+msgstr "Suositellut PHP-laajennukset on asennettu"
+
+#. translators: %s: extension names, e.g. "intl, zip".
+#: modules/site_health/Checks/PhpExtensions.php:36
+#, php-format
+msgid "PHP extensions missing: %s"
+msgstr "Puuttuvat PHP-laajennukset: %s"
+
+#: modules/site_health/Checks/PhpImage.php:24
+msgid "WebP and AVIF images"
+msgstr "WebP- ja AVIF-kuvat"
+
+#: modules/site_health/Checks/PhpImage.php:34
+msgid "The image library cannot make WebP images"
+msgstr "Kuvakirjasto ei pysty tekemään WebP-kuvia"
+
+#: modules/site_health/Checks/PhpImage.php:34
+msgid "WebP images are about a third smaller than JPEG at the same quality."
+msgstr "WebP-kuvat ovat noin kolmanneksen pienempiä kuin JPEG samalla laadulla."
+
+#: modules/site_health/Checks/PhpImage.php:37
+msgid "The image library makes WebP and AVIF images"
+msgstr "Kuvakirjasto tekee WebP- ja AVIF-kuvia"
+
+#: modules/site_health/Checks/PhpImage.php:38
+msgid "The image library makes WebP images (AVIF not available)"
+msgstr "Kuvakirjasto tekee WebP-kuvia (AVIF ei käytettävissä)"
+
+#: modules/site_health/Checks/PhpMemory.php:24
+msgid "PHP memory limit"
+msgstr "PHP:n muistiraja"
+
+#: modules/site_health/Checks/PhpMemory.php:33
+msgid "PHP has no memory limit"
+msgstr "PHP:llä ei ole muistirajaa"
+
+#. translators: %s: size, e.g. "128 MB".
+#: modules/site_health/Checks/PhpMemory.php:36
+#, php-format
+msgid "PHP memory limit is %s"
+msgstr "PHP:n muistiraja on %s"
+
+#: modules/site_health/Checks/PhpMemory.php:38
+msgid "Under 128 MB, larger pages, imports and image edits run out of memory."
+msgstr "Alle 128 Mt:n rajalla suuremmat sivut, tuonnit ja kuvien muokkaukset loppuvat kesken muistin puutteeseen."
+
+#: modules/site_health/Checks/PhpOpcache.php:24
+msgid "PHP OPcache"
+msgstr "PHP OPcache"
+
+#: modules/site_health/Checks/PhpOpcache.php:33
+msgid "PHP OPcache is on"
+msgstr "PHP OPcache on käytössä"
+
+#: modules/site_health/Checks/PhpOpcache.php:34
+msgid "PHP OPcache is off"
+msgstr "PHP OPcache on pois käytöstä"
+
+#: modules/site_health/Checks/PhpOpcache.php:34
+msgid "Without OPcache, PHP compiles WordPress again on every request, which makes every page slower."
+msgstr "Ilman OPcachea PHP kääntää WordPressin uudelleen jokaisella pyynnöllä, mikä hidastaa jokaista sivua."
+
+#: modules/site_health/Checks/PhpTime.php:24
+msgid "PHP time limit"
+msgstr "PHP:n aikaraja"
+
+#: modules/site_health/Checks/PhpTime.php:33
+msgid "PHP has no time limit"
+msgstr "PHP:llä ei ole aikarajaa"
+
+#. translators: %d: seconds.
+#: modules/site_health/Checks/PhpTime.php:36
+#, php-format
+msgid "PHP time limit is %d second"
+msgid_plural "PHP time limit is %d seconds"
+msgstr[0] "PHP:n aikaraja on %d sekunti"
+msgstr[1] "PHP:n aikaraja on %d sekuntia"
+
+#: modules/site_health/Checks/PhpUpload.php:24
+msgid "Largest upload"
+msgstr "Suurin lataus"
+
+#. translators: %s: size, e.g. "32 MB".
+#: modules/site_health/Checks/PhpUpload.php:36
+#, php-format
+msgid "The largest file that can be uploaded is %s"
+msgstr "Suurin ladattava tiedosto on %s"
+
+#: modules/site_health/Checks/Ttfb.php:25
+msgid "Server response time"
+msgstr "Palvelimen vasteaika"
+
+#: modules/site_health/Checks/Ttfb.php:31
+msgid "The home page did not answer normally, so its speed was not measured."
+msgstr "Etusivu ei vastannut normaalisti, joten sen nopeutta ei mitattu."
+
+#. translators: %d: milliseconds.
+#: modules/site_health/Checks/Ttfb.php:34
+#, php-format
+msgid "The home page takes %d ms to answer without its cache"
+msgstr "Etusivu vastaa %d ms:ssa ilman välimuistia"
+
+#. translators: %d: milliseconds.
+#: modules/site_health/Checks/Ttfb.php:37
+#, php-format
+msgid "Median of three requests. As visitors usually get it, with any page cache: %d ms."
+msgstr "Kolmen pyynnön mediaani. Niin kuin vierailijat sen yleensä saavat, mahdollisen sivuvälimuistin kanssa: %d ms."
+
+#: modules/site_health/module.php:11
+msgid "Site health"
+msgstr "Sivuston terveys"
+
+#: modules/site_health/module.php:12
+msgid "Checks the hosting once a day: PHP version and limits, the database, speed, the HTTPS certificate, scheduled tasks, disk space, email and files that should not be public. The results appear in Tools > Site Health and in the Tuonetti dashboard box for those who manage WP-Edits, with advice written for the detected host. Clients see one calm line. It only reports and changes nothing."
+msgstr "Tarkistaa palvelinympäristön kerran päivässä: PHP-version ja -rajat, tietokannan, nopeuden, HTTPS-varmenteen, ajastetut tehtävät, levytilan, sähköpostin ja tiedostot, joiden ei pitäisi olla julkisia. Tulokset näkyvät kohdassa Työkalut > Sivuston terveys ja ohjausnäkymän Tuonetti-laatikossa niille, jotka hallinnoivat WP-Editsiä, ja neuvot kirjoitetaan tunnistetulle palveluntarjoajalle. Asiakkaat näkevät yhden rauhallisen rivin. Moduuli vain raportoi eikä muuta mitään."
+
+#: modules/site_health/module.php:21
+msgid "Not set yet"
+msgstr "Ei vielä asetettu"
+
+#: modules/site_health/module.php:22
+msgid "Yes, Tuonetti hosts this site"
+msgstr "Kyllä, Tuonetti ylläpitää tämän sivuston palvelinta"
+
+#: modules/site_health/module.php:23
+msgid "No, another host runs it"
+msgstr "Ei, palvelin on toisen palveluntarjoajan"
+
+#: modules/site_health/module.php:25
+msgid "Hosted by Tuonetti"
+msgstr "Tuonetin ylläpitämä palvelin"
+
+#: modules/site_health/module.php:26
+msgid "Yes: advice is written for Tuonetti. No: when the host holds the site back, the site's administrators see the offer to move it to Tuonetti's hosting. Until this is set, nobody sees the offer."
+msgstr "Kyllä: neuvot kirjoitetaan Tuonetille. Ei: kun palvelinympäristö jarruttaa sivustoa, sivuston ylläpitäjät näkevät tarjouksen siirtää se Tuonetin palvelimelle. Ennen kuin tämä on asetettu, kukaan ei näe tarjousta."
+
+#: modules/site_health/Presenter.php:62
+msgid "Tuonetti monitors this site's hosting."
+msgstr "Tuonetti valvoo tämän sivuston palvelinympäristöä."
+
+#. translators: %s: email link.
+#: modules/site_health/Presenter.php:67
+#, php-format
+msgid "This site's hosting is holding it back. Tuonetti's hosting can fix that: %s"
+msgstr "Tämän sivuston palvelinympäristö jarruttaa sitä. Tuonetin palvelimilla asia korjaantuu: %s"
+
+#: modules/site_health/Presenter.php:79
+msgid "Sorry, you are not allowed to do that."
+msgstr "Valitettavasti sinulla ei ole oikeutta tehdä sitä."
+
+#: modules/site_health/Presenter.php:98
+msgid "Only those who manage WP-Edits can change \"Hosted by Tuonetti\"."
+msgstr "Vain WP-Editsiä hallinnoivat voivat muuttaa asetusta \"Tuonetin ylläpitämä palvelin\"."
+
+#: modules/site_health/Presenter.php:112
+msgid "Not checked yet."
+msgstr "Ei vielä tarkistettu."
+
+#. translators: 1: time ago, e.g. "3 hours", 2: number of critical items, 3: number of items to improve.
+#: modules/site_health/Presenter.php:126
+#, php-format
+msgid "Last checked %1$s ago: %2$d critical, %3$d to improve."
+msgstr "Tarkistettu viimeksi %1$s sitten: %2$d kriittistä, %3$d parannettavaa."
+
+#: modules/site_health/Presenter.php:143
+msgid "Hosting: not checked yet"
+msgstr "Palvelinympäristö: ei vielä tarkistettu"
+
+#: modules/site_health/Presenter.php:147
+msgid "Hosting: good"
+msgstr "Palvelinympäristö: hyvä"
+
+#: modules/site_health/Presenter.php:147
+msgid "Hosting: needs attention"
+msgstr "Palvelinympäristö: vaatii huomiota"
+
+#: modules/site_health/Presenter.php:158
+msgid "Check started. The results appear here within a few minutes."
+msgstr "Tarkistus aloitettu. Tulokset näkyvät tässä muutaman minuutin kuluessa."
+
+#: modules/site_health/Presenter.php:160
+msgid "Details in Tools > Site Health"
+msgstr "Lisätiedot kohdassa Työkalut > Sivuston terveys"
+
+#: modules/site_health/Presenter.php:161
+#: src/Admin/ImportExport.php:153
+msgid "Check now"
+msgstr "Tarkista nyt"
+
+#: modules/site_health/Presenter.php:207
+#: src/Admin/Page.php:165
+msgid "Security"
+msgstr "Tietoturva"
+
+#: modules/site_health/Presenter.php:207
+msgid "Hosting"
+msgstr "Palvelinympäristö"
+
+#: modules/speculative_loading/module.php:11
+msgid "Speculative loading"
+msgstr "Ennakoiva lataus"
+
+#: modules/speculative_loading/module.php:12
+msgid "Lets browsers load the page a visitor is about to open, so it appears at once. WordPress does this for logged-out visitors; this sets how eagerly, or turns it off."
+msgstr "Antaa selainten ladata sivun, jonka vierailija on avaamassa, joten se näkyy heti. WordPress tekee tämän uloskirjautuneille vierailijoille; tämä asettaa, kuinka innokkaasti, tai poistaa sen käytöstä."
+
+#: modules/speculative_loading/module.php:21
+msgid "WordPress default"
+msgstr "WordPressin oletus"
+
+#: modules/speculative_loading/module.php:23
+msgid "Prerender when a visitor points at a link"
+msgstr "Esirenderöi, kun vierailija osoittaa linkkiä"
+
+#: modules/speculative_loading/module.php:26
+msgid "Prerendering makes pages appear instantly but uses more server time. Logged-in users never get it."
+msgstr "Esirenderöinti saa sivut näkymään heti mutta kuluttaa enemmän palvelinaikaa. Kirjautuneet käyttäjät eivät koskaan saa sitä."
+
+#: modules/speculative_loading/module.php:32
+msgid "Paths never loaded in advance"
+msgstr "Polut, joita ei koskaan ladata etukäteen"
+
+#: modules/speculative_loading/module.php:33
+msgid "One per line, starting with /. A * matches anything, like /cart/* or /shop/checkout/*. Pages that change something when opened belong here."
+msgstr "Yksi riviä kohden, alkaen merkillä /. Merkki * vastaa mitä tahansa, esimerkiksi /cart/* tai /shop/checkout/*. Tänne kuuluvat sivut, jotka muuttavat jotain avattaessa."
+
+#: modules/svg_uploads/module.php:11
+msgid "SVG uploads"
+msgstr "SVG-lataukset"
+
+#: modules/svg_uploads/module.php:12
+msgid "Lets the chosen roles upload SVG files. Every file is cleaned when it is uploaded: scripts, event handlers and references to other sites are removed, and a file that cannot be read as SVG is refused, as is compressed .svgz. SVGs show with their real size in the media library."
+msgstr "Antaa valittujen roolien ladata SVG-tiedostoja. Jokainen tiedosto puhdistetaan ladattaessa: skriptit, tapahtumankäsittelijät ja viittaukset muille sivustoille poistetaan, ja tiedosto, jota ei voi lukea SVG:nä, torjutaan, samoin pakattu .svgz. SVG:t näkyvät mediakirjastossa oikeassa koossaan."
+
+#: modules/svg_uploads/module.php:19
+msgid "Who may upload SVG files"
+msgstr "Kuka saa ladata SVG-tiedostoja"
+
+#: modules/svg_uploads/module.php:20
+msgid "They also need permission to upload files."
+msgstr "He tarvitsevat myös oikeuden ladata tiedostoja."
+
+#. translators: %s: plugin names.
+#: modules/svg_uploads/module.php:26
+#, php-format
+msgid "%s also handles SVG uploads. Keep one of them: with both, the stricter rule decides who may upload."
+msgstr "%s käsittelee myös SVG-latauksia. Pidä vain toinen: molempien kanssa tiukempi sääntö ratkaisee, kuka saa ladata."
+
+#: modules/svg_uploads/Svg.php:95
+#: modules/svg_uploads/Svg.php:112
+msgid "Compressed SVG (.svgz) files are not accepted. Upload a plain .svg file."
+msgstr "Pakattuja SVG-tiedostoja (.svgz) ei hyväksytä. Lataa tavallinen .svg-tiedosto."
+
+#: modules/svg_uploads/Svg.php:104
+msgid "You are not allowed to upload SVG files."
+msgstr "Sinulla ei ole oikeutta ladata SVG-tiedostoja."
+
+#: modules/svg_uploads/Svg.php:108
+msgid "This SVG file could not be read, so it was not uploaded."
+msgstr "Tätä SVG-tiedostoa ei voitu lukea, joten sitä ei ladattu."
+
+#: modules/svg_uploads/Svg.php:116
+msgid "This SVG file could not be cleaned safely, so it was not uploaded."
+msgstr "Tätä SVG-tiedostoa ei voitu puhdistaa turvallisesti, joten sitä ei ladattu."
+
+#: modules/svg_uploads/Svg.php:119
+msgid "This SVG file could not be saved."
+msgstr "Tätä SVG-tiedostoa ei voitu tallentaa."
+
+#: modules/users_extras/LastLogin.php:57
+msgid "Last login"
+msgstr "Viimeisin kirjautuminen"
+
+#: modules/users_extras/LastLogin.php:58
+msgid "Registered"
+msgstr "Rekisteröitynyt"
+
+#: modules/users_extras/LastLogin.php:87
+msgid "Never"
+msgstr "Ei koskaan"
+
+#. translators: %s: number of users.
+#: modules/users_extras/LastLogin.php:175
+#, php-format
+msgid "Never signed in %s"
+msgstr "Ei koskaan kirjautunut %s"
+
+#. translators: %s: number of users.
+#: modules/users_extras/LastLogin.php:183
+#, php-format
+msgid "Not for 180 days %s"
+msgstr "Ei 180 päivään %s"
+
+#: modules/users_extras/module.php:11
+msgid "Users list extras"
+msgstr "Käyttäjälistan lisät"
+
+#: modules/users_extras/module.php:12
+msgid "Adds \"Last login\" and \"Registered\" columns to the Users list, both sortable, and views for users who have never signed in or not for 180 days, so old accounts are easy to find and remove. Only the date of the last login is kept, written at most once a day; logins before the module was turned on are not known."
+msgstr "Lisää Käyttäjät-listaan sarakkeet \"Viimeisin kirjautuminen\" ja \"Rekisteröitynyt\", molemmat lajiteltavia, sekä näkymät käyttäjille, jotka eivät ole koskaan kirjautuneet tai eivät ole kirjautuneet 180 päivään, joten vanhat tilit on helppo löytää ja poistaa. Vain viimeisimmän kirjautumisen päivämäärä tallennetaan, enintään kerran päivässä; ennen moduulin käyttöönottoa tehtyjä kirjautumisia ei tunneta."
+
+#: modules/user_privacy/module.php:11
+msgid "User privacy"
+msgstr "Käyttäjien yksityisyys"
+
+#: modules/user_privacy/module.php:12
+msgid "Keeps visitors from finding out the names people log in with: author lookups, author archives, the users REST route, the users sitemap and author details in embeds. Accounts whose public address name is their login name are listed below with a one-click fix."
+msgstr "Estää vierailijoita selvittämästä nimiä, joilla ihmiset kirjautuvat: kirjoittajahaut, kirjoittaja-arkistot, käyttäjien REST-reitti, käyttäjien sivustokartta ja kirjoittajatiedot upotuksissa. Tilit, joiden julkisen osoitteen nimi on niiden käyttäjätunnus, listataan alla, ja ne voi korjata yhdellä napsautuksella."
+
+#: modules/user_privacy/module.php:21
+msgid "Block ?author= lookups only"
+msgstr "Estä vain ?author=-haut"
+
+#: modules/user_privacy/module.php:22
+msgid "Block lookups and author archives"
+msgstr "Estä haut ja kirjoittaja-arkistot"
+
+#: modules/user_privacy/module.php:24
+msgid "Author pages for visitors"
+msgstr "Kirjoittajasivut vierailijoille"
+
+#: modules/user_privacy/module.php:25
+msgid "Both answer \"not found\". Keep author archives only if the site uses them, for example on a blog with several writers."
+msgstr "Molemmat vastaavat \"ei löytynyt\". Pidä kirjoittaja-arkistot vain, jos sivusto käyttää niitä, esimerkiksi blogissa, jolla on useita kirjoittajia."
+
+#: modules/user_privacy/module.php:30
+msgid "Hide the users REST route from visitors"
+msgstr "Piilota käyttäjien REST-reitti vierailijoilta"
+
+#: modules/user_privacy/module.php:31
+msgid "People who can edit posts still get it, so the editor's author picker keeps working."
+msgstr "Artikkeleita muokkaamaan pystyvät saavat sen edelleen, joten editorin kirjoittajavalinta toimii."
+
+#: modules/user_privacy/module.php:36
+msgid "Remove the users sitemap"
+msgstr "Poista käyttäjien sivustokartta"
+
+#: modules/user_privacy/module.php:41
+msgid "Remove author details from embeds"
+msgstr "Poista kirjoittajatiedot upotuksista"
+
+#: modules/user_privacy/module.php:42
+msgid "When another site embeds a post, it no longer gets the author's name and address."
+msgstr "Kun toinen sivusto upottaa artikkelin, se ei enää saa kirjoittajan nimeä ja osoitetta."
+
+#: modules/user_privacy/Nicenames.php:55
+msgid "No account uses its login name in its public address."
+msgstr "Yksikään tili ei käytä käyttäjätunnustaan julkisessa osoitteessaan."
+
+#. translators: %s: login name.
+#: modules/user_privacy/Nicenames.php:61
+#, php-format
+msgid "%s: the public address shows the login name."
+msgstr "%s: julkinen osoite näyttää käyttäjätunnuksen."
+
+#: modules/user_privacy/Nicenames.php:72
+msgid "Fix"
+msgstr "Korjaa"
+
+#: modules/user_privacy/Nicenames.php:85
+msgid "You are not allowed to change this account."
+msgstr "Sinulla ei ole oikeutta muuttaa tätä tiliä."
+
+#: modules/user_privacy/Nicenames.php:89
+msgid "No such account."
+msgstr "Tiliä ei ole."
+
+#. translators: %s: login name.
+#: modules/user_privacy/Nicenames.php:108
+#, php-format
+msgid "The public address of %s no longer shows the login name."
+msgstr "Käyttäjän %s julkinen osoite ei enää näytä käyttäjätunnusta."
+
+#: modules/version_strings/module.php:11
+msgid "Version strings"
+msgstr "Versiomerkinnät"
+
+#: modules/version_strings/module.php:12
+msgid "Replaces the version number at the end of this site's CSS and JavaScript addresses with a short code. Browsers still fetch new files after an update, but nobody can read which WordPress or plugin versions run here."
+msgstr "Korvaa tämän sivuston CSS- ja JavaScript-osoitteiden lopussa olevan versionumeron lyhyellä koodilla. Selaimet hakevat päivityksen jälkeen yhä uudet tiedostot, mutta kukaan ei voi lukea, mitä WordPress- tai lisäosaversioita täällä on käytössä."
+
+#: modules/wp7_controls/Controls.php:51
+msgid "The Connectors screen is managed by Tuonetti on this site."
+msgstr "Connectors-näkymää hallinnoi tällä sivustolla Tuonetti."
+
+#: modules/wp7_controls/Controls.php:52
+msgid "Not allowed"
+msgstr "Ei sallittu"
+
+#: modules/wp7_controls/module.php:11
+msgid "WordPress 7 controls"
+msgstr "WordPress 7 -asetukset"
+
+#: modules/wp7_controls/module.php:12
+msgid "Turns off the AI features WordPress 7 brings, unless WP_AI_SUPPORT in wp-config.php says otherwise, and hides Settings > Connectors (where AI and other service keys are entered) from everyone but the Tuonetti allow-list when Client mode is on."
+msgstr "Poistaa käytöstä WordPress 7:n tuomat tekoälyominaisuudet, ellei wp-config.php:n WP_AI_SUPPORT määrää toisin, ja piilottaa näkymän Asetukset > Connectors (johon tekoäly- ja muiden palveluiden avaimet syötetään) kaikilta paitsi Tuonetin sallittujen listalta, kun asiakastila on käytössä."
+
+#: modules/wp7_controls/module.php:19
+msgid "AI features off"
+msgstr "Tekoälyominaisuudet pois"
+
+#: modules/wp7_controls/module.php:20
+msgid "WP_AI_SUPPORT in wp-config.php always wins over this box."
+msgstr "wp-config.php:n WP_AI_SUPPORT voittaa aina tämän valinnan."
+
+#: modules/wp7_controls/module.php:25
+msgid "Connectors screen for the Tuonetti allow-list only"
+msgstr "Connectors-näkymä vain Tuonetin sallittujen listalle"
+
+#: modules/wp7_controls/module.php:26
+msgid "Takes effect with Client mode on; without it, administrators keep the screen."
+msgstr "Tulee voimaan, kun asiakastila on käytössä; ilman sitä ylläpitäjät säilyttävät näkymän."
+
+#. translators: %s: WordPress version.
+#: src/Admin/Fields.php:47
+#, php-format
+msgid "Needs WordPress %s or newer."
+msgstr "Vaatii WordPressin %s tai uudemman."
+
+#: src/Admin/Fields.php:50
+msgid "Switched off in wp-config.php (WPE_TUO_DISABLE_MODULES)."
+msgstr "Poistettu käytöstä wp-config.php-tiedostossa (WPE_TUO_DISABLE_MODULES)."
+
+#. translators: %s: plugin names.
+#: src/Admin/Fields.php:59
+#, php-format
+msgid "Also active: %s. Check that they do not both do the same thing."
+msgstr "Myös käytössä: %s. Tarkista, etteivät ne molemmat tee samaa asiaa."
+
+#: src/Admin/Fields.php:82
+msgid "I understand, turn it on."
+msgstr "Ymmärrän, ota käyttöön."
+
+#: src/Admin/Fields.php:212
+msgid "(not set)"
+msgstr "(ei asetettu)"
+
+#: src/Admin/Fields.php:212
+msgid "(set; leave empty to keep)"
+msgstr "(asetettu; jätä tyhjäksi säilyttääksesi)"
+
+#: src/Admin/Fields.php:215
+msgid "Clear"
+msgstr "Tyhjennä"
+
+#: src/Admin/ImportExport.php:27
+msgid "Export"
+msgstr "Vienti"
+
+#: src/Admin/ImportExport.php:28
+msgid "Download this site's WP-Edits settings as a file. Secrets such as access keys and webhook addresses are never included."
+msgstr "Lataa tämän sivuston WP-Edits-asetukset tiedostona. Salaisuudet, kuten pääsyavaimet ja webhook-osoitteet, eivät ole koskaan mukana."
+
+#: src/Admin/ImportExport.php:31
+msgid "Download export"
+msgstr "Lataa vientitiedosto"
+
+#: src/Admin/ImportExport.php:34
+#: src/Admin/ImportExport.php:40
+msgid "Import"
+msgstr "Tuonti"
+
+#: src/Admin/ImportExport.php:35
+msgid "Apply an export file from another site. Modules not in the file are turned off. Secrets on this site stay as they are. Nothing changes if any part of the file is wrong."
+msgstr "Ota käyttöön toisen sivuston vientitiedosto. Moduulit, joita tiedostossa ei ole, poistetaan käytöstä. Tämän sivuston salaisuudet pysyvät ennallaan. Mitään ei muuteta, jos jokin tiedoston osa on virheellinen."
+
+#: src/Admin/ImportExport.php:39
+msgid "Also turn on modules that need a confirmation."
+msgstr "Ota käyttöön myös vahvistusta vaativat moduulit."
+
+#: src/Admin/ImportExport.php:75
+msgid "No file was uploaded."
+msgstr "Tiedostoa ei ladattu."
+
+#: src/Admin/ImportExport.php:92
+msgid "Settings imported."
+msgstr "Asetukset tuotu."
+
+#: src/Admin/ImportExport.php:110
+msgid "Host details checked."
+msgstr "Palvelimen tiedot tarkistettu."
+
+#: src/Admin/ImportExport.php:129
+msgid "not known"
+msgstr "ei tiedossa"
+
+#: src/Admin/ImportExport.php:130
+msgid "yes"
+msgstr "kyllä"
+
+#: src/Admin/ImportExport.php:130
+msgid "no"
+msgstr "ei"
+
+#: src/Admin/ImportExport.php:132
+msgid "CDN or proxy in front"
+msgstr "CDN tai välityspalvelin edessä"
+
+#: src/Admin/ImportExport.php:132
+#: src/Admin/ImportExport.php:137
+msgid "none found"
+msgstr "ei löytynyt"
+
+#: src/Admin/ImportExport.php:133
+msgid "Local reverse proxy"
+msgstr "Paikallinen käänteinen välityspalvelin"
+
+#: src/Admin/ImportExport.php:134
+msgid "Web server"
+msgstr "Verkkopalvelin"
+
+#: src/Admin/ImportExport.php:135
+msgid "PHP mode"
+msgstr "PHP-tila"
+
+#: src/Admin/ImportExport.php:136
+msgid "Hosting panel"
+msgstr "Hallintapaneeli"
+
+#: src/Admin/ImportExport.php:137
+msgid "Managed host"
+msgstr "Hallinnoitu palvelu"
+
+#: src/Admin/ImportExport.php:138
+msgid "Request to itself"
+msgstr "Pyyntö itselle"
+
+#: src/Admin/ImportExport.php:139
+msgid "Headers already sent"
+msgstr "Jo lähetetyt otsakkeet"
+
+#: src/Admin/ImportExport.php:140
+msgid "Page cache"
+msgstr "Sivuvälimuisti"
+
+#: src/Admin/ImportExport.php:141
+msgid "Persistent object cache"
+msgstr "Pysyvä objektivälimuisti"
+
+#: src/Admin/ImportExport.php:142
+msgid "OPcache"
+msgstr "OPcache"
+
+#: src/Admin/ImportExport.php:143
+msgid "HTTPS"
+msgstr "HTTPS"
+
+#: src/Admin/ImportExport.php:144
+msgid "Last checked"
+msgstr "Viimeksi tarkistettu"
+
+#: src/Admin/ImportExport.php:144
+msgid "never"
+msgstr "ei koskaan"
+
+#: src/Admin/ImportExport.php:146
+msgid "Host"
+msgstr "Palvelin"
+
+#: src/Admin/Menu.php:81
+msgid "Support"
+msgstr "Tuki"
+
+#: src/Admin/Menu.php:82
+msgid "Changelog"
+msgstr "Muutosloki"
+
+#: src/Admin/Notices.php:90
+msgid "Dismiss"
+msgstr "Sulje"
+
+#: src/Admin/Page.php:67
+msgid "Unknown settings group."
+msgstr "Tuntematon asetusryhmä."
+
+#: src/Admin/Page.php:104
+msgid "Settings saved."
+msgstr "Asetukset tallennettu."
+
+#: src/Admin/Page.php:164
+msgid "Speed"
+msgstr "Nopeus"
+
+#: src/Admin/Page.php:166
+msgid "Content"
+msgstr "Sisältö"
+
+#: src/Admin/Page.php:167
+msgid "Admin"
+msgstr "Hallinta"
+
+#: src/Admin/Page.php:168
+msgid "Agency"
+msgstr "Toimisto"
+
+#: src/Admin/Page.php:211
+msgid "No modules in this group yet."
+msgstr "Tässä ryhmässä ei ole vielä moduuleja."
+
+#: src/Admin/Page.php:222
+msgid "Save changes"
+msgstr "Tallenna muutokset"
+
+#. translators: 1: setting key, 2: module id.
+#: src/Settings.php:65
+#, php-format
+msgid "%1$s is not a setting of %2$s."
+msgstr "%1$s ei ole moduulin %2$s asetus."
+
+#. translators: %s: module id.
+#: src/Settings.php:227
+#, php-format
+msgid "The import holds a secret for %s. Exports never do; secrets are set on each site."
+msgstr "Tuonnissa on salaisuus moduulille %s. Vientitiedostoissa niitä ei koskaan ole; salaisuudet asetetaan jokaisella sivustolla erikseen."
+
+#. translators: 1: module id, 2: WordPress version.
+#: src/Settings.php:288
+#, php-format
+msgid "%1$s needs WordPress %2$s or newer."
+msgstr "%1$s vaatii WordPressin %2$s tai uudemman."
+
+#. translators: %s: module id.
+#: src/Settings.php:295
+#, php-format
+msgid "Turning on %s needs a confirmation."
+msgstr "Moduulin %s käyttöönotto vaatii vahvistuksen."
+
+#: src/Settings.php:318
+msgid "The module could not prepare its settings."
+msgstr "Moduuli ei voinut valmistella asetuksiaan."
+
+#. translators: %s: module id.
+#: src/Settings.php:414
+#, php-format
+msgid "There is no module called %s."
+msgstr "Moduulia nimeltä %s ei ole."
+
+#: src/Settings.php:422
+msgid "The import file is larger than 256 KB."
+msgstr "Tuontitiedosto on suurempi kuin 256 kt."
+
+#: src/Settings.php:426
+msgid "This is not a WP-Edits export file."
+msgstr "Tämä ei ole WP-Editsin vientitiedosto."
+
+#: src/Types.php:53
+msgid "an address is empty."
+msgstr "jokin osoite on tyhjä."
+
+#: src/Types.php:63
+msgid "unknown setting type."
+msgstr "tuntematon asetustyyppi."
+
+#: src/Types.php:81
+msgid "must be on or off."
+msgstr "arvon täytyy olla käytössä tai pois."
+
+#: src/Types.php:94
+msgid "must be a whole number."
+msgstr "arvon täytyy olla kokonaisluku."
+
+#. translators: 1: smallest allowed number, 2: largest allowed number.
+#: src/Types.php:100
+#, php-format
+msgid "must be between %1$d and %2$d."
+msgstr "arvon täytyy olla välillä %1$d–%2$d."
+
+#: src/Types.php:113
+msgid "is not one of the choices."
+msgstr "arvo ei ole mikään vaihtoehdoista."
+
+#: src/Types.php:125
+msgid "must be plain text."
+msgstr "arvon täytyy olla pelkkää tekstiä."
+
+#. translators: %d: most characters allowed.
+#: src/Types.php:130
+#, php-format
+msgid "may be at most %d characters long."
+msgstr "arvo saa olla enintään %d merkkiä pitkä."
+
+#: src/Types.php:133
+msgid "is not in the expected format."
+msgstr "arvo ei ole odotetussa muodossa."
+
+#: src/Types.php:145
+msgid "must be text."
+msgstr "arvon täytyy olla tekstiä."
+
+#. translators: %d: most bytes allowed.
+#: src/Types.php:150
+#, php-format
+msgid "may be at most %d bytes long."
+msgstr "arvo saa olla enintään %d tavua pitkä."
+
+#: src/Types.php:168
+msgid "must be a web address."
+msgstr "arvon täytyy olla verkko-osoite."
+
+#: src/Types.php:172
+msgid "must be an https:// address without a user name or password."
+msgstr "arvon täytyy olla https://-osoite ilman käyttäjätunnusta tai salasanaa."
+
+#: src/Types.php:172
+msgid "must be an http:// or https:// address without a user name or password."
+msgstr "arvon täytyy olla http://- tai https://-osoite ilman käyttäjätunnusta tai salasanaa."
+
+#: src/Types.php:187
+msgid "must be an email address."
+msgstr "arvon täytyy olla sähköpostiosoite."
+
+#. translators: %d: most characters allowed.
+#: src/Types.php:200
+#, php-format
+msgid "each item must be text of 1 to %d characters."
+msgstr "jokaisen kohdan täytyy olla 1–%d merkin teksti."
+
+#. translators: %s: the refused item.
+#: src/Types.php:204
+#, php-format
+msgid "\"%s\" is not in the expected form."
+msgstr "\"%s\" ei ole odotetussa muodossa."
+
+#. translators: %s: the refused item.
+#: src/Types.php:208
+#, php-format
+msgid "\"%s\" is not one of the choices."
+msgstr "\"%s\" ei ole mikään vaihtoehdoista."
+
+#: src/Types.php:220
+msgid "names a role that does not exist."
+msgstr "nimeää roolin, jota ei ole."
+
+#: src/Types.php:235
+msgid "names a user that does not exist."
+msgstr "nimeää käyttäjän, jota ei ole."
+
+#: src/Types.php:249
+msgid "must be a list of post types and numbers."
+msgstr "arvon täytyy olla lista sisältötyyppejä ja lukuja."
+
+#: src/Types.php:254
+msgid "names a post type in the wrong form."
+msgstr "nimeää sisältötyypin väärässä muodossa."
+
+#: src/Types.php:275
+msgid "must be a list."
+msgstr "arvon täytyy olla lista."
+
+#. translators: %d: most items allowed.
+#: src/Types.php:279
+#, php-format
+msgid "may hold at most %d items."
+msgstr "saa sisältää enintään %d kohtaa."
+
+#: src/Types.php:304
+msgid "Value"
+msgstr "Arvo"
+
+#. translators: 1: setting name, 2: why the value was refused.
+#: src/Types.php:306
+#, php-format
+msgid "%1$s %2$s"
+msgstr "%1$s: %2$s"
+
+#: src/Upgrade.php:86
+msgid "There is no 1.x backup on this site."
+msgstr "Tällä sivustolla ei ole 1.x-varmuuskopiota."
+
+#: wp-edits-by-tuonetti.php:42
+msgid "WP-Edits by Tuonetti needs PHP 8.2 and WordPress 6.6 or newer, and is not running."
+msgstr "WP-Edits by Tuonetti vaatii PHP 8.2:n ja WordPress 6.6:n tai uudemmat, eikä se ole käynnissä."

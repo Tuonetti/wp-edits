@@ -1,0 +1,77 @@
+/* WP-Edits settings screen. Loaded on this screen only. */
+.wpe-tuo {
+	--wpe-tuo-blue: #365cf6;
+	--wpe-tuo-ink: #181818;
+}
+.wpe-tuo-title {
+	display: flex;
+	align-items: center;
+	margin-bottom: 12px;
+}
+.wpe-tuo-logo svg {
+	display: block;
+	width: 180px;
+	height: auto;
+}
+.wpe-tuo-tabs .nav-tab-active,
+.wpe-tuo-tabs .nav-tab-active:hover {
+	border-bottom-color: #f0f0f1;
+	color: var(--wpe-tuo-ink);
+	box-shadow: inset 0 3px 0 var(--wpe-tuo-blue);
+}
+.wpe-tuo-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+	gap: 16px;
+	margin-top: 16px;
+}
+.wpe-tuo-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-left: 4px solid #dcdcde;
+	border-radius: 4px;
+	padding: 12px 16px;
+}
+.wpe-tuo-card.is-on {
+	border-left-color: var(--wpe-tuo-blue);
+}
+.wpe-tuo-card.is-unavailable {
+	opacity: 0.7;
+}
+.wpe-tuo-card__title {
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--wpe-tuo-ink);
+}
+.wpe-tuo-card__desc {
+	color: #50575e;
+}
+.wpe-tuo-card__note,
+.wpe-tuo-card__overlap {
+	color: #996800;
+}
+.wpe-tuo-card__risk {
+	color: #b32d2e;
+}
+.wpe-tuo-card:not(.is-on) .wpe-tuo-card__fields {
+	opacity: 0.6;
+}
+.wpe-tuo-field {
+	margin: 10px 0;
+}
+.wpe-tuo-field__label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+.wpe-tuo-choice {
+	display: inline-block;
+	margin-right: 12px;
+}
+.wpe-tuo-env {
+	max-width: 760px;
+	margin-bottom: 12px;
+}
+.wpe-tuo-env th {
+	width: 240px;
+}

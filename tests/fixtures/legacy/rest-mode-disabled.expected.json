@@ -1,0 +1,10 @@
+{
+	"modules": {
+		"heartbeat_autosave": true,
+		"admin_branding": true,
+		"site_health": true
+	},
+	"settings": {
+		"heartbeat_autosave": { "heartbeat_dashboard": "normal", "heartbeat_editor": "normal", "heartbeat_front": "normal", "interval": 60, "autosave": 0, "revisions": -1, "revisions_by_type": [] }
+	}
+}

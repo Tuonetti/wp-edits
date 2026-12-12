@@ -1,0 +1,71 @@
+/* Branded login page: colour logo on a white card, Tuonetti blue accents. No outside requests. */
+body.login {
+	background: #f3f5fe;
+	color: #181818;
+}
+
+.login h1 a {
+	background-image: url(brand/horizontal.svg);
+	background-size: contain;
+	background-position: center;
+	background-repeat: no-repeat;
+	width: 100%;
+	max-width: 260px;
+	height: 56px;
+	margin-bottom: 24px;
+}
+
+.login form {
+	border: 0;
+	border-top: 4px solid #365cf6;
+	border-radius: 8px;
+	box-shadow: 0 8px 24px rgba(24, 24, 24, 0.08);
+}
+
+.login input[type="text"]:focus,
+.login input[type="password"]:focus,
+.login input[type="email"]:focus,
+.login input[type="checkbox"]:focus {
+	border-color: #365cf6;
+	box-shadow: 0 0 0 1px #365cf6;
+}
+
+.wp-core-ui .button-primary {
+	background: #365cf6;
+	border-color: #365cf6;
+}
+
+.wp-core-ui .button-primary:hover,
+.wp-core-ui .button-primary:focus {
+	background: #1d3bb3;
+	border-color: #1d3bb3;
+}
+
+.wp-core-ui .button-primary:focus {
+	box-shadow: 0 0 0 1px #fff, 0 0 0 3px #365cf6;
+}
+
+.login .button.wp-hide-pw .dashicons,
+.login #nav a:hover,
+.login #backtoblog a:hover,
+.login .privacy-policy-link:hover {
+	color: #365cf6;
+}
+
+.login #nav a,
+.login #backtoblog a {
+	color: #181818;
+}
+
+.wpe-tuo-login-footer {
+	max-width: 320px;
+	margin: 24px auto;
+	padding: 0 24px;
+	font-size: 12px;
+	text-align: center;
+	color: #50575e;
+}
+
+.wpe-tuo-login-footer a {
+	color: #365cf6;
+}

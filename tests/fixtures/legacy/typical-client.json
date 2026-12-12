@@ -1,0 +1,24 @@
+{
+	"features": {
+		"coming_soon": 1,
+		"restrict_rest_api": 1,
+		"disable_xmlrpc": 1,
+		"security_hardening": 1,
+		"duplicate_post": 0,
+		"excerpt_length": 0,
+		"year_shortcode": 1,
+		"force_lowercase_uploads": 1,
+		"performance": 1,
+		"remove_bloat": 1,
+		"remove_comments": 0,
+		"svg_support": 1
+	},
+	"feature_settings": {
+		"coming_soon": { "access_key": "k3yfromonepointone0", "cookie_days": 14, "bypass_logged_in": 0, "show_login_link": 1, "logo_url": "https://s3.eu-north-1.amazonaws.com/static.tuonetti/brand/logo.png", "message": "Sivusto rakenteilla." },
+		"restrict_rest_api": { "mode": "logged_in" },
+		"security_hardening": { "disable_file_editor": 1, "disable_user_enum": 1, "remove_version_feeds": 0, "disable_application_passwords": 1 },
+		"excerpt_length": { "length": 30 },
+		"performance": { "heartbeat": "admin_only", "heartbeat_interval": 120, "query_strings": 1, "self_pingbacks": 1, "block_css": 0, "global_styles": 0, "post_revisions": "5" },
+		"remove_bloat": { "emojis": 1, "embeds": 1, "wlw": 1, "rsd": 1, "shortlink": 1, "generator": 1, "rest_output_link": 0, "feed_links": 0, "adjacent_posts": 1, "dashboard_quick_press": 1, "dashboard_activity": 0, "dashboard_incoming_links": 1, "dashboard_primary": 1, "dashboard_secondary": 1, "dashboard_right_now": 0, "dashboard_recent_drafts": 0 }
+	}
+}

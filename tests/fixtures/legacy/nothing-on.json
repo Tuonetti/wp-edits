@@ -1,0 +1,12 @@
+{
+	"features": {
+		"coming_soon": 0, "restrict_rest_api": 0, "disable_xmlrpc": 0, "security_hardening": 0, "duplicate_post": 0, "excerpt_length": 0,
+		"year_shortcode": 0, "force_lowercase_uploads": 0, "performance": 0, "remove_bloat": 0, "remove_comments": 0, "svg_support": 0
+	},
+	"feature_settings": {
+		"coming_soon": { "access_key": "keptforlaterusekey00", "cookie_days": 30, "bypass_logged_in": 0, "show_login_link": 1, "logo_url": "", "message": "" },
+		"restrict_rest_api": { "mode": "admins" },
+		"excerpt_length": { "length": 20 },
+		"performance": { "heartbeat": "disabled", "heartbeat_interval": 60, "query_strings": 0, "self_pingbacks": 0, "block_css": 0, "global_styles": 0, "post_revisions": "default" }
+	}
+}

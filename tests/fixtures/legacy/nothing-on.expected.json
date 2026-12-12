@@ -1,0 +1,9 @@
+{
+	"modules": {
+		"admin_branding": true,
+		"site_health": true
+	},
+	"settings": {
+		"maintenance": { "mode": "coming_soon", "roles": [ "administrator" ], "access_key": "keptforlaterusekey00", "cookie_days": 30 }
+	}
+}

@@ -1,0 +1,4 @@
+{
+	"features": { "disable_xmlrpc": 1, "security_hardening": 0 },
+	"feature_settings": {}
+}

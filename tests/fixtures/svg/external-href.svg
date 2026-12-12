@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100">
+  <defs><circle id="dot" cx="5" cy="5" r="5"/></defs>
+  <image href="https://evil.example/track.png" width="10" height="10"/>
+  <image xlink:href="http://evil.example/track2.png" width="10" height="10"/>
+  <use xlink:href="https://evil.example/sprite.svg#icon"/>
+  <use href="#dot"/>
+</svg>

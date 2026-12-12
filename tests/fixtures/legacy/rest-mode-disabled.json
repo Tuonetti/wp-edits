@@ -1,0 +1,7 @@
+{
+	"features": { "restrict_rest_api": 1, "performance": 1 },
+	"feature_settings": {
+		"restrict_rest_api": { "mode": "disabled" },
+		"performance": { "heartbeat": "default", "heartbeat_interval": 60, "query_strings": 1, "self_pingbacks": 0, "block_css": 0, "global_styles": 0, "post_revisions": "default" }
+	}
+}

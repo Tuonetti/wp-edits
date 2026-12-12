@@ -1,0 +1,22 @@
+parameters:
+	level: 6
+	phpVersion: 80200
+	paths:
+		- wp-edits-by-tuonetti.php
+		- uninstall.php
+		- src
+		- modules
+	excludePaths:
+		analyse:
+			# Generated from the catalogues; its shape is checked by scripts/build-index.php.
+			- src/ModuleIndex.php
+	# Values that differ per site or per run, so their bootstrap values prove nothing.
+	dynamicConstantNames:
+		- WP_CLI
+		- WPE_TUO_DISABLE_MODULES
+		- DB_NAME
+	bootstrapFiles:
+		- tests/phpstan-bootstrap.php
+	scanFiles:
+		- vendor/php-stubs/wordpress-stubs/wordpress-stubs.php
+		- vendor/php-stubs/wp-cli-stubs/wp-cli-stubs.php

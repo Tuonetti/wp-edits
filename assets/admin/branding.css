@@ -1,0 +1,56 @@
+/* Admin branding: the Tuonetti mark in the admin bar and the dashboard box. */
+#wpadminbar #wp-admin-bar-wpe-tuo > .ab-item {
+	display: flex;
+	align-items: center;
+	padding: 0 7px;
+}
+
+#wpadminbar #wp-admin-bar-wpe-tuo .wpe-tuo-ab-icon {
+	display: inline-flex;
+	align-items: center;
+	height: 32px;
+}
+
+#wpadminbar #wp-admin-bar-wpe-tuo .wpe-tuo-ab-icon svg {
+	width: 20px;
+	height: 20px;
+}
+
+@media screen and (max-width: 782px) {
+	#wpadminbar #wp-admin-bar-wpe-tuo {
+		display: block;
+	}
+
+	#wpadminbar #wp-admin-bar-wpe-tuo > .ab-item {
+		width: 52px;
+		justify-content: center;
+		padding: 0;
+	}
+
+	#wpadminbar #wp-admin-bar-wpe-tuo .wpe-tuo-ab-icon {
+		height: 46px;
+	}
+
+	#wpadminbar #wp-admin-bar-wpe-tuo .wpe-tuo-ab-icon svg {
+		width: 26px;
+		height: 26px;
+	}
+}
+
+.wpe-tuo-dashboard-logo svg {
+	display: block;
+	width: 180px;
+	max-width: 100%;
+	height: auto;
+	margin: 4px 0 12px;
+}
+
+.wpe-tuo-dashboard a {
+	color: #365cf6;
+}
+
+.wpe-tuo-dashboard-health {
+	margin-top: 12px;
+	padding-top: 12px;
+	border-top: 1px solid #f0f0f1;
+}
